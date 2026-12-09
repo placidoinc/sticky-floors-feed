@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-08T21:03:42.234Z",
+  "generatedAt" : "2026-12-09T23:49:39.462Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -7,278 +7,6 @@
     }
   ],
   "screenings" : [
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-08T00:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2701\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Taliesin Black-Brown",
-      "feedRuntimeHint" : 14,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nSet in one of the largest wilderness areas on Earth, “Listen” follows Alaskan sound recordist Hank Lentfer as his mother slips away into dementia. Shot on 35mm film, the film weaves together the intimate gestures of caregiving with the extraordinary sounds of the Alaskan wild. Captured using parabolic microphones and mixed in surround sound, the richly layered field recordings transport us into a world largely beyond the reach of human perception. A sensory experience, “Listen” dissolves the boundaries between us and the more-than-human world, inviting us to feel our connection to it.\n\nWinner of Best Documentary Short at Tribeca, the First Place Louie Award at DOC NYC’s Shorts Shortlist, the Grand Prize at Banff Mountain Film Festival and the Special Jury Mention for Craft at AFI FEST. Released by The New York Times Op-Docs. \n\nFORMAT: DCP\n\nCOUNTRY: USA",
-      "rawTitle" : "\"Listen\"",
-      "start" : "2026-12-08T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/listen-12-07-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Taliesin Black-Brown",
-          "rawName" : "\"Listen\"",
-          "runtimeMinutes" : 14,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-08T03:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2702\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "René Cardona",
-      "feedRuntimeHint" : 87,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Spanish with English subtitles.*\n\nWhen Mexican wrestler and superhero Santo and his team disturb the long-lost tomb of a mummified Aztec warrior, they unleash a curse that begins to claim their lives one by one.\n\nFORMAT: 35mm\n\nCOUNTRY: Mexico",
-      "rawTitle" : "Cinematic Void Presents SANTO Y LA VENGANZA DE LA MOMIA",
-      "start" : "2026-12-08T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/cinematic-void-presents-santo-y-la-venganza-de-la-momia-12-07-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "René Cardona",
-          "rawName" : "Cinematic Void Presents SANTO Y LA VENGANZA DE LA MOMIA",
-          "runtimeMinutes" : 87,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Carpenter",
-      "feedRuntimeHint" : 109,
-      "rawDescription" : "John Carpenter reached one of his peaks in this nightmare version of the &#8217;50s classic. A UFO crashes in the Antarctic, and the alien mutations begin.The greatest FX you will ever see. The tag line was &#8220;Man is The Warmest Place to Hide&#8221; &#8211; enough said.",
-      "rawTitle" : "The Thing (1982)",
-      "start" : "2026-12-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1491731",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "John Carpenter",
-          "rawName" : "The Thing (1982)",
-          "runtimeMinutes" : 109,
-          "year" : "1982"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-7-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Paweł Pawlikowski",
-      "feedRuntimeHint" : 82,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**FATHERLAND, 2026, Dir. Paweł Pawlikowski, 82 Mins, MUBI, Poland\/Germany\/Italy\/France**\n\n*In German, English, French and Russian with English subtitles.*\n\nAt the height of the Cold War, FATHERLAND centers on the relationship between the writer Thomas Mann and his daughter Erika—actress, writer and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins, from U.S. dominated Frankfurt to Soviet controlled Weimar.\n\nFORMAT: DCP\n\n**LAST RESORT, 2000, Dir. Paweł Pawlikowski, 73 Mins, BBC Films, UK**\n\n*In English and Russian with English subtitles.*\n\nWhen a young Russian woman and her son leave Moscow to meet her fiancé, who fails to show up, she declares political asylum.\n\nFORMAT: DCP",
-      "rawTitle" : "FATHERLAND \/ LAST RESORT",
-      "start" : "2026-12-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/fatherland-last-resort-12-07-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP",
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Paweł Pawlikowski",
-          "rawName" : "FATHERLAND,",
-          "runtimeMinutes" : 82,
-          "year" : "2026"
-        },
-        {
-          "director" : "Paweł Pawlikowski",
-          "rawName" : "LAST RESORT,",
-          "runtimeMinutes" : 73,
-          "year" : "2000"
-        }
-      ]
-    },
-    {
-      "rawDescription" : "Followed by a conversation with director **David Greaves** and editor-producer **Anne de Mare**\n\nThe great American filmmaker William Greaves, who in his illustrious career of more than 50 years documented the civil rights movement and historical figures like Muhammad Ali, Paul Robeson, Ida B. Wells, and Raphe Bunche, who executive produced the groundbreaking PBS news program *Black Journal*, and who wrote and directed the radically experimental fiction hybrid *Symbiopsychotaxiplasm*, had one last trick up his sleeve before his death in 2014: He left behind an extraordinary archive of unedited footage from a cocktail party he staged and hosted in 1972 at the home of Duke Ellington, an astonishingly vital and poignant gathering of luminaries from the Harlem Renaissance, many of whom had not seen each other for nearly a half century. Among those assembled were the artists Aaron Douglas and Romare Bearden, the composers Eubie Blake and Noble Sissle, the photographer James Van Der Zee, the poet Arna Bontemps, and the actor Leigh Whipper. Now, some 50 years later, Greaves’ son David, one of three cameramen filming that day, has shaped this never-before-seen material into the beautiful and indelible *Once Upon a Time in Harlem*, carrying on the work of Greaves’ wife and longtime partner Louise Archambault Greaves and collaborating with Greaves’ granddaughter Liani and Anne de Mare as producers. \n\n2026. USA. Directed by William and David Greaves. DCP courtesy NEON. 100 min. \n\n**$10 Hammer members | $20 general admission **\nCurrent members, check your email for your link to buy tickets, or contact [membership@hammer.ucla.edu](mailto:membership@hammer.ucla.edu).\n\n**Enhance your movie experience as a member!** Hammer Members receive priority seating and half-off Contenders tickets—plus discounts at the museum store and Lulu restaurant. [Become a member today.](\/support\/membership)\n\n[Buy tickets](https:\/\/www.eventbrite.com\/e\/2003648387263?aff=oddtdtcreator)\n\n*MoMA Contenders 2026* is organized by The Museum of Modern Art, New York. This film program is organized by Rajendra Roy, the Celeste Bartos Chief Curator of Film, Sean Egan, Senior Producer, Film Exhibitions and Projects, and Olivia Priedite, Film Program Coordinator, The Museum of Modern Art, New York.\n \nThe Hammer Museum's presentation is made possible by The Billy and Audrey L. Wilder Foundation.",
-      "rawTitle" : "Once Upon a Time in Harlem",
-      "start" : "2026-12-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/hammer.ucla.edu\/programs-events\/2026\/once-upon-time-harlem",
-      "venueID" : "hammer",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4319?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Cristian Mungiu",
-      "feedRuntimeHint" : 127,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Romanian with English subtitles.*\n\nAcclaimed filmmaker Cristian Mungiu (4 MONTHS, 3 WEEKS and 2 DAYS) returns with this searing human saga about a father driven to extremes in order to protect his daughter’s future. Romeo Aldea (Adrian Titieni) is a seemingly honest doctor who regrets having settled in his native Romania, a country still teeming with corruption and back dealings. He channels his ambitions for a better life into his teenage daughter, Eliza (Maria Dragus), who’s just one exam away from securing a scholarship to a prestigious British university. But when Eliza is attacked on the eve of her test, endangering her ability to pass, Romeo takes matters into his own hands to ensure her success. Winner of the Best Director prize at Cannes, GRADUATION is a masterful look at the complex moral choices and compromises some people make when desperation takes hold.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Independent Film Company\n\nCOUNTRY: Romania",
-      "rawTitle" : "GRADUATION",
-      "start" : "2026-12-08T05:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/graduation-12-07-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Cristian Mungiu",
-          "rawName" : "GRADUATION",
-          "runtimeMinutes" : 127,
-          "year" : "2016"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-08T06:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2703\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-08T19:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4313?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-08T21:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2704\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "Malice in the Palace\/March of the Wooden Soldiers",
-      "start" : "2026-12-08T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4410?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-08T23:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4320?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
     {
       "feedDirectorHint" : "Brad Bird",
       "feedRuntimeHint" : 119,
@@ -296,43 +24,6 @@
           "rawName" : "Ray Gunn",
           "runtimeMinutes" : 119,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-09T03:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2706\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 200,
-      "rawDescription" : "Nirvanna the Band the Show Season 1 follows fictionalized best friends Matt Johnson and Jay McCarrol as they hatch a series of absurd, real-world public stunts in Toronto to book a gig at the iconic Rivoli music venue, despite having no actual music or conventional plans.\n\nThe eight-episode season blends scripted mockumentary sequences with candid-camera interactions featuring unsuspecting members of the public.\n\nThis screening is ineligible for the member discount.",
-      "rawTitle" : "Nirvanna The Band The Show Season 1",
-      "start" : "2026-12-09T03:00:00.000Z",
-      "ticketURL" : "https:\/\/dice.fm\/event\/3kqk7v-nirvanna-the-band-the-show-season-1-8th-dec-brain-dead-studios-los-angeles-tickets",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "rawName" : "Nirvanna The Band The Show Season 1",
-          "runtimeMinutes" : 200
         }
       ]
     },
@@ -377,22 +68,39 @@
       ]
     },
     {
-      "feedDirectorHint" : "Ari Gold",
-      "feedRuntimeHint" : 91,
-      "rawDescription" : "**Screenwriters**: Ari Gold,  Ethan Gold\n\n**Producers**: Michelle G. Stratton,  Starr Sutherland,  Maya Browne\n\n**KCRW**, **Vidiots**, and **Picturehouse** invite you to a special screening of ***Brother Verses Brother*** followed by a conversation and performance with **The Brothers Gold** (Ethan and Ari Gold) moderated by KCRW’s **Madeleine Brand**.\n\nA Live Cinema musical. Twin musicians Ari and Ethan Gold hunt San Francisco for love, a gig and their father, a 99-year-old Beat poet, to play him one last song. On their odyssey they try to finish it, until Ethan reworks it for the separation they know is coming.\n\nDoors will Open at 6:30pm, Screening will start at 7:30pm.\n\nGuests must RSVP to attend. For more information and to RSVP click [here](https:\/\/events.humanitix.com\/kcrw-partner-screening-brother-verses-brother).\n\nPlease note that this screening is first-come-first-served, and your RSVP does not guarantee entry. As we are hoping to accommodate as many people as possible, all free screenings are overbooked to account for no-shows. We recommend an early to on-time arrival, we may not be able to accommodate late entries.",
-      "rawTitle" : "Brother Verses Brother",
-      "start" : "2026-12-09T03:30:00.000Z",
-      "ticketURL" : "https:\/\/events.humanitix.com\/kcrw-partner-screening-brother-verses-brother",
-      "venueID" : "vidiots",
+      "feedRuntimeHint" : 200,
+      "rawDescription" : "Nirvanna the Band the Show Season 1 follows fictionalized best friends Matt Johnson and Jay McCarrol as they hatch a series of absurd, real-world public stunts in Toronto to book a gig at the iconic Rivoli music venue, despite having no actual music or conventional plans.\n\nThe eight-episode season blends scripted mockumentary sequences with candid-camera interactions featuring unsuspecting members of the public.\n\nThis screening is ineligible for the member discount.",
+      "rawTitle" : "Nirvanna The Band The Show Season 1",
+      "start" : "2026-12-09T03:00:00.000Z",
+      "ticketURL" : "https:\/\/dice.fm\/event\/3kqk7v-nirvanna-the-band-the-show-season-1-8th-dec-brain-dead-studios-los-angeles-tickets",
+      "venueID" : "braindead",
       "videoFormats" : [
-        "Digital"
+        "DCP"
       ],
       "works" : [
         {
-          "director" : "Ari Gold",
-          "rawName" : "Brother Verses Brother",
-          "runtimeMinutes" : 91,
-          "year" : "2025"
+          "rawName" : "Nirvanna The Band The Show Season 1",
+          "runtimeMinutes" : 200
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brad Bird",
+      "feedRuntimeHint" : 119,
+      "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
+      "rawTitle" : "Ray Gunn",
+      "start" : "2026-12-09T03:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2706\/seats",
+      "venueID" : "egyptian",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Brad Bird",
+          "rawName" : "Ray Gunn",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
         }
       ]
     },
@@ -424,9 +132,29 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ari Gold",
+      "feedRuntimeHint" : 91,
+      "rawDescription" : "**Screenwriters**: Ari Gold,  Ethan Gold\n\n**Producers**: Michelle G. Stratton,  Starr Sutherland,  Maya Browne\n\n**KCRW**, **Vidiots**, and **Picturehouse** invite you to a special screening of ***Brother Verses Brother*** followed by a conversation and performance with **The Brothers Gold** (Ethan and Ari Gold) moderated by KCRW’s **Madeleine Brand**.\n\nA Live Cinema musical. Twin musicians Ari and Ethan Gold hunt San Francisco for love, a gig and their father, a 99-year-old Beat poet, to play him one last song. On their odyssey they try to finish it, until Ethan reworks it for the separation they know is coming.\n\nDoors will Open at 6:30pm, Screening will start at 7:30pm.\n\nGuests must RSVP to attend. For more information and to RSVP click [here](https:\/\/events.humanitix.com\/kcrw-partner-screening-brother-verses-brother).\n\nPlease note that this screening is first-come-first-served, and your RSVP does not guarantee entry. As we are hoping to accommodate as many people as possible, all free screenings are overbooked to account for no-shows. We recommend an early to on-time arrival, we may not be able to accommodate late entries.",
+      "rawTitle" : "Brother Verses Brother",
+      "start" : "2026-12-09T03:30:00.000Z",
+      "ticketURL" : "https:\/\/events.humanitix.com\/kcrw-partner-screening-brother-verses-brother",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Ari Gold",
+          "rawName" : "Brother Verses Brother",
+          "runtimeMinutes" : 91,
+          "year" : "2025"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Dionysus Rosalie Ortiz",
       "feedRuntimeHint" : 53,
-      "rawDescription" : "Announcing TAPE's Artist In Residency program, an opportunity for artists to be fully supported with free equipment rentals to make a project of their choosing! TAPE is launching this program with a showcase from our inaugural AIR selection, our very own board member Dionysus Rosalie Ortiz, who wrote, shot, directed and starred in a personal filmmaking project that became a feature length piece we're thrilled to finally showcase!\n\n**SYNOPSIS**:\n\nA call in show hosted by a Goblin, a conversation between former hagfish, a crash-out by a transexual pro wrestler, Portrait of a Poor Ugly Beautiful Daughter is so many things. It’s an experiment in improvisation. It’s an exploration of identity and self. It’s an exercise in letting go of meaning. More than anything, it’s a project that director Dionysus Rosalie Ortiz used as an excuse to “fuck around and find out” as it were.\n\n**dir. Dionysus Rosalie Ortiz, 2026**\n*United States, digital projection*\n53 min\n\n**TAPE Tuesday, 12\/8 · 7:30 PM DOORS · 8:00 PM SCREENING**\n\n*Presented by* *[T.A.P.E.](https:\/\/tapeanalog.org\/)* *- a Los Angeles based 501(c)3 nonprofit dedicated to facilitating support for analog media through free digitizing, education, hands-on training, equipment rentals and volunteer opportunities. Teach, archive, preserve, exhibit.*\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
+      "rawDescription" : "Announcing TAPE's Artist In Residency program, an opportunity for artists to be fully supported with free equipment rentals to make a project of their choosing! TAPE is launching this program with a showcase from our inaugural AIR selection, our very own board member Dionysus Rosalie Ortiz, who wrote, shot, directed and starred in a personal filmmaking project that became a feature length piece we're thrilled to finally showcase!\n\n**SYNOPSIS**:\n\nA call in show hosted by a Goblin, a conversation between former hagfish, a crash-out by a transexual pro wrestler, Portrait of a Poor Ugly Beautiful Daughter is so many things. It’s an experiment in improvisation. It’s an exploration of identity and self. It’s an exercise in letting go of meaning. More than anything, it’s a project that director Dionysus Rosalie Ortiz used as an excuse to “fuck around and find out” as it were.\n\n**dir. Dionysus Rosalie Ortiz, 2026**\n*United States, digital projection*\n53 min\n\n**TAPE Tuesday, 12\/8 · 7:30 PM DOORS · 8:00 PM SCREENING**\n\n**Dionysus** (She\/Her) is an artist, filmmaker, and puppeteer. Originally from the East Coast, she’s now based in Los Angeles, where she performs at the Bob Baker Marionette Theater. She makes works using all types of mediums, mostly as a way to explore representations of mental health, transness, and the self. Dionysus has participated in gallery shows in and around LA and her film work has been exhibited internationally. She also makes up ⅓ of the Black String Marionettes puppet troupe. She received her MFA in Filmmaking from the University of Central Florida.\n\n*Presented by* *[T.A.P.E.](https:\/\/tapeanalog.org\/)* *- a Los Angeles based 501(c)3 nonprofit dedicated to facilitating support for analog media through free digitizing, education, hands-on training, equipment rentals and volunteer opportunities. Teach, archive, preserve, exhibit.*\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
       "rawTitle" : "TAPE AIR: Portrait of a Poor Ugly Beautiful Daughter (2026)",
       "start" : "2026-12-09T03:30:00.000Z",
       "ticketURL" : "https:\/\/www.whammyanalog.com\/events\/tape-air-portrait-of-a-poor-ugly-beautiful-daughter-2026",
@@ -589,6 +317,23 @@
       ]
     },
     {
+      "feedRuntimeHint" : 176,
+      "rawDescription" : "Season 2 of the Canadian mockumentary comedy series Nirvanna the Band the Show (created by Matt Johnson and Jay McCarrol) consists of eight episodes that continue the duo&#8217;s elaborate, real-world-disrupting schemes to book a gig at Toronto&#8217;s The Rivoli.\n\nThis screening is ineligible for the member discount.",
+      "rawTitle" : "Nirvanna The Band The Show Season 2",
+      "start" : "2026-12-10T03:00:00.000Z",
+      "ticketURL" : "https:\/\/dice.fm\/event\/ok2k7r-nirvanna-the-band-the-show-season-2-9th-dec-brain-dead-studios-los-angeles-tickets",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "rawName" : "Nirvanna The Band The Show Season 2",
+          "runtimeMinutes" : 176
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Brad Bird",
       "feedRuntimeHint" : 119,
       "rawDescription" : "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
@@ -605,23 +350,6 @@
           "rawName" : "Ray Gunn",
           "runtimeMinutes" : 119,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 176,
-      "rawDescription" : "Season 2 of the Canadian mockumentary comedy series Nirvanna the Band the Show (created by Matt Johnson and Jay McCarrol) consists of eight episodes that continue the duo&#8217;s elaborate, real-world-disrupting schemes to book a gig at Toronto&#8217;s The Rivoli.\n\nThis screening is ineligible for the member discount.",
-      "rawTitle" : "Nirvanna The Band The Show Season 2",
-      "start" : "2026-12-10T03:00:00.000Z",
-      "ticketURL" : "https:\/\/dice.fm\/event\/ok2k7r-nirvanna-the-band-the-show-season-2-9th-dec-brain-dead-studios-los-angeles-tickets",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "rawName" : "Nirvanna The Band The Show Season 2",
-          "runtimeMinutes" : 176
         }
       ]
     },
@@ -650,6 +378,38 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-10T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-9-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-10T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4323?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Phil Lord and Christopher Miller",
       "feedRuntimeHint" : 156,
       "rawDescription" : "### **ABOUT THE FILMS:**\n\n**PROJECT HAIL MARY, 2026, Dir. Phil Lord and Christopher Miller, 156 Mins, Amazon, USA**\n\nScience teacher Ryland Grace (Ryan Gosling) wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.\n\nFORMAT: 70mm\n\n**THE CABIN IN THE WOODS, 2011, Dir. Drew Goddard, 95 Mins, Lionsgate, USA**\n\nCurt (Chris Hemsworth) and a rambunctious group of college friends steal away for a weekend of debauchery in an isolated cabin, only to be attacked by horrific supernatural creatures in a night of endless terror. Sound familiar? Just wait. As the teens begin to exhibit standard horror movie behavior, a group of technicians in a control room are manipulating every move they make! With their efforts continually thwarted by the all-powerful eye in the sky, do they have any chance of escape?\n\nFORMAT: DCP",
@@ -673,38 +433,6 @@
           "rawName" : "THE CABIN IN THE WOODS,",
           "runtimeMinutes" : 95,
           "year" : "2011"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-10T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4323?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-10T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-9-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
         }
       ]
     },
@@ -1171,22 +899,40 @@
       ]
     },
     {
-      "feedDirectorHint" : "Case Esparros",
-      "feedRuntimeHint" : 75,
-      "rawDescription" : "### THE HOLIDAY TRILOGY\n\n**A HOLIDAY ANTHOLOGY FEATURE FILM**\n\n**Written, Directed & Edited by:** Case Esparros (@caseesparros)\n\n**Produced by:** DANCING FIREMAN PICTURES\nThree interconnected tales of distorted human connection come together to form a melancholic portrait about the complicated emotions that surround the holidays.\n\nEach chapter is shot by a different Los Angeles-based SOV (Shot-on-Video) filmmaker.\n\nQ&A to follow with Case Esparros, moderated by Film Scholar Phil Wagner\n\n### CHAPTER I\n\n#### SOMETIMES I THINK WE ALL GO UP IN SMOKE\n\n**Shot by:** SAMSPICOLI\n\n*MIDNIGHT PROWLERS*\nA woman longs for one joyful Halloween with her family, but the ghosts of her past ignite a flame within her that she cannot control.\n\n### CHAPTER II\n\n#### HARMONY IN HYDROCHLORIC HOSPITAL\n\n**Shot by:** JONAH BERGMAN\n\n*trogLAfiles*\nA lonely lumberjack and a terminally ill orphan cross paths at a hospital on Christmas Eve, making a promise to share the holiday together.\n\n### CHAPTER III\n\n#### UNTIL THERE WAS NOTHING LEFT TO HEAR\n\n**Shot by:** DEVON DANIEL GREEN\n\n*MidEvil Times*\nHaunted by a failing relationship, a troubled artist retreats to a motel after a bitter Valentine&#8217;s Day fight, seeking solace and a place to finish his masterpiece.",
-      "rawTitle" : "The Holiday Trilogy",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-12T03:00:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1478026",
-      "venueID" : "braindead",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-11-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
       "videoFormats" : [
-        "DCP"
+        "35mm"
       ],
       "works" : [
         {
-          "director" : "Case Esparros",
-          "rawName" : "The Holiday Trilogy",
-          "runtimeMinutes" : 75,
-          "year" : "2026"
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nancy Meyers",
+      "feedRuntimeHint" : 136,
+      "rawDescription" : "**Screenwriter**: Nancy Meyers\n\n**Producers**: Nancy Meyers,  Bruce A. Block\n\nCome thaw your frozen hearts at Vidiots with Nancy Meyers&#8217; beloved switcheroo rom-com! Following bad breakups, Amanda, an LA-based producer and Iris, a UK society columnist, are fed up with love and ready for a fresh start. When Amanda comes across Iris’s quaint Surrey cottage on a home exchange website, the two women decide to swap lives for the holidays. Plans to reset get complicated when the two women encounter two equally lovesick men: Graham in London (a dreamy Jude Law) and Arthur in Los Angeles (an equally dreamy Jack Black). Faced with another shot at romance, Amanda and Iris must decide if they’re willing to risk it all for love before time runs out. Rom-com queen Nancy Meyers directs this beloved tale of switcheroo shenanigans that is sure to leave you swooning.\n\n**Picks from the Video Store**\n\nMake it a Winslet winter with these dreamy gems on DVD and Blu-ray!\n\n*Heavenly Creatures, Mildred Pierce, Eternal Sunshine of the Spotless Mind*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "The Holiday",
+      "start" : "2026-12-12T03:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918276",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Nancy Meyers",
+          "rawName" : "The Holiday",
+          "runtimeMinutes" : 136,
+          "year" : "2006"
         }
       ]
     },
@@ -1211,20 +957,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "feedDirectorHint" : "Case Esparros",
+      "feedRuntimeHint" : 75,
+      "rawDescription" : "### THE HOLIDAY TRILOGY\n\n**A HOLIDAY ANTHOLOGY FEATURE FILM**\n\n**Written, Directed & Edited by:** Case Esparros (@caseesparros)\n\n**Produced by:** DANCING FIREMAN PICTURES\nThree interconnected tales of distorted human connection come together to form a melancholic portrait about the complicated emotions that surround the holidays.\n\nEach chapter is shot by a different Los Angeles-based SOV (Shot-on-Video) filmmaker.\n\nQ&A to follow with Case Esparros, moderated by Film Scholar Phil Wagner\n\n### CHAPTER I\n\n#### SOMETIMES I THINK WE ALL GO UP IN SMOKE\n\n**Shot by:** SAMSPICOLI\n\n*MIDNIGHT PROWLERS*\nA woman longs for one joyful Halloween with her family, but the ghosts of her past ignite a flame within her that she cannot control.\n\n### CHAPTER II\n\n#### HARMONY IN HYDROCHLORIC HOSPITAL\n\n**Shot by:** JONAH BERGMAN\n\n*trogLAfiles*\nA lonely lumberjack and a terminally ill orphan cross paths at a hospital on Christmas Eve, making a promise to share the holiday together.\n\n### CHAPTER III\n\n#### UNTIL THERE WAS NOTHING LEFT TO HEAR\n\n**Shot by:** DEVON DANIEL GREEN\n\n*MidEvil Times*\nHaunted by a failing relationship, a troubled artist retreats to a motel after a bitter Valentine&#8217;s Day fight, seeking solace and a place to finish his masterpiece.",
+      "rawTitle" : "The Holiday Trilogy",
       "start" : "2026-12-12T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-11-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1478026",
+      "venueID" : "braindead",
       "videoFormats" : [
-        "35mm"
+        "DCP"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "Case Esparros",
+          "rawName" : "The Holiday Trilogy",
+          "runtimeMinutes" : 75,
+          "year" : "2026"
         }
       ]
     },
@@ -1240,26 +988,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nancy Meyers",
-      "feedRuntimeHint" : 136,
-      "rawDescription" : "**Screenwriter**: Nancy Meyers\n\n**Producers**: Nancy Meyers,  Bruce A. Block\n\nCome thaw your frozen hearts at Vidiots with Nancy Meyers&#8217; beloved switcheroo rom-com! Following bad breakups, Amanda, an LA-based producer and Iris, a UK society columnist, are fed up with love and ready for a fresh start. When Amanda comes across Iris’s quaint Surrey cottage on a home exchange website, the two women decide to swap lives for the holidays. Plans to reset get complicated when the two women encounter two equally lovesick men: Graham in London (a dreamy Jude Law) and Arthur in Los Angeles (an equally dreamy Jack Black). Faced with another shot at romance, Amanda and Iris must decide if they’re willing to risk it all for love before time runs out. Rom-com queen Nancy Meyers directs this beloved tale of switcheroo shenanigans that is sure to leave you swooning.\n\n**Picks from the Video Store**\n\nMake it a Winslet winter with these dreamy gems on DVD and Blu-ray!\n\n*Heavenly Creatures, Mildred Pierce, Eternal Sunshine of the Spotless Mind*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "The Holiday",
-      "start" : "2026-12-12T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918276",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Nancy Meyers",
-          "rawName" : "The Holiday",
-          "runtimeMinutes" : 136,
-          "year" : "2006"
-        }
       ]
     },
     {
@@ -1290,11 +1018,10 @@
       ]
     },
     {
-      "rawDescription" : "An evening of literature, performance, and alternate realities from reading series Something Else?",
-      "rawTitle" : "Something Else? Reading Series \/ December 2026: PORTALS",
+      "rawTitle" : "Cobra\/Lethal Weapon",
       "start" : "2026-12-12T04:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/something-else-reading-series-december-2026-portals-tickets-2003994545632",
-      "venueID" : "prs",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4404?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
 
       ],
@@ -1303,10 +1030,11 @@
       ]
     },
     {
-      "rawTitle" : "Cobra\/Lethal Weapon",
+      "rawDescription" : "An evening of literature, performance, and alternate realities from reading series Something Else?",
+      "rawTitle" : "Something Else? Reading Series \/ December 2026: PORTALS",
       "start" : "2026-12-12T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4404?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/something-else-reading-series-december-2026-portals-tickets-2003994545632",
+      "venueID" : "prs",
       "videoFormats" : [
 
       ],
@@ -1335,26 +1063,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Travis Knight",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "**Screenwriter**: Chris Butler\n\n**Producers**: Travis Knight,  Samuel Wilson****\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar®-nominated and BAFTA®-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
-      "rawTitle" : "Wildwood",
-      "start" : "2026-12-12T05:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5003312",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Travis Knight",
-          "rawName" : "Wildwood",
-          "runtimeMinutes" : 131,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Ridley Scott",
       "feedRuntimeHint" : 141,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nFrom legendary director Ridley Scott comes a gripping tale of human strength and the will to survive. During a mission to Mars, American astronaut Mark Watney (Matt Damon) is presumed dead and left behind. But Watney is still alive. Against all odds, he must find a way to contact Earth in the hope that scientists can devise a rescue plan to bring him home.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Disney\n\nCOUNTRY: UK\/USA",
@@ -1371,6 +1079,26 @@
           "rawName" : "THE MARTIAN",
           "runtimeMinutes" : 141,
           "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Travis Knight",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "**Screenwriter**: Chris Butler\n\n**Producers**: Travis Knight,  Samuel Wilson****\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar®-nominated and BAFTA®-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
+      "rawTitle" : "Wildwood",
+      "start" : "2026-12-12T05:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5003312",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Travis Knight",
+          "rawName" : "Wildwood",
+          "runtimeMinutes" : 131,
+          "year" : "2026"
         }
       ]
     },
@@ -1511,22 +1239,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Travis Knight",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "**Screenwriter**: Chris Butler\n\n**Producers**: Travis Knight,  Samuel Wilson****\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar®-nominated and BAFTA®-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
-      "rawTitle" : "Wildwood",
+      "feedDirectorHint" : "Seth Kearsley",
+      "feedRuntimeHint" : 78,
+      "rawDescription" : "### **ABOUT THE FILM: **\n\nAdam Sandler’s EIGHT CRAZY NIGHTS is a hilarious animated holiday fable that’s also a musical, featuring star voices from Jon Lovitz and Rob Schneider. When extremely disgruntled small-town guy Davey Stone faces another holiday season in his New England hometown, he does what he always has – he screws up big and lands in jail. Davey’s old basketball referee, Whitey, bails him out with the bright idea of putting Davey to work doing community service. But Davey turns his sentence into a daily disaster for Whitey and the whole town! After a few surprises – including the mysterious reason for Davey’s bad attitude and the reappearance of a childhood sweetheart – Davey might find a reason or two to change his ways.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sony Repertory\n\nCOUNTRY: USA",
+      "rawTitle" : "EIGHT CRAZY NIGHTS",
       "start" : "2026-12-12T22:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5003325",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/eight-crazy-nights-12-12-2026\/",
+      "venueID" : "aero",
       "videoFormats" : [
-        "Digital"
+        "DCP"
       ],
       "works" : [
         {
-          "director" : "Travis Knight",
-          "rawName" : "Wildwood",
-          "runtimeMinutes" : 131,
-          "year" : "2026"
+          "director" : "Seth Kearsley",
+          "rawName" : "EIGHT CRAZY NIGHTS",
+          "runtimeMinutes" : 78,
+          "year" : "2002"
         }
       ]
     },
@@ -1546,6 +1274,26 @@
           "rawName" : "Elf",
           "runtimeMinutes" : 97,
           "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Travis Knight",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "**Screenwriter**: Chris Butler\n\n**Producers**: Travis Knight,  Samuel Wilson****\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar®-nominated and BAFTA®-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
+      "rawTitle" : "Wildwood",
+      "start" : "2026-12-12T22:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5003325",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Travis Knight",
+          "rawName" : "Wildwood",
+          "runtimeMinutes" : 131,
+          "year" : "2026"
         }
       ]
     },
@@ -1584,26 +1332,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Donald Petrie",
-      "feedRuntimeHint" : 103,
-      "rawDescription" : "**Screenwriter**: Mark Steven Johnson\n\n**Producers**: Richard C. Berman,  John Davis\n\nTwo of our favorite curmudgeons are teaming up for a comedy that&#8217;s equal parts snark and feel-good fun! John Gustafson (Jack Lemmon) and Max Goldman (Walter Matthau) are two salty old neighbors who have been at each other&#8217;s throats for years, and their rivalry isn&#8217;t going to get any nicer now that Ann-Margret&#8217;s moving to the neighborhood. But when push comes to shove, these two old coots have each other&#8217;s backs like the best of frenemies! An unexpected treasure of cinematic comfort food, with an all-star cast, and some of the best insults you&#8217;ll hear all year, be sure to bring your neighbor, your snarky dad, or your bestie to a movie that will make you laugh, cry, and feel all the feels!\n\n**Picks from the Video Store**\n\nWe love Walter Matthau! Bring home more classic comedies from the world&#8217;s best curmudgeon!\n\n*A New Leaf, Hopscotch, The Fortune Cookie*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Grumpy Old Men on 35mm",
-      "start" : "2026-12-13T00:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918280",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "35mm Film"
-      ],
-      "works" : [
-        {
-          "director" : "Donald Petrie",
-          "rawName" : "Grumpy Old Men on 35mm",
-          "runtimeMinutes" : 103,
-          "year" : "1993"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Cristian Mungiu",
       "feedRuntimeHint" : 150,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Romanian with English subtitles.*\n\nFrom the director of 4 MONTHS, 3 WEEKS AND 2 DAYS comes a harrowing, visually stunning tale inspired by a case of alleged demonic possession. At a remote monastery watched over by an austere priest, a young woman (newcomer Cristina Flutur, who shared Cannes’ Best Actress award with co-star Cosmina Stratan), tries to talk her friend into leaving her training as a nun. But unable to convince her, the visitor decides to stay on a while, upsetting the order’s delicate balance of power.\n\nFORMAT: DCP\n\nDISTRIBUTOR: IFC\n\nCOUNTRY: Romania\/France\/Belgium",
@@ -1620,6 +1348,26 @@
           "rawName" : "BEYOND THE HILLS",
           "runtimeMinutes" : 150,
           "year" : "2012"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Donald Petrie",
+      "feedRuntimeHint" : 103,
+      "rawDescription" : "**Screenwriter**: Mark Steven Johnson\n\n**Producers**: Richard C. Berman,  John Davis\n\nTwo of our favorite curmudgeons are teaming up for a comedy that&#8217;s equal parts snark and feel-good fun! John Gustafson (Jack Lemmon) and Max Goldman (Walter Matthau) are two salty old neighbors who have been at each other&#8217;s throats for years, and their rivalry isn&#8217;t going to get any nicer now that Ann-Margret&#8217;s moving to the neighborhood. But when push comes to shove, these two old coots have each other&#8217;s backs like the best of frenemies! An unexpected treasure of cinematic comfort food, with an all-star cast, and some of the best insults you&#8217;ll hear all year, be sure to bring your neighbor, your snarky dad, or your bestie to a movie that will make you laugh, cry, and feel all the feels!\n\n**Picks from the Video Store**\n\nWe love Walter Matthau! Bring home more classic comedies from the world&#8217;s best curmudgeon!\n\n*A New Leaf, Hopscotch, The Fortune Cookie*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Grumpy Old Men on 35mm",
+      "start" : "2026-12-13T00:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918280",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "35mm Film"
+      ],
+      "works" : [
+        {
+          "director" : "Donald Petrie",
+          "rawName" : "Grumpy Old Men on 35mm",
+          "runtimeMinutes" : 103,
+          "year" : "1993"
         }
       ]
     },
@@ -1664,6 +1412,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-13T03:00:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-12-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Lawrence Kasdan",
       "feedRuntimeHint" : 113,
       "rawDescription" : "**Screenwriter**: Lawrence Kasdan\n\n**Producer**: Fred T. Gallo\n\nThe temperature may be dropping outside, but it&#8217;s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nKathleen Turner scorches the screen in this overtly erotic Neo-Noir from Lawrence Kasdan. Drawing on the tropes of the best Film Noir classics of the 40s and 50s, this audaciously sexy crime thriller gives you all the sizzling dialogue you want, and an excessive amount of flesh and sweat not allowed on screen during the Hays code era noirs. During an extreme heatwave, a beautiful Florida woman and a seedy lawyer engage in an affair while plotting the murder of her rich husband. A movie so hot and horny, you can feel the steam rising off the screen. Bring someone you love, or someone you&#8217;d love to take home &#8211; it&#8217;s going to be a steamy night at Vidiots!\n\n**Picks from the Video Store**\n\nFall in love or lust with Kathleen Turner with these killer features!\n\n*Crimes of Passion, Serial Mom, V.I. Warshawski*",
@@ -1680,6 +1446,26 @@
           "rawName" : "Vidiots Hornyfest – Body Heat on 35mm",
           "runtimeMinutes" : 113,
           "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin Scorsese",
+      "feedRuntimeHint" : 112,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter her husband dies, Alice (Ellen Burstyn) and her son, Tommy, leave their small New Mexico town for California, where Alice hopes to make it as a singer. Money problems force them to settle in Arizona instead, where Alice takes a job as waitress in a small diner. She intends to stay in Arizona just long enough to make the money needed to head back out on the road, but her plans change when she begins to fall for a rancher named David (Kris Kristofferson).\n\nFORMAT: DCP\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
+      "rawTitle" : "ALICE DOESN'T LIVE HERE ANYMORE",
+      "start" : "2026-12-13T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/alice-doesnt-live-here-anymore-12-12-2026",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Scorsese",
+          "rawName" : "ALICE DOESN'T LIVE HERE ANYMORE",
+          "runtimeMinutes" : 112,
+          "year" : "1974"
         }
       ]
     },
@@ -1714,44 +1500,6 @@
           "rawName" : "White Christmas",
           "runtimeMinutes" : 120,
           "year" : "1954"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-13T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-12-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin Scorsese",
-      "feedRuntimeHint" : 112,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter her husband dies, Alice (Ellen Burstyn) and her son, Tommy, leave their small New Mexico town for California, where Alice hopes to make it as a singer. Money problems force them to settle in Arizona instead, where Alice takes a job as waitress in a small diner. She intends to stay in Arizona just long enough to make the money needed to head back out on the road, but her plans change when she begins to fall for a rancher named David (Kris Kristofferson).\n\nFORMAT: DCP\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "ALICE DOESN'T LIVE HERE ANYMORE",
-      "start" : "2026-12-13T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/alice-doesnt-live-here-anymore-12-12-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Martin Scorsese",
-          "rawName" : "ALICE DOESN'T LIVE HERE ANYMORE",
-          "runtimeMinutes" : 112,
-          "year" : "1974"
         }
       ]
     },
@@ -1801,18 +1549,6 @@
       ]
     },
     {
-      "rawTitle" : "The Apartment",
-      "start" : "2026-12-13T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4416?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Sean Donnelly",
       "feedRuntimeHint" : 64,
       "rawDescription" : "\"One of the deepest and most intimate portraits of music obsession\" - Rolling Stone\n\nJoin Hollywood Entertainment for *I Think We're Alone Now* (2008)'s LA Premiere featuring the film's director Sean Donnelly in conversation with writer\/director Clara Mamet.\n\n*ITWAN* is a document of two obsessed Tiffany fans and a powerful depiction of belief, delusion, pop music transference, and empathy. The film parallels Jeff in Santa Cruz with Kelly in Denver (née Buena Park) as they intersect with Tiffany, fate, radionics, fellow fans, and each other, illustrating their relationship to the musician, the music, and the iconography that comprises our alternate realities and symbolic devotions. Brimming with the danger and heightened emotions of love-based obsession and best friendship, this is a fascinating portrait of two people struggling with reality, restraining orders, gender identity, and seeing Tiffany live.\n\nDon't miss this rare opportunity to celebrate the *Grey Gardens* of the mall tour generation along with a preview of Donnelly's upcoming work and a selection of his classic documentary shorts.\n\nHonors for the film include being named one of the \"30 Best Music Documentaries\" by *Rolling Stone*, one of the \"5 Great Stranger-Than-Fiction Documentaries\" by *New York Times Style* and one of the \"16 documentaries that will Blow Your Mind\" by *Indiewire.* It won the best documentary award at the Fantasia Film Festival and played festivals including Slamdance, IDFA, True\/False, Fantastic Fest, and more before becoming a cult classic on streaming and home video.\n\n\"The difference between me and a stalker is they don't truly love the individual.\" - Kelly\n\n**dir. Sean Donnelly, 2008**\n*United States, digital projection*\n64 min\n\n**SATURDAY, 12\/12 · 7:30P DOORS · 8:00P SCREENING**\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
@@ -1830,6 +1566,18 @@
           "runtimeMinutes" : 64,
           "year" : "2008"
         }
+      ]
+    },
+    {
+      "rawTitle" : "The Apartment",
+      "start" : "2026-12-13T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4416?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1875,7 +1623,7 @@
     {
       "feedDirectorHint" : "David Lynch",
       "feedRuntimeHint" : 135,
-      "rawDescription" : "**Screenwriters**: David Lynch, Robert Engels\n\n**Producer**: Gregg Fienberg\n\n*Meanwhile*&#8230; Experience one of David Lynch&#8217;s most divisive films and darkest nightmares in the idyllic town of Twin Peaks. A prequel to the groundbreaking television show, *Fire Walk With Me* is a twisted and bizarre excursion into the life of doomed beauty queen Laura Palmer leading up to her disturbing murder. After FBI agent Chet Desmond disappears on the trail of an otherworldly serial killer, Agent Dale Cooper steps in to investigate the death of working girl Teresa Banks. An unparalleled cinematic nightmare with some of the most disturbing imagery of Lynch&#8217;s vast career &#8211; and certainly within the mythology of the Twin Peaks universe &#8211; you won&#8217;t want to sleep on this big screen treasure. Stop by the RR and pick up some garmonbozia on your way to the black lodge before you descend into the dark surreal madness of *Twin Peaks*.",
+      "rawDescription" : "**Screenwriters**: David Lynch, Robert Engels\n\n**Producer**: Gregg Fienberg\n\n*Meanwhile*&#8230; Experience one of David Lynch&#8217;s most divisive films and darkest nightmares in the idyllic town of Twin Peaks. A prequel to the groundbreaking television show, *Fire Walk With Me* is a twisted and bizarre excursion into the life of doomed beauty queen Laura Palmer leading up to her disturbing murder. After FBI agent Chet Desmond disappears on the trail of an otherworldly serial killer, Agent Dale Cooper steps in to investigate the death of working girl Teresa Banks. An unparalleled cinematic nightmare with some of the most disturbing imagery of Lynch&#8217;s vast career &#8211; and certainly within the mythology of the *Twin Peaks* universe &#8211; you won&#8217;t want to sleep on this big screen treasure. Stop by the RR and pick up some garmonbozia on your way to the black lodge before you descend into the dark surreal madness of *Twin Peaks*.\n\n**A Special Neighborhood Addition:**\n\nHaley Solar’s Damn Fine Holiday Party: 6-9pm at Haley Solar (4606 Eagle Rock Blvd)\n\nThe ultimate *Twin Peaks* experience is coming to Eagle Rock. Haley Solar is hosting her annual Holiday party with coffee and cherry pie martinis, one eyed jacks casino games, blue rose gift wrap and music inspired by the show in her store that’s been transformed into the set of *Twin Peaks*. The first 20 to arrive will receive a great northern key chain and two Lucky patrons will receive a Directed by David Lynch tote bag filled with Lynchian Surprises.  \n\nWhen the party wraps, catch *Twin Peaks: Fire Walk with Me* at Vidiots!",
       "rawTitle" : "Twin Peaks: Fire Walk with Me",
       "start" : "2026-12-13T05:45:00.000Z",
       "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5039863",
@@ -2057,20 +1805,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-13T22:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4431?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Charlie Chaplin",
       "feedRuntimeHint" : 95,
       "rawDescription" : "1925 - Silent • Live Accompaniment by Robert York on the Mighty Wurlitzer • Introduction by Film Archivist Stan Taffel • This is one of the great silent comedies from the master, Charlie Chaplin. Even after all these years, it's still hilarious. • Show begins with music on the Mighty Wurlitzer and an old fashioned sing-along.",
@@ -2088,6 +1822,20 @@
           "runtimeMinutes" : 95,
           "year" : "1925"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-13T22:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4431?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2269,22 +2017,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Chris Columbus",
-      "feedRuntimeHint" : 103,
-      "rawDescription" : "1990 • This is the rare modern holiday movie that truly became a classic. Macaulay Culkin carries it with confidence and sweetness and John Williams’s score gives it a heartbeat. It's that perfect family-friendly offering where kids are delighted and adults get plenty to enjoy. • Show begins with holiday music on the Mighty Wurlitzer and an old fashioned sing-along.",
-      "rawTitle" : "Home Alone",
+      "feedDirectorHint" : "Donna Deitch",
+      "feedRuntimeHint" : 91,
+      "rawDescription" : "**Screenwriter**: Natalie Cooper\n\n**Producer**: Donna Deitch\n\nVidiots and community partners [**Outfest**](https:\/\/www.outfest.org) are thrilled to welcome Director\/Producer **Donna Deitch** for a special 40th Anniversary screening of her seminal sapphic romance ***Desert Hearts.***\n\nDonna Deitch’s swooning and sensual first narrative feature, *Desert Hearts,* was groundbreaking upon its release in 1985: a love story about two women, made entirely independently, on a shoestring budget, by a woman. In this 1959-set film, adapted from a beloved novel by Jane Rule, straitlaced East Coast professor Vivian Bell (Helen Shaver) arrives in Reno to file for divorce but winds up catching the eye of someone new, the free-spirited young Cay (Patricia Charbonneau), touching off a slow seduction that unfolds against a breathtaking desert landscape. With undeniable chemistry between its two leads, an evocative jukebox soundtrack, and vivid cinematography by Robert Elswit, *Desert Hearts *beautifully exudes a sense of tender yearning and emotional candor.\n\n**Picks from the Video Store**\n\nBring home more swoony queer romance tonight on glorious physical media!\n\n*Love Lies Bleeding, Watermelon Woman, My Beautiful Laundrette*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Desert Hearts",
       "start" : "2026-12-14T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.oldtownmusichall.org\/all-programs",
-      "venueID" : "oldtown",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4912784",
+      "venueID" : "vidiots",
       "videoFormats" : [
-
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "Chris Columbus",
-          "rawName" : "Home Alone",
-          "runtimeMinutes" : 103,
-          "year" : "1990"
+          "director" : "Donna Deitch",
+          "rawName" : "Desert Hearts",
+          "runtimeMinutes" : 91,
+          "year" : "1985"
         }
       ]
     },
@@ -2309,6 +2057,26 @@
           "rawName" : "The Decks Ran Red",
           "runtimeMinutes" : 97,
           "year" : "1958"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chris Columbus",
+      "feedRuntimeHint" : 103,
+      "rawDescription" : "1990 • This is the rare modern holiday movie that truly became a classic. Macaulay Culkin carries it with confidence and sweetness and John Williams’s score gives it a heartbeat. It's that perfect family-friendly offering where kids are delighted and adults get plenty to enjoy. • Show begins with holiday music on the Mighty Wurlitzer and an old fashioned sing-along.",
+      "rawTitle" : "Home Alone",
+      "start" : "2026-12-14T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.oldtownmusichall.org\/all-programs",
+      "venueID" : "oldtown",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Chris Columbus",
+          "rawName" : "Home Alone",
+          "runtimeMinutes" : 103,
+          "year" : "1990"
         }
       ]
     },
@@ -2344,26 +2112,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Donna Deitch",
-      "feedRuntimeHint" : 91,
-      "rawDescription" : "**Screenwriter**: Natalie Cooper\n\n**Producer**: Donna Deitch\n\nVidiots and community partners [**Outfest**](https:\/\/www.outfest.org) are thrilled to welcome Director\/Producer **Donna Deitch** for a special 40th Anniversary screening of her seminal sapphic romance ***Desert Hearts.***\n\nDonna Deitch’s swooning and sensual first narrative feature, *Desert Hearts,* was groundbreaking upon its release in 1985: a love story about two women, made entirely independently, on a shoestring budget, by a woman. In this 1959-set film, adapted from a beloved novel by Jane Rule, straitlaced East Coast professor Vivian Bell (Helen Shaver) arrives in Reno to file for divorce but winds up catching the eye of someone new, the free-spirited young Cay (Patricia Charbonneau), touching off a slow seduction that unfolds against a breathtaking desert landscape. With undeniable chemistry between its two leads, an evocative jukebox soundtrack, and vivid cinematography by Robert Elswit, *Desert Hearts *beautifully exudes a sense of tender yearning and emotional candor.\n\n**Picks from the Video Store**\n\nBring home more swoony queer romance tonight on glorious physical media!\n\n*Love Lies Bleeding, Watermelon Woman, My Beautiful Laundrette*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Desert Hearts",
-      "start" : "2026-12-14T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4912784",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Donna Deitch",
-          "rawName" : "Desert Hearts",
-          "runtimeMinutes" : 91,
-          "year" : "1985"
-        }
       ]
     },
     {
@@ -2407,6 +2155,19 @@
       ]
     },
     {
+      "rawDescription" : "GARDENA CINEMA Presents... the 35th Anniversary of CHILD's PLAY 3 with Jeremy Sylvers a.k.a. \"Tyler\" and Producer Robert Latham Brown!",
+      "rawTitle" : "CHILD's PLAY 3: THE 35th ANNIVERSARY (Sun. 12\/13)",
+      "start" : "2026-12-14T04:00:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/childs-play-3-the-35th-anniversary-sun-1213-tickets-2004064496858",
+      "venueID" : "gardena",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawDescription" : "In the treacherous lands of FLARTOLA, there's one who is destined to unearth the great POOB. POOB FANTASY is a 3-episode animated series produced and created by Arius ZIaee for Adult Swim Smalls. The screening will be the world premiere of the series and will also feature short films from friends and collaborators of the project.\n\n## Featured filmmakers:\n\nArius Ziaee\nKate Renshaw-Lewis\nDallas Havoc\nHarrison Wyrick\nMaddie Forrest\nRobbie Pitts\nEric Ackerman\nJoe Sams\nJamie Griffiths\nGaspar Cello\nAlex Cline\nDame Darcy\nJamie Wolfe\n\n**SUNDAY, 12\/13 · 7:30 DOORS · 8:00 SCREENING**\n\n## FREE ADMISSION - attendance is on a first come, first serve basis once doors open at 7:30pm.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
       "rawTitle" : "POOB FANTASY Premiere! FREE SCREENING",
       "start" : "2026-12-14T04:00:00.000Z",
@@ -2439,19 +2200,6 @@
           "runtimeMinutes" : 94,
           "year" : "1996"
         }
-      ]
-    },
-    {
-      "rawDescription" : "GARDENA CINEMA Presents... the 35th Anniversary of CHILD's PLAY 3 with Producer & Second Unit Director Robert Latham Brown!",
-      "rawTitle" : "CHILD's PLAY 3: THE 35th ANNIVERSARY (Sun. 12\/13)",
-      "start" : "2026-12-14T04:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/childs-play-3-the-35th-anniversary-sun-1213-tickets-2004064496858",
-      "venueID" : "gardena",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -2509,26 +2257,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "René Cardona",
-      "feedRuntimeHint" : 78,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Spanish with English subtitles.*\n\nAfter a group of violent lepers escape from a sanitarium, robbing several farms, the town’s residents demand that the sheriff take action. Meanwhile, a local criminal joins forces with the lepers to commit even more robberies.\n\nFORMAT: DCP\n\nCOUNTRY: Mexico",
-      "rawTitle" : "Cinematic Void Presents LOS LEPROSOS Y EL SEXO",
-      "start" : "2026-12-15T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/cinematic-void-presents-los-leprosos-y-el-sexo-12-14-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "René Cardona",
-          "rawName" : "Cinematic Void Presents LOS LEPROSOS Y EL SEXO",
-          "runtimeMinutes" : 78,
-          "year" : "1970"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "William D. Caballero",
       "feedRuntimeHint" : 91,
       "rawDescription" : "**Producers**: William David Caballero,  Elaine Del Valle,  Brad Jones,  Erin Ploss-Campoamor\n\nDirector **William D. Caballero** and producer **Erin Ploss-Campoamor** in person at the December 14th screening!\n\nJoin us in the microcinema for one of the most heartfelt and imaginative documentaries of all time &#8211; William Caballero&#8217;s wonderfully creative and moving *TheyDream. TheyDream* is a deeply personal documentary presented in a variety of animation styles, that examines the transformative nature of grief, for the director, his mother, and other members of their tight knit Puerto Rican family in Fayetteville, North Carolina. As he revisits his past twenty years as a filmmaker who has employed an eclectic range of visual styles, he interweaves brand new animations with live action footage, in order to dig deeper than ever before and better understand why he makes the art that he does. Ultimately, this film becomes an intimate confession—not just about grief, but about the courage it takes to transform pain into art alongside the people we love most.",
@@ -2549,17 +2277,23 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-15T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4439?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "feedDirectorHint" : "René Cardona",
+      "feedRuntimeHint" : 78,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Spanish with English subtitles.*\n\nAfter a group of violent lepers escape from a sanitarium, robbing several farms, the town’s residents demand that the sheriff take action. Meanwhile, a local criminal joins forces with the lepers to commit even more robberies.\n\nFORMAT: DCP\n\nCOUNTRY: Mexico",
+      "rawTitle" : "Cinematic Void Presents LOS LEPROSOS Y EL SEXO",
+      "start" : "2026-12-15T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/cinematic-void-presents-los-leprosos-y-el-sexo-12-14-2026",
+      "venueID" : "losfeliz",
       "videoFormats" : [
-
+        "DCP"
       ],
       "works" : [
-
+        {
+          "director" : "René Cardona",
+          "rawName" : "Cinematic Void Presents LOS LEPROSOS Y EL SEXO",
+          "runtimeMinutes" : 78,
+          "year" : "1970"
+        }
       ]
     },
     {
@@ -2581,23 +2315,17 @@
       ]
     },
     {
-      "feedDirectorHint" : "Robert Altman",
-      "feedRuntimeHint" : 120,
-      "rawDescription" : "**Screenwriters**: Robert Altman, Warren Beatty, Brian McKay, Edmund Naughton\n\n**Producers**: Mitchell Brower, David Foster\n\nGet lost in this exquisite snowy dream of a western from master filmmaker Robert Altman &#8211; an atmospheric treasure centered on the lives, hardships, and triumphs of sex workers in the Wild West. Warren Beatty plays a sly and charismatic gambler who meets brilliant working girl Julie Christie and the two set out to found a modern brothel with protections for the workers and a healthy profit. But success can&#8217;t erase the dark realities of life that cling to all the desperate characters of this frontier town. With subtle wit, authentic emotion, stunning cinematography from Vilmos Zsigmund, and an iconic soundtrack from the legendary Leonard Cohen, *McCabe & Mrs. Miller* is a masterpiece on every level.\n\n**Picks from the Video Store**\n\nTake home more physical media from maestro Altman tonight!\n\n*M.A.S.H., California Split, The Long Goodbye*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "McCabe & Mrs. Miller",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-15T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918289",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4439?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "Digital"
+
       ],
       "works" : [
-        {
-          "director" : "Robert Altman",
-          "rawName" : "McCabe & Mrs. Miller",
-          "runtimeMinutes" : 120,
-          "year" : "1971"
-        }
+
       ]
     },
     {
@@ -2617,6 +2345,26 @@
           "rawName" : "The Shape of Water",
           "runtimeMinutes" : 123,
           "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Altman",
+      "feedRuntimeHint" : 120,
+      "rawDescription" : "**Screenwriters**: Robert Altman, Warren Beatty, Brian McKay, Edmund Naughton\n\n**Producers**: Mitchell Brower, David Foster\n\nGet lost in this exquisite snowy dream of a western from master filmmaker Robert Altman &#8211; an atmospheric treasure centered on the lives, hardships, and triumphs of sex workers in the Wild West. Warren Beatty plays a sly and charismatic gambler who meets brilliant working girl Julie Christie and the two set out to found a modern brothel with protections for the workers and a healthy profit. But success can&#8217;t erase the dark realities of life that cling to all the desperate characters of this frontier town. With subtle wit, authentic emotion, stunning cinematography from Vilmos Zsigmund, and an iconic soundtrack from the legendary Leonard Cohen, *McCabe & Mrs. Miller* is a masterpiece on every level.\n\n**Picks from the Video Store**\n\nTake home more physical media from maestro Altman tonight!\n\n*M.A.S.H., California Split, The Long Goodbye*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "McCabe & Mrs. Miller",
+      "start" : "2026-12-15T03:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918289",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Robert Altman",
+          "rawName" : "McCabe & Mrs. Miller",
+          "runtimeMinutes" : 120,
+          "year" : "1971"
         }
       ]
     },
@@ -2765,17 +2513,23 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "feedDirectorHint" : "Céline Sciamma",
+      "feedRuntimeHint" : 120,
+      "rawDescription" : "**Screenwriter:** Céline Sciamma\n\n**Producer: **Bénédicte Couvreur\n\nThe temperature may be dropping outside, but it’s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nPassion brews quietly between an artist and her subject, until together they create a space in which it can briefly flourish, in this sumptuous eighteenth-century romance from Céline Sciamma, one of contemporary French cinema’s most acclaimed auteurs. Summoned to an isolated seaside estate on a secret assignment, Marianne (Noémie Merlant) must find a way to paint a wedding portrait of Héloïse (Adèle Haenel), who is resisting chattel marriage, by furtively observing her. What unfolds in exquisite tension is an exchange of sustained gazes in which the two women come to know each other’s gestures, expressions, and bodies with rapturous intimacy, ultimately forging a subversive creative collaboration as well as a delirious romance. Charged with a yearning that almost transcends time and space, *Portrait of a Lady on Fire* mines the emotional and artistic possibilities that emerge when women can freely live together and see one another in a world without men.",
+      "rawTitle" : "Vidiots Hornyfest – Portrait of a Lady on Fire",
       "start" : "2026-12-17T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4441?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933208",
+      "venueID" : "vidiots",
       "videoFormats" : [
-
+        "Digital"
       ],
       "works" : [
-
+        {
+          "director" : "Céline Sciamma",
+          "rawName" : "Vidiots Hornyfest – Portrait of a Lady on Fire",
+          "runtimeMinutes" : 120,
+          "year" : "2019"
+        }
       ]
     },
     {
@@ -2793,6 +2547,24 @@
           "rawName" : "A War on Women",
           "runtimeMinutes" : 110,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-17T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-16-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -2819,39 +2591,15 @@
     {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-17T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-16-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4441?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "35mm"
+
       ],
       "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Céline Sciamma",
-      "feedRuntimeHint" : 120,
-      "rawDescription" : "**Screenwriter:** Céline Sciamma\n\n**Producer: **Bénédicte Couvreur\n\nThe temperature may be dropping outside, but it’s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nPassion brews quietly between an artist and her subject, until together they create a space in which it can briefly flourish, in this sumptuous eighteenth-century romance from Céline Sciamma, one of contemporary French cinema’s most acclaimed auteurs. Summoned to an isolated seaside estate on a secret assignment, Marianne (Noémie Merlant) must find a way to paint a wedding portrait of Héloïse (Adèle Haenel), who is resisting chattel marriage, by furtively observing her. What unfolds in exquisite tension is an exchange of sustained gazes in which the two women come to know each other’s gestures, expressions, and bodies with rapturous intimacy, ultimately forging a subversive creative collaboration as well as a delirious romance. Charged with a yearning that almost transcends time and space, *Portrait of a Lady on Fire* mines the emotional and artistic possibilities that emerge when women can freely live together and see one another in a world without men.",
-      "rawTitle" : "Vidiots Hornyfest – Portrait of a Lady on Fire",
-      "start" : "2026-12-17T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933208",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Céline Sciamma",
-          "rawName" : "Vidiots Hornyfest – Portrait of a Lady on Fire",
-          "runtimeMinutes" : 120,
-          "year" : "2019"
-        }
+
       ]
     },
     {
@@ -2929,19 +2677,6 @@
       ]
     },
     {
-      "rawDescription" : "Monthly short film festival. Watch and vote. Audience award to the best short film each month. Annual championship in DECEMBER.",
-      "rawTitle" : "MOVIE SCREENERS CLUB (Thu. 12\/17) 7:30pm",
-      "start" : "2026-12-18T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/movie-screeners-club-thu-1217-730pm-tickets-1654021636239",
-      "venueID" : "gardena",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
@@ -2960,11 +2695,11 @@
       ]
     },
     {
-      "rawDescription" : "Elia Suleiman's audacious, wildly inventive masterpiece blends surreal comedy, love across borders, and irreverent acts of resistance!",
-      "rawTitle" : "Elia Suleiman's DIVINE INTERVENTION (2002) — co-presented by Mizna",
+      "rawDescription" : "Monthly short film festival. Watch and vote. Audience award to the best short film each month. Annual championship in DECEMBER.",
+      "rawTitle" : "MOVIE SCREENERS CLUB (Thu. 12\/17) 7:30pm",
       "start" : "2026-12-18T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/elia-suleimans-divine-intervention-2002-co-presented-by-mizna-tickets-2004400254117",
-      "venueID" : "prs",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/movie-screeners-club-thu-1217-730pm-tickets-1654021636239",
+      "venueID" : "gardena",
       "videoFormats" : [
 
       ],
@@ -2979,6 +2714,19 @@
       "start" : "2026-12-18T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4442?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawDescription" : "Elia Suleiman's audacious, wildly inventive masterpiece blends surreal comedy, love across borders, and irreverent acts of resistance!",
+      "rawTitle" : "Elia Suleiman's DIVINE INTERVENTION (2002) — co-presented by Mizna",
+      "start" : "2026-12-18T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/elia-suleimans-divine-intervention-2002-co-presented-by-mizna-tickets-2004400254117",
+      "venueID" : "prs",
       "videoFormats" : [
 
       ],
@@ -3004,6 +2752,18 @@
       ]
     },
     {
+      "rawTitle" : "The White Reindeer",
+      "start" : "2026-12-18T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4401?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedRuntimeHint" : 120,
       "rawDescription" : "Brain Dead Studios presents O.V.A. Night, a surprise screening of obscure anime rarely seen on the big screen.\n\nO.V.A. (Original Video Animation) emerged in Japan during the home video boom of the 1980s. Released directly to home video, OVAs gave animators the freedom to work outside the usual restrictions of television and theatrical releases, opening the door to stranger stories, bigger ideas, and imagery that could never have made it onto TV. The result was some of the most ambitious, violent, experimental, and downright bizarre anime of the era.\n\nMany of these titles have never been properly restored or given a theatrical release, and we think they deserve to be played big, played loud, and seen with a crowd.",
       "rawTitle" : "O.V.A. Night – Vol. IV",
@@ -3018,18 +2778,6 @@
           "rawName" : "O.V.A. Night – Vol. IV",
           "runtimeMinutes" : 120
         }
-      ]
-    },
-    {
-      "rawTitle" : "The White Reindeer",
-      "start" : "2026-12-18T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4401?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -3169,22 +2917,20 @@
       ]
     },
     {
-      "feedDirectorHint" : "John Landis",
-      "feedRuntimeHint" : 117,
-      "rawDescription" : "**Screenw****riters:** Eddie Murphy, Barry W. Blaustein, David Sheffield\n\n**Producers**: George Folsey Jr., Robert D. Wachs\n\nJoin us all the way from Zamunda for one of the funniest movies ever made &#8211; *Coming to America*.\n\nIn search of a wife, Prince Akeem travels from his homeland of Zamunda to Queens, New York. Refusing to use his unlimited funds, Akeem finds (Arsenio Hall) himself a job at a fast food restaurant, a new look from the local barbershop, and the love of his life. Eddie Murphy stars as not one, but four hilarious characters in this royal romance that will leave you laughing for its duration. So, comb in some Soul-Glo and head down to McDowell&#8217;s for a comedy no one can deny!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Coming to America",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-19T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918291",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
       "videoFormats" : [
-        "Digital"
+        "35mm"
       ],
       "works" : [
         {
-          "director" : "John Landis",
-          "rawName" : "Coming to America",
-          "runtimeMinutes" : 117,
-          "year" : "1988"
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -3209,20 +2955,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "feedDirectorHint" : "John Landis",
+      "feedRuntimeHint" : 117,
+      "rawDescription" : "**Screenw****riters:** Eddie Murphy, Barry W. Blaustein, David Sheffield\n\n**Producers**: George Folsey Jr., Robert D. Wachs\n\nJoin us all the way from Zamunda for one of the funniest movies ever made &#8211; *Coming to America*.\n\nIn search of a wife, Prince Akeem travels from his homeland of Zamunda to Queens, New York. Refusing to use his unlimited funds, Akeem finds (Arsenio Hall) himself a job at a fast food restaurant, a new look from the local barbershop, and the love of his life. Eddie Murphy stars as not one, but four hilarious characters in this royal romance that will leave you laughing for its duration. So, comb in some Soul-Glo and head down to McDowell&#8217;s for a comedy no one can deny!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Coming to America",
       "start" : "2026-12-19T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918291",
+      "venueID" : "vidiots",
       "videoFormats" : [
-        "35mm"
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "John Landis",
+          "rawName" : "Coming to America",
+          "runtimeMinutes" : 117,
+          "year" : "1988"
         }
       ]
     },
@@ -3354,20 +3102,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Emmett Alston",
-      "feedRuntimeHint" : 85,
-      "rawTitle" : "New Year's Evil",
-      "start" : "2026-12-19T07:59:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4391?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Quentin Tarantino",
       "feedRuntimeHint" : 168,
       "rawTitle" : "The Hateful Eight",
@@ -3387,6 +3121,20 @@
       ]
     },
     {
+      "feedDirectorHint" : "Emmett Alston",
+      "feedRuntimeHint" : 85,
+      "rawTitle" : "New Year's Evil",
+      "start" : "2026-12-19T07:59:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4391?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Jeremiah S. Chechik",
       "feedRuntimeHint" : 97,
       "rawTitle" : "National Lampoon's Christmas Vacation",
@@ -3398,6 +3146,46 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Cimino",
+      "feedRuntimeHint" : 115,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nBridges was nominated for an Oscar for his role in this action-filled crime caper in which he plays Lightfoot, the naïve sidekick to the veteran bank robber Thunderbolt. The two revisit an old crime site after losing the loot the first time and decide to retrieve the stash. But some of the original robbers have different plans and it soon becomes every man for himself…\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
+      "rawTitle" : "THUNDERBOLT AND LIGHTFOOT",
+      "start" : "2026-12-19T18:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/thunderbolt-and-lightfoot-12-19-2026\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Cimino",
+          "rawName" : "THUNDERBOLT AND LIGHTFOOT",
+          "runtimeMinutes" : 115,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 86,
+      "rawDescription" : "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+      "rawTitle" : "The Muppet Christmas Carol",
+      "start" : "2026-12-19T21:00:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472070",
+      "venueID" : "braindead",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 86,
+          "year" : "1992"
+        }
       ]
     },
     {
@@ -3451,26 +3239,6 @@
           "rawName" : "Emmet Otter’s Jug-band Christmas + Pee-wee’s Playhouse Christmas Special",
           "runtimeMinutes" : 87,
           "year" : "1988"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brian Henson",
-      "feedRuntimeHint" : 86,
-      "rawDescription" : "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-      "rawTitle" : "The Muppet Christmas Carol",
-      "start" : "2026-12-19T21:00:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472070",
-      "venueID" : "braindead",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brian Henson",
-          "rawName" : "The Muppet Christmas Carol",
-          "runtimeMinutes" : 86,
-          "year" : "1992"
         }
       ]
     },
@@ -3534,26 +3302,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
-      "rawTitle" : "IT'S A WONDERFUL LIFE",
-      "start" : "2026-12-20T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-19-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "IT'S A WONDERFUL LIFE",
-          "runtimeMinutes" : 131,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Brian Henson",
       "feedRuntimeHint" : 85,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nThe Muppets’ rendition of Charles Dickens’ classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge’s eyes — and his heart — to the true meaning of Christmas.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Disney\n\nCOUNTRY: USA",
@@ -3590,6 +3338,26 @@
           "rawName" : "Tokyo Godfathers",
           "runtimeMinutes" : 93,
           "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
+      "rawTitle" : "IT'S A WONDERFUL LIFE",
+      "start" : "2026-12-20T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-19-2026",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Frank Capra",
+          "rawName" : "IT'S A WONDERFUL LIFE",
+          "runtimeMinutes" : 131,
+          "year" : "1946"
         }
       ]
     },
@@ -3634,36 +3402,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "François Ozon",
-      "feedRuntimeHint" : 111,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French with English subtitles.*\n\nAcademy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous… One of them is guilty. Which one is it?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: France",
-      "rawTitle" : "8 WOMEN",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/8-women-12-19-2026",
-      "venueID" : "losfeliz",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-19-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
       "videoFormats" : [
         "35mm"
       ],
       "works" : [
         {
-          "director" : "François Ozon",
-          "rawName" : "8 WOMEN",
-          "runtimeMinutes" : 111,
-          "year" : "2002"
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
-      ]
-    },
-    {
-      "rawDescription" : "Guy Maddin’s early masterpiece of mountain melodrama and madness — restored in beautiful 4K!",
-      "rawTitle" : "Guy Maddin's CAREFUL (1992)  — New Restoration of the Alpine Oddity!",
-      "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/guy-maddins-careful-1992-new-restoration-of-the-alpine-oddity-tickets-2005498263292",
-      "venueID" : "prs",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -3687,20 +3440,35 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "rawDescription" : "Guy Maddin’s early masterpiece of mountain melodrama and madness — restored in beautiful 4K!",
+      "rawTitle" : "Guy Maddin's CAREFUL (1992)  — New Restoration of the Alpine Oddity!",
       "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-19-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/guy-maddins-careful-1992-new-restoration-of-the-alpine-oddity-tickets-2005498263292",
+      "venueID" : "prs",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "François Ozon",
+      "feedRuntimeHint" : 111,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French with English subtitles.*\n\nAcademy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous… One of them is guilty. Which one is it?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: France",
+      "rawTitle" : "8 WOMEN",
+      "start" : "2026-12-20T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/8-women-12-19-2026",
+      "venueID" : "losfeliz",
       "videoFormats" : [
         "35mm"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "François Ozon",
+          "rawName" : "8 WOMEN",
+          "runtimeMinutes" : 111,
+          "year" : "2002"
         }
       ]
     },
@@ -3841,6 +3609,20 @@
       ]
     },
     {
+      "feedDirectorHint" : "Emmett Alston",
+      "feedRuntimeHint" : 85,
+      "rawTitle" : "New Year's Evil",
+      "start" : "2026-12-20T07:59:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4392?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Stanley Kubrick",
       "feedRuntimeHint" : 144,
       "rawTitle" : "The Shining",
@@ -3857,20 +3639,6 @@
           "runtimeMinutes" : 144,
           "year" : "1980"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Emmett Alston",
-      "feedRuntimeHint" : 85,
-      "rawTitle" : "New Year's Evil",
-      "start" : "2026-12-20T07:59:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4392?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -3908,26 +3676,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Nagisa Oshima",
-      "feedRuntimeHint" : 123,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In English and Japanese with English subtitles.*\n\nIn this captivating, skewed World War II drama from Nagisa Oshima, David Bowie regally embodies Celliers, a British officer interned by the Japanese as a POW. Rock star Ryuichi Sakamoto (who also composed this film’s hypnotic score) plays the camp commander, obsessed with the mysterious blond major, while Tom Conti is the British lieutenant colonel Lawrence, who tries to bridge the emotional and language divides between captor and prisoner. Also featuring actor-director Takeshi Kitano in his first dramatic role, MERRY CHRISTMAS MR. LAWRENCE is a multilayered, brutal, at times erotic tale of culture clash, and one of Oshima’s greatest successes.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: Japan\/UK\/New Zealand",
-      "rawTitle" : "MERRY CHRISTMAS MR. LAWRENCE",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/merry-christmas-mr-lawrence-12-20-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Nagisa Oshima",
-          "rawName" : "MERRY CHRISTMAS MR. LAWRENCE",
-          "runtimeMinutes" : 123,
-          "year" : "1983"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Takashi Yamazaki",
       "feedRuntimeHint" : 135,
       "rawDescription" : "**Screenwriter**: Takashi Yamazaki\n\n**Producers**: Minami Ichikawa,  Taichi Ueda\n\nThe King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
@@ -3944,6 +3692,26 @@
           "rawName" : "Godzilla Minus Zero",
           "runtimeMinutes" : 135,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nagisa Oshima",
+      "feedRuntimeHint" : 123,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In English and Japanese with English subtitles.*\n\nIn this captivating, skewed World War II drama from Nagisa Oshima, David Bowie regally embodies Celliers, a British officer interned by the Japanese as a POW. Rock star Ryuichi Sakamoto (who also composed this film’s hypnotic score) plays the camp commander, obsessed with the mysterious blond major, while Tom Conti is the British lieutenant colonel Lawrence, who tries to bridge the emotional and language divides between captor and prisoner. Also featuring actor-director Takeshi Kitano in his first dramatic role, MERRY CHRISTMAS MR. LAWRENCE is a multilayered, brutal, at times erotic tale of culture clash, and one of Oshima’s greatest successes.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: Japan\/UK\/New Zealand",
+      "rawTitle" : "MERRY CHRISTMAS MR. LAWRENCE",
+      "start" : "2026-12-20T21:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/merry-christmas-mr-lawrence-12-20-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Nagisa Oshima",
+          "rawName" : "MERRY CHRISTMAS MR. LAWRENCE",
+          "runtimeMinutes" : 123,
+          "year" : "1983"
         }
       ]
     },
@@ -4145,22 +3913,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Todd Haynes",
-      "feedRuntimeHint" : 118,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nTwo very different women fall in love in 1950s New York in this striking adaptation of Patricia Highsmith’s “The Price of Salt.” As a woman stuck in a loveless marriage and a young department store clerk, Cate Blanchett and Rooney Mara vanish into their respective roles with an intriguing balance of desire and caution.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Lionsgate\n\nCOUNTRY: UK\/USA",
-      "rawTitle" : "CAROL",
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "1947 • Frank Capra’s most beloved film did not become a holiday institution overnight, which makes its long afterlife all the more satisfying. James Stewart gives one of his richest performances, and the supporting cast makes the town of Bedford Falls feel like home. • Show begins with music on the Mighty Wurlitzer and an old fashioned sing-along.",
+      "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-21T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/carol-12-20-2026",
-      "venueID" : "losfeliz",
+      "ticketURL" : "https:\/\/www.oldtownmusichall.org\/all-programs",
+      "venueID" : "oldtown",
       "videoFormats" : [
-        "DCP"
+
       ],
       "works" : [
         {
-          "director" : "Todd Haynes",
-          "rawName" : "CAROL",
-          "runtimeMinutes" : 118,
-          "year" : "2015"
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 131,
+          "year" : "1946"
         }
       ]
     },
@@ -4185,26 +3953,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "1947 • Frank Capra’s most beloved film did not become a holiday institution overnight, which makes its long afterlife all the more satisfying. James Stewart gives one of his richest performances, and the supporting cast makes the town of Bedford Falls feel like home. • Show begins with music on the Mighty Wurlitzer and an old fashioned sing-along.",
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-21T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.oldtownmusichall.org\/all-programs",
-      "venueID" : "oldtown",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 131,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
       "feedRuntimeHint" : 105,
       "rawDescription" : "Roles for this dynamic “all Black” version of Georges Bizet’s opera and Oscar Hammerstein’s musical were sought after by most Black actors in Hollywood. Director Otto Preminger thought Dandridge was right for the role of good girl Cindy Lou. With the help of her sister and mother, Dandridge put on new clothes, earrings, a walk and a demeanor to convince Preminger that she could play the seductive, red-hot Carmen Jones. “My God, it’s Carmen!” Preminger is said to have declared when he saw her transformation.—*guest programmer Miriam Bale* \n\nDCP. Director: Otto Preminger. Screenwriter: Harry Kleiner. With: Harry Belafonte, Dorothy Dandridge, Pearl Bailey.",
       "rawTitle" : "Carmen Jones",
@@ -4219,6 +3967,26 @@
           "rawName" : "Carmen Jones",
           "runtimeMinutes" : 105,
           "year" : "1954"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nTwo very different women fall in love in 1950s New York in this striking adaptation of Patricia Highsmith’s “The Price of Salt.” As a woman stuck in a loveless marriage and a young department store clerk, Cate Blanchett and Rooney Mara vanish into their respective roles with an intriguing balance of desire and caution.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Lionsgate\n\nCOUNTRY: UK\/USA",
+      "rawTitle" : "CAROL",
+      "start" : "2026-12-21T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/carol-12-20-2026",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "CAROL",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
         }
       ]
     },
@@ -4383,6 +4151,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
+      "rawTitle" : "IT'S A WONDERFUL LIFE",
+      "start" : "2026-12-22T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-21-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Frank Capra",
+          "rawName" : "IT'S A WONDERFUL LIFE",
+          "runtimeMinutes" : 131,
+          "year" : "1946"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
@@ -4417,26 +4205,6 @@
           "rawName" : "Moonstruck",
           "runtimeMinutes" : 102,
           "year" : "1987"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
-      "rawTitle" : "IT'S A WONDERFUL LIFE",
-      "start" : "2026-12-22T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-21-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "IT'S A WONDERFUL LIFE",
-          "runtimeMinutes" : 131,
-          "year" : "1946"
         }
       ]
     },
@@ -4593,44 +4361,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Sean Baker",
-      "feedRuntimeHint" : 87,
-      "rawDescription" : "Nearly a decade before winning 4 Academy Awards for “Anora”, Sean Baker was lighting the Sundance film festival on fire with *Tangerine,* a true micro-budget “indie” famously filmed on an Iphone 5S. It’s Christmas Eve at a Donut Shop in Hollywood, and fresh-out-of-jail Transgender Sex Worker Sin-Dee is meeting up with best friend Alexandra, a fellow working girl, who proceeds to drop a bomb on her: Sin-Dee’s boyfriend and pimp, Chester, is cheating on her. The two set-off to find him, traversing through an electric landscape of seedy motels and Santa Monica Boulevard street scenes that make this a true Los Angeles movie. A punchy, raucous buddy comedy with a massive heart, with an ending shot that will make you want to call your own best friend.",
-      "rawTitle" : "Tangerine",
-      "start" : "2026-12-23T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472198",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Sean Baker",
-          "rawName" : "Tangerine",
-          "runtimeMinutes" : 87,
-          "year" : "2015"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-23T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-22-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Stanley Kubrick",
       "feedRuntimeHint" : 159,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nStanley Kubrick’s daring last film is a bracing psychosexual journey, a riveting suspense tale and a career milestone for stars Tom Cruise and Nicole Kidman. At a Christmas party hosted by wealthy, unconventional Victor Ziegler, provocative advances and innocent flirtations arouse suspicion as high-society physician Dr. William Harford and his sexy wife, Alice watch each other from a distance. Alone later, this seemingly perfect couple confront their intimate sexual fantasies — which don’t include each other. Caught between reality and illusion, jealousy and obsession, William struggles with his inner urges. Will he act on his erotic fantasies or keep them hidden deep inside? Sometimes a man can see more clearly with his EYES WIDE SHUT.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -4667,6 +4397,44 @@
           "rawName" : "Dreamgirls",
           "runtimeMinutes" : 130,
           "year" : "2006"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-22-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sean Baker",
+      "feedRuntimeHint" : 87,
+      "rawDescription" : "Nearly a decade before winning 4 Academy Awards for “Anora”, Sean Baker was lighting the Sundance film festival on fire with *Tangerine,* a true micro-budget “indie” famously filmed on an Iphone 5S. It’s Christmas Eve at a Donut Shop in Hollywood, and fresh-out-of-jail Transgender Sex Worker Sin-Dee is meeting up with best friend Alexandra, a fellow working girl, who proceeds to drop a bomb on her: Sin-Dee’s boyfriend and pimp, Chester, is cheating on her. The two set-off to find him, traversing through an electric landscape of seedy motels and Santa Monica Boulevard street scenes that make this a true Los Angeles movie. A punchy, raucous buddy comedy with a massive heart, with an ending shot that will make you want to call your own best friend.",
+      "rawTitle" : "Tangerine",
+      "start" : "2026-12-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472198",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Sean Baker",
+          "rawName" : "Tangerine",
+          "runtimeMinutes" : 87,
+          "year" : "2015"
         }
       ]
     },
@@ -4783,22 +4551,20 @@
       ]
     },
     {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
-      "rawTitle" : "IT'S A WONDERFUL LIFE",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-23-2026",
-      "venueID" : "aero",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-23-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
       "videoFormats" : [
         "35mm"
       ],
       "works" : [
         {
-          "director" : "Frank Capra",
-          "rawName" : "IT'S A WONDERFUL LIFE",
-          "runtimeMinutes" : 131,
-          "year" : "1946"
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -4823,20 +4589,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
+      "rawTitle" : "IT'S A WONDERFUL LIFE",
       "start" : "2026-12-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-23-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-23-2026",
+      "venueID" : "aero",
       "videoFormats" : [
         "35mm"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "Frank Capra",
+          "rawName" : "IT'S A WONDERFUL LIFE",
+          "runtimeMinutes" : 131,
+          "year" : "1946"
         }
       ]
     },
@@ -5000,24 +4768,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-25T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-24-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Tim Burton",
       "feedRuntimeHint" : 126,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen a corrupt businessman and the grotesque Penguin plot to take control of Gotham City, only Batman can stop them, while the Catwoman has her own agenda.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -5034,6 +4784,24 @@
           "rawName" : "BATMAN RETURNS",
           "runtimeMinutes" : 126,
           "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-25T03:00:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-24-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -5228,6 +4996,24 @@
       ]
     },
     {
+      "feedRuntimeHint" : 70,
+      "rawDescription" : "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! *CatVideoFest* is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. *CatVideoFest* is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.\n\nTo support our feline friends, we are highlighting the work of [Tail Town Cat Cafe](https:\/\/www.tailtowncats.com\/), who house adoption-ready cats from [Kitten Rescue of Los Angeles](https:\/\/kittenrescue.org\/) and help to find them amazing families and homes. To support their mission, please visit their website or their wish list by clicking [here](https:\/\/www.amazon.com\/hz\/wishlist\/ls\/1SG1NXK67DON1\/ref=hz_ls_biz_ex) or [here](https:\/\/www.chewy.com\/g\/tail-town-cats_b122796640).\n\n**Picks from the Video Store**\n\nWe&#8217;ve got more non-streaming kitties for your viewing pleasure on glorious physical media!\n\n*Standard of Perfection: Show Cats, Cat Dancers, Cat Soup*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "CatVideoFest 2026",
+      "start" : "2026-12-26T21:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044012",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "rawName" : "CatVideoFest 2026",
+          "runtimeMinutes" : 70,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Altman",
       "feedRuntimeHint" : 105,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nBrewster McCloud lives deep within the cavernous underground of the Houston Astrodome, but his dreams rise much higher. He aims to fly. Not in a plane. But with strapped-on wings he’s designing—encouraged by a mysterious woman who may be his guardian angel.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -5248,20 +5034,22 @@
       ]
     },
     {
-      "feedRuntimeHint" : 70,
-      "rawDescription" : "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! *CatVideoFest* is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. *CatVideoFest* is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.\n\nTo support our feline friends, we are highlighting the work of [Tail Town Cat Cafe](https:\/\/www.tailtowncats.com\/), who house adoption-ready cats from [Kitten Rescue of Los Angeles](https:\/\/kittenrescue.org\/) and help to find them amazing families and homes. To support their mission, please visit their website or their wish list by clicking [here](https:\/\/www.amazon.com\/hz\/wishlist\/ls\/1SG1NXK67DON1\/ref=hz_ls_biz_ex) or [here](https:\/\/www.chewy.com\/g\/tail-town-cats_b122796640).\n\n**Picks from the Video Store**\n\nWe&#8217;ve got more non-streaming kitties for your viewing pleasure on glorious physical media!\n\n*Standard of Perfection: Show Cats, Cat Dancers, Cat Soup*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "CatVideoFest 2026",
-      "start" : "2026-12-26T21:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044012",
-      "venueID" : "vidiots",
+      "feedDirectorHint" : "Peter Bogdanovich",
+      "feedRuntimeHint" : 102,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nDirector Peter Bogdanovich’s Depression-era tale of confidence man Ryan O’Neal and his young daughter (Tatum O’Neal, who won a Best Supporting Actress Oscar) fleecing naive citizens from town to town in the American Midwest is rendered in glistening and appropriately gritty black, gray and white tones by cinematographer Laszlo Kovacs. Co-starring Madeline Kahn and John Hillerman.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
+      "rawTitle" : "PAPER MOON",
+      "start" : "2026-12-26T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/paper-moon-12-26-2026\/",
+      "venueID" : "aero",
       "videoFormats" : [
-        "Digital"
+        "DCP"
       ],
       "works" : [
         {
-          "rawName" : "CatVideoFest 2026",
-          "runtimeMinutes" : 70,
-          "year" : "2026"
+          "director" : "Peter Bogdanovich",
+          "rawName" : "PAPER MOON",
+          "runtimeMinutes" : 102,
+          "year" : "1973"
         }
       ]
     },
@@ -5601,26 +5389,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Robert Zemeckis",
-      "feedRuntimeHint" : 116,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen teenager Marty McFly is blasted to 1955 in the DeLorean time machine created by the eccentric Doc Brown, he finds himself mixed up in a time-shattering chain reaction that could vaporize his future—and leave him trapped in the past.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: USA",
-      "rawTitle" : "BACK TO THE FUTURE",
-      "start" : "2026-12-28T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/back-to-the-future-12-27-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Robert Zemeckis",
-          "rawName" : "BACK TO THE FUTURE",
-          "runtimeMinutes" : 116,
-          "year" : "1985"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Peter Jackson",
       "feedRuntimeHint" : 179,
       "rawDescription" : "**Screenwriters**: Philippa Boyens, Stephen Sinclair from the novels by J.R.R. Tolkien\n\n**Producers**: Fran Walsh,  Barrie M. Osborne, Eric Monette\n\nVidiots is finally bringing you the full day of hobbits, wizards, elves and masterful fantasy you&#8217;ve been asking for with an entire day of Peter Jackson&#8217;s original epic *Lord of the Rings* trilogy! Continue on the magical journey with *The Two Towers!*\n\nFrodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring&#8211;but on separate paths. Their destinies lie at two towers &#8211; Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron&#8217;s fortress at Barad-dur, deep within the dark lands of Mordor.\n\nAnd the magic doesn&#8217;t stop there! Join us for all three (separate tickets required) all day!\n\n[The Fellowship of the Ring](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-fellowship-of-the-ring\/) &#8211; 12:00pm\n\n[The Two Towers](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-two-towers\/) &#8211; 4:00pm\n\n[The Return of the King](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-return-of-the-king\/) &#8211; 7:45pm\n\nJoin us for all three and get a free surprise from the Box Office when you show them your tickets!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
@@ -5637,6 +5405,26 @@
           "rawName" : "The Lord of the Rings: The Two Towers",
           "runtimeMinutes" : 179,
           "year" : "2002"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Zemeckis",
+      "feedRuntimeHint" : 116,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen teenager Marty McFly is blasted to 1955 in the DeLorean time machine created by the eccentric Doc Brown, he finds himself mixed up in a time-shattering chain reaction that could vaporize his future—and leave him trapped in the past.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: USA",
+      "rawTitle" : "BACK TO THE FUTURE",
+      "start" : "2026-12-28T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/back-to-the-future-12-27-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Robert Zemeckis",
+          "rawName" : "BACK TO THE FUTURE",
+          "runtimeMinutes" : 116,
+          "year" : "1985"
         }
       ]
     },
@@ -5779,6 +5567,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lenny Abrahamson",
+      "feedRuntimeHint" : 95,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In English, French and German with English subtitles.*\n\nMichael Fassbender stars as Frank, a genius rock musician who performs wearing a giant fake head that he never removes. Things get rocky between his protective bandmate Clara (Maggie Gyllenhaal) and newcomer Jon (Domhnall Gleeson), who is convinced they’re meant for stardom. The band lands their biggest gig, but are they ready? And is the world?\n\nFORMAT: DCP\n\nDISTRIBUTOR: Magnolia Pictures\n\nCOUNTRY: Ireland\/UK",
+      "rawTitle" : "FRANK",
+      "start" : "2026-12-28T06:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/frank-12-27-2026\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Lenny Abrahamson",
+          "rawName" : "FRANK",
+          "runtimeMinutes" : 95,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Pedro Almodóvar",
       "feedRuntimeHint" : 111,
       "rawDescription" : "**Screenwriter**: Pedro Almodóvar\n\n**Producer**: Agustín Almodóvar\n\nMay your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories. \n\nBitter* Christmas *tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl&#8217;s alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can&#8217;t help but also look at the people who make up his most intimate universe: his partner and his assistant. \n\nWith a color palette that rivals his films from the 1980s, and all the melodrama, humor, meta fiction, and a masterful sweep of interconnected stories and stories within stories, *Bitter Christmas* is a true cinematic gift from one of the greatest to ever do it!",
@@ -5859,22 +5667,20 @@
       ]
     },
     {
-      "feedDirectorHint" : "Luca Guadagnino",
-      "feedRuntimeHint" : 132,
-      "rawDescription" : "**Screenwriters**: James Ivory,  Luca Guadagnino,  Walter Fasano from the novel by André Aciman\n\n**Producers**: Peter Spears,  Luca Guadagnino,  Emilie Georges,  Rodrigo Teixeira, Marco Morabito\n\nThe temperature may be dropping outside, but it’s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nJoin Vidiots somewhere in Northern Italy for the final installment of Luca Guadagnino’s Desire Trilogy, ***Call Me By Your Name***. This languidly sensuous and achingly romantic portrait of forbidden first love follows 17-year-old American, Elio Perlman (Timothée Chalamet in an outstanding breakout performance) during a lazy summer at his parents’ Italian villa. His life is interrupted by the arrival of Oliver, a 24-year-old graduate student working with Elio’s father whose good looks and easy charm pique Elio’s curiosity. A quiet tension between the two slowly builds into something far more passionate as Elio tries to make sense of his feelings before time runs out. Based on the best-selling novel by Andre Aciman and with a screenplay from the legendary James Ivory, ***Call Me By Your Name ***is a poignant, often profound coming-of-age romance. Bring your peaches and watch it with us on the big screen!\n\n**Picks from the Video Store**\n\nTake home all the Luca you can watch on glorious physical media!\n\n*I Am Love, Challengers, Queer*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Vidiots Hornyfest – Call Me by Your Name",
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933227",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-28-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
       "videoFormats" : [
-        "Digital"
+        "35mm"
       ],
       "works" : [
         {
-          "director" : "Luca Guadagnino",
-          "rawName" : "Vidiots Hornyfest – Call Me by Your Name",
-          "runtimeMinutes" : 132,
-          "year" : "2017"
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -5899,20 +5705,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "feedDirectorHint" : "Luca Guadagnino",
+      "feedRuntimeHint" : 132,
+      "rawDescription" : "**Screenwriters**: James Ivory,  Luca Guadagnino,  Walter Fasano from the novel by André Aciman\n\n**Producers**: Peter Spears,  Luca Guadagnino,  Emilie Georges,  Rodrigo Teixeira, Marco Morabito\n\nThe temperature may be dropping outside, but it’s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nJoin Vidiots somewhere in Northern Italy for the final installment of Luca Guadagnino’s Desire Trilogy, ***Call Me By Your Name***. This languidly sensuous and achingly romantic portrait of forbidden first love follows 17-year-old American, Elio Perlman (Timothée Chalamet in an outstanding breakout performance) during a lazy summer at his parents’ Italian villa. His life is interrupted by the arrival of Oliver, a 24-year-old graduate student working with Elio’s father whose good looks and easy charm pique Elio’s curiosity. A quiet tension between the two slowly builds into something far more passionate as Elio tries to make sense of his feelings before time runs out. Based on the best-selling novel by Andre Aciman and with a screenplay from the legendary James Ivory, ***Call Me By Your Name ***is a poignant, often profound coming-of-age romance. Bring your peaches and watch it with us on the big screen!\n\n**Picks from the Video Store**\n\nTake home all the Luca you can watch on glorious physical media!\n\n*I Am Love, Challengers, Queer*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Vidiots Hornyfest – Call Me by Your Name",
       "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-28-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933227",
+      "venueID" : "vidiots",
       "videoFormats" : [
-        "35mm"
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "Luca Guadagnino",
+          "rawName" : "Vidiots Hornyfest – Call Me by Your Name",
+          "runtimeMinutes" : 132,
+          "year" : "2017"
         }
       ]
     },
@@ -5987,6 +5795,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin Brest",
+      "feedRuntimeHint" : 122,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nJack Walsh is a tough ex-cop turned bounty hunter. Jonathan “The Duke” Mardukas is an accountant who embezzled $15 million from the Mob, gave it to charity and then jumped bail. Jack will make $100,000 if he can get The Duke to L.A. alive, but it turns into a cross-country chase. If someone else doesn’t do the job, these two unlikely partners may end up killing each other. \n\nFORMAT: 35mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: USA",
+      "rawTitle" : "MIDNIGHT RUN",
+      "start" : "2026-12-30T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/midnight-run-12-29-2026\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Brest",
+          "rawName" : "MIDNIGHT RUN",
+          "runtimeMinutes" : 122,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Pedro Almodóvar",
       "feedRuntimeHint" : 111,
       "rawDescription" : "**Screenwriter**: Pedro Almodóvar\n\n**Producer**: Agustín Almodóvar\n\nMay your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories. \n\nBitter* Christmas *tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl&#8217;s alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can&#8217;t help but also look at the people who make up his most intimate universe: his partner and his assistant. \n\nWith a color palette that rivals his films from the 1980s, and all the melodrama, humor, meta fiction, and a masterful sweep of interconnected stories and stories within stories, *Bitter Christmas* is a true cinematic gift from one of the greatest to ever do it!",
@@ -6025,26 +5853,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Paul Thomas Anderson",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "In 1950s London, renowned British dressmaker Reynolds Woodcock comes across Alma, a young, strong-willed woman, who soon becomes ever present in his life as his muse and lover.",
-      "rawTitle" : "Phantom Thread",
-      "start" : "2026-12-30T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472261",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Paul Thomas Anderson",
-          "rawName" : "Phantom Thread",
-          "runtimeMinutes" : 130,
-          "year" : "2017"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Jonathan Frakes",
       "feedRuntimeHint" : 111,
       "rawDescription" : "**Screenwriters**: Brannon Braga, Ronald D. Moore, Rick Berman\n\n**Producer**: Rick Berman\n\nVidiots remembers our beloved interstellar captain, **Sir Patrick Stewart**, with a special screening of ***Star Trek: First Contact***!\n\nBeam yourself to the starship Vidiots for an adventure into the final frontier with the crew of the intergalactic Enterprise. The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise pursue the Borg back in time to prevent the invaders from changing Federation history and assimilating the galaxy. So gather your crew for an experience that&#8217;s going to be out of this world!\n\n**Picks from the Video Store**\n\nTake home more Patrick Stewart classics and deep cuts on glorious physical media!\n\n*The Devil&#8217;s Disciple, A Christmas Carol, Lady Jane*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
@@ -6061,6 +5869,26 @@
           "rawName" : "Star Trek: First Contact",
           "runtimeMinutes" : 111,
           "year" : "1996"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawDescription" : "In 1950s London, renowned British dressmaker Reynolds Woodcock comes across Alma, a young, strong-willed woman, who soon becomes ever present in his life as his muse and lover.",
+      "rawTitle" : "Phantom Thread",
+      "start" : "2026-12-30T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472261",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
         }
       ]
     },
@@ -6135,26 +5963,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Paul Thomas Anderson",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "**Screenwriter**: Paul Thomas Anderson\n\n**Producers**: JoAnne Sellar,  Paul Thomas Anderson,  Megan Ellison,  Daniel Lupi\n\nJoin us for Paul Thomas Anderson&#8217;s fashionable masterpiece *Phantom Thread*. Renowned dressmaker Reynolds Woodcock and his sister Cyril are at the center of British fashion in 1950s London &#8212; dressing royalty, movie stars, heiresses, socialites and debutantes. Women come and go in Woodcock&#8217;s life, providing the confirmed bachelor with inspiration and companionship. His carefully tailored existence soon gets disrupted by Alma, a young and strong-willed woman who becomes his muse and lover. An exquisite feast of sumptuous set and (Oscar-winning) costume pieces and astounding performances from Daniel Day-Lewis and Vicky Krieps, this torturous romance is a marvel for the senses.\n\n**Picks from the Video Store**\n\nGo home with Daniel Day-Lewis tonight and these phenomenal performances and more!\n\n*My Beautiful Laundrette, There Will be Blood, A Room with a View*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Phantom Thread",
-      "start" : "2026-12-31T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933285",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Paul Thomas Anderson",
-          "rawName" : "Phantom Thread",
-          "runtimeMinutes" : 130,
-          "year" : "2017"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 139,
       "rawDescription" : "Rules #1 and #2 prevent me from saying anything more about this.",
@@ -6189,6 +5997,26 @@
           "director" : "David Fincher",
           "rawName" : "The Further Mis-Adventures of Cliff Booth",
           "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawDescription" : "**Screenwriter**: Paul Thomas Anderson\n\n**Producers**: JoAnne Sellar,  Paul Thomas Anderson,  Megan Ellison,  Daniel Lupi\n\nJoin us for Paul Thomas Anderson&#8217;s fashionable masterpiece *Phantom Thread*. Renowned dressmaker Reynolds Woodcock and his sister Cyril are at the center of British fashion in 1950s London &#8212; dressing royalty, movie stars, heiresses, socialites and debutantes. Women come and go in Woodcock&#8217;s life, providing the confirmed bachelor with inspiration and companionship. His carefully tailored existence soon gets disrupted by Alma, a young and strong-willed woman who becomes his muse and lover. An exquisite feast of sumptuous set and (Oscar-winning) costume pieces and astounding performances from Daniel Day-Lewis and Vicky Krieps, this torturous romance is a marvel for the senses.\n\n**Picks from the Video Store**\n\nGo home with Daniel Day-Lewis tonight and these phenomenal performances and more!\n\n*My Beautiful Laundrette, There Will be Blood, A Room with a View*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Phantom Thread",
+      "start" : "2026-12-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933285",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
         }
       ]
     },
@@ -6425,6 +6253,66 @@
       ]
     },
     {
+      "feedRuntimeHint" : 75,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006017647785?aff=oddtdtcreator)**\n\nProduced in New York by National Telefilm Associates, the short-lived syndicated series *One Night Stand* (1959) offered home viewers a virtual front-row seat for nightclub-style entertainment starring the top talent of the day. Featuring guests ranging from comedian Lenny Bruce to jazz maestro Lionel Hampton, the program embraced the small-screen limitations of television, presenting gifted artists framed tightly in a smoky, intimate setting. In a 1959 review, the *Chicago Defender* aptly described the program’s claustrophobic-cool, beatnik-like mise-en-scène as “a basement club, the kind where you knock twice, where jazz sifts through the railings and comes up to the street.”\n\nThe Archive presents two complete episodes of *One Night Stand*, mostly unseen since their original broadcast, showcasing the immeasurable charisma and talents of icons Della Reese and Diahann Carroll, alongside the innovative sounds of the Modern Jazz Quartet. Preserved by the Archive from 2 inch videotapes, these two rare programs document the emerging stardom of Reese and Carroll and the evolution of a still-young television medium transmitting vibrant music and culture to the masses.\n\n*Programmed and notes written by John H. Mitchell Television Curator Mark Quigley.* \n\n*Made possible by the John H. Mitchell Television Programming Endowment.*\n\n*Preserved from an original 2 in. videotape*\n\nDiscovered singing in church at age 13 by legend Mahalia Jackson, Della Reese memorably reunites here with the Meditation Singers gospel group, which she had joined as a young adult. Alongside the crack backing of the Emmett Berry Five, future superstar Reese conquers pop standards and the blues, including an electric performance of “St. James Infirmary.” As a bonus, Reese’s curated genre selections are incisively punctuated by historical context from noted historian and *Village Voice* columnist Nat Hentoff. \n\nSyndicated. Production: NTA. Executive Producer: Louis Melamed. Director: Don Horan. With: Nat Hentoff, Della Reese, the Meditation Singers, the Emmett Berry Five. \n\n*Preserved by the UCLA Film & Television Archive. Engineering services by Research Video. *\n\n*Preserved from an original 2 in. videotape*\n\n*Variety* hailed future superstar and Tony Award winner Diahann Carroll’s performance in this broadcast, declaring the artist “a stunningly talented vocalite endowed with style and sensitivity.” Highlights include Carroll’s interpretations of tunes associated with Judy Garland (“The Trolley Song,” “Over the Rainbow”) and selections from *Porgy and Bess*. Also notable is a segment featuring the pioneering Modern Jazz Quartet accompanying acclaimed modern dancers Walter Nicks and Frances Taylor. The expert backing of the Nat Jones Trio further amplifies the program (Jones would later play the famous saxophone solo on the iconic recording “I Got You (I Feel Good)” by James Brown).\n\nSyndicated. Production: NTA. Executive Producer: Louis Melamed. Director: Don Luftig. With: Roger Price, Diahann Carroll, Modern Jazz Quartet, Walter Nicks, Frances Taylor, The Nat Jones Trio. \n\n*Preserved by the UCLA Film & Television Archive. Engineering services by CBS Media Exchange. *",
+      "rawTitle" : "One Night Stand: Della Reese, Diahann Carroll and the Modern Jazz Quartet",
+      "start" : "2027-01-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/one-night-stand-della-reese-diahann-carroll-modern-jazz-quartet-2027-01-22\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, B&W",
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "One Night Stand: “A Portrait of Della Reese”",
+          "runtimeMinutes" : 75,
+          "year" : "1959"
+        },
+        {
+          "rawName" : "One Night Stand: Diahann Carroll",
+          "runtimeMinutes" : 77,
+          "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 112,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014474293?aff=oddtdtcreator)**\n\nFilm and theater star Federico Luppi had been blacklisted for five years by the Argentine government until writer-director Adolfo Aristarain cast him in this politically charged thriller about a one-time union activist who hides his past to get a demolition job for a government-backed mining company. Quickly fed up with toeing the corporate line, he joins another worker in a plot to exploit its horrific safety record for a big cash payout, putting him in the crosshairs of the country’s most corrupt and powerful oligarch. \n\nDirector: Adolfo Aristarain. Screenwriter: Adolfo Aristarain. With: Federico Luppi, Julio De Grazia, Ulises Dumont. \n\n*Print from the UCLA Film & Television Archive.*",
+      "rawTitle" : "Time for Revenge",
+      "start" : "2027-01-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/time-for-revenge-2027-01-23\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Time for Revenge",
+          "runtimeMinutes" : 112,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 72,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/archive-talks-record-of-a-tenement-gentleman-1947-tickets-2006013762163?aff=oddtdtcreator)**\n\n“In this highly original and richly illustrated work, Daisuke Miyao examines the work of master filmmaker Yasujiro Ozu from fresh perspectives.”—Tom Gunning, author of *The Attractions of the Moving Image: Essays on History, Theory, and the Avant-Garde*\n\nIn his latest book, *Ozu and the Ethics of Indeterminacy*, film scholar Daisuke Miyao reexamines the development of film studies as an academic discipline and formulates provocative paths for its future through insightful rereadings of key films by Japanese master filmmaker Yasujirō Ozu. In the post-WWII 20th century, European and American critics and scholars frequently mobilized Ozu’s work in the often contentious debates that surrounded the emergence of those theoretical frameworks that would form the foundations of the field: auteurism, structuralism, neoformalism. In his new analysis of Ozu films such as *Record of a Tenement Gentleman *(1947), *Floating Weeds* (1959) and the Noriko Trilogy (*Late Spring*, 1949; *Early Summer*, 1951; and *Tokyo Story*, 1953), Miyao describes the openness of Ozu’s style as an “ethics of indeterminacy” through an analysis, he argues, that offers a way beyond auteurism and culturalism toward a more interdisciplinary, “multi-directional dialogue on the study of cinema.” And, as one might expect from the author of *Cinema Is a Cat: A Cat Lover's Introduction to Film Studies*, on-screen felines play a significant role along the way.\n\n*Programmed and notes written by **Senior Public Programmer Paul Malcolm.*\n\nOn a small, ramshackle street in postwar Japan, a widow begrudgingly takes in a taciturn young boy seemingly abandoned by his family. Recurring shots of other young boys killing time around the city suggest a social problem film but co-writer and director Yasujirō Ozu eschews systemic analysis in favor of a slow accumulation of everyday details that well into a deeply affecting portrait of loss, care and personal transformation. \n\nDCP. Director: Yasujirō Ozu. Screenwriters: Tadao Ikeda, Yasujirō Ozu. With: Chōko Iida, Hōhi Aoki, Mitsuko Yoshikawa.",
+      "rawTitle" : "Record of a Tenement Gentleman",
+      "start" : "2027-01-25T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/record-of-a-tenement-gentleman-2027-01-24\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Record of a Tenement Gentleman",
+          "runtimeMinutes" : 72,
+          "year" : "1947"
+        }
+      ]
+    },
+    {
       "rawTitle" : "LA Filmforum: Paul Sharits, A Documentary by François Miron",
       "start" : "2027-01-25T03:30:00.000Z",
       "ticketURL" : "https:\/\/dice.fm\/event\/6b0dff5a30785600018d347e",
@@ -6455,6 +6343,132 @@
           "rawName" : "Cinematic Void Presents THE EYES OF LAURA MARS",
           "runtimeMinutes" : 104,
           "year" : "1978"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 112,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014643800?aff=oddtdtcreator)**\n\nCelebrated Argentine screenwriter and playwright Aída Bortnik began work on the script that would become *The Official Story* in 1983 before the military regime was forced from power and she recalled in interviews at the time that she wrote while armed men outside surveilled her home. The devastating portrait of an upper-class woman (Norma Aleandro) forced to confront her complicity in the regime’s disappearance of thousands of people — including children, separated from their parents — in the Dirty War, *The Official Story* became the first Argentinian film to win an Oscar. \n\nDirector: Luis Puenzo. Screenwriters: Aída Bortnik, Luis Puenzo. With: Norma Aleandro, Héctor Alterio, Hugo Arana. \n\n*Print from the UCLA Film & Television Archive.*",
+      "rawTitle" : "The Official Story",
+      "start" : "2027-01-30T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/official-story-2027-01-29\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "The Official Story",
+          "runtimeMinutes" : 112,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 90,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014955733?aff=oddtdtcreator)**\n\nFrank Borzage bathes this masterful story in cinematic poetry, set against the backdrop of darkness. In nightmarish vignettes, Borzage shows the torment that Danny (Dane Clark) endures throughout his youth from the children of the town. Based on a story by Theodore Strauss that would later be turned into a novel, *Moonrise* is a film of revenge and redemption. Will the sins of the father further tarnish his son, or will he choose a different path?\n\nDirector: Frank Borzage. Screenwriter: Charles F. Haas. With: Dane Clark, Gail Russell, Ethel Barrymore. \n\n*Restored by the UCLA Film & Television Archive with funding provided by the American Film Institute\/National Endowment for the Arts Preservation Grants Program and Republic Pictures.*\n\nTheater director Peter Kass’ only feature, *Time of the Heathen *is a psychological drama set four years after the bombing of Hiroshima. A lonely drifter and a young deaf mute boy must work together while on the run from a father and son duo in this gaunt, nightmarish Southern Gothic portrayal of American rural life. Kass, along with cinematographer and visual artist Ed Emshwiller, evoke guilt and violence through haunting images in this profoundly disquieting film. \n\nDCP. Director: Peter Kass. Screenwriter: Calvin Floyd. With: John Heffernan, Stewart Heller, Barry Collins.\n\n*Restoration funded by Ron and Suzanne Naples. Restored by the UCLA Film & Television Archive and Lightbox Film Center, University of the Arts from the 35mm original picture and track negatives, and the original ¼ in. stereo master recording of Lejaren Hiller’s score. Laboratory services by illuminate Hollywood, Corpus Fluxus, Audio Mechanics. Special thanks to the British Film Institute, Swedish Film Institute, Sousa Archives and University of Illinois Library, Jesse Pires, Sam Kass.*\n\n*Programmed and notes written by Theater Manager Lauren Brown.*",
+      "rawTitle" : "Moonrise \/ Time of the Heathen",
+      "start" : "2027-01-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/moonrise-time-of-the-heathen-2027-01-30\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, B&W",
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Moonrise",
+          "runtimeMinutes" : 90,
+          "year" : "1948"
+        },
+        {
+          "rawName" : "Time of the Heathen",
+          "runtimeMinutes" : 75,
+          "year" : "1961"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 125,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014708995?aff=oddtdtcreator)**\n\nA producer on *The Official Story*, Marcelo Piñeyro made his directorial debut in 1993 with a script by Aída Bortnik. His third feature, *Burnt Money*, co-written with Marcelo Figueras, exemplifies the independent turn that marked the New Argentine Cinema with its embrace of characters at the edges of Argentinian society. Set in 1965 and based on a true story, this queer crime thriller plunges headlong into *amour fou *with “The Twins” (Leonardo Sbaraglia, Eduardo Noriega), a pair of criminal lovers on the run after an armored car robbery. \n\nDirector: Marcelo Piñeyro. Screenwriters: Marcelo Figueras, Marcelo Piñeyro. With: Leonardo Sbaraglia, Eduardo Noriega, Pablo Echarri. \n\n*Print from the UCLA Film & Television Archive. *",
+      "rawTitle" : "Burnt Money",
+      "start" : "2027-02-01T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/burnt-money-2027-01-31\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Burnt Money",
+          "runtimeMinutes" : 125,
+          "year" : "2000"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 80,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006017032946?aff=oddtdtcreator)**\n\nAs the 80th anniversary of the 1947 House Un-American Activities Committee (HUAC) hearings, which inaugurated the Hollywood Blacklist, approaches, this program reconsiders Blacklist history through the friendship and political solidarities of Lena Horne and Paul Robeson. Two of their generation’s most prominent Black performers, Horne and Robeson understood stardom as more than a vehicle for individual success: their artistic practices and political commitments connected struggles for racial justice to broader movements for working-class solidarity, anti-colonial liberation and internationalism.\n\nBringing together Horne’s performance in a short musical film and a rarely screened feature from Robeson’s British film career in the 1930s, this program examines activist stardom as a form of political intervention. The friendship of these two performers offers an entry point into the multiracial political networks and cultural worlds often missing from conventional accounts of the Hollywood Blacklist.\n\nThe Blacklist was not simply a campaign of professional exclusion, but an apparatus of surveillance and repression directed at the internationalist affiliations and political solidarities sustaining multiracial organizing. Robeson’s passport revocation and Horne’s 1950 blacklisting reveal how Cold War repression operated across state and entertainment institutions to constrain Black performers’ political affiliations, mobility and professional lives.\n\n80 years after HUAC and against contemporary efforts to police dissent and restrict civil liberties, Lena Horne and Paul Robeson’s legacies invite us to reconsider the Blacklist as an assault on internationalist solidarity and to recognize cinema as a site of political contestation and collective struggle.\n\n*Programmed and notes written by UCLA Cinema and Media Studies Ph.D. student Noura Alaboudi.*\n\nLena Horne stars in this short musical film about a group of nightclub kitchen staff who dream of their big break in showbiz. Horne is accompanied by rare on-screen performances by famed pianists Albert Ammons and Pete Johnson, and Teddy Wilson’s Orchestra. Songs performed include “Boogie Woogie Dreams,” “My New Gown” and “Unlucky Woman.”\n\nDirector: Hans Burger. Scenario: Karl Farkas. With: Lena Horne, Albert Ammons, Pete Johnson, Teddy Wilson’s Orchestra.\n\nA year before Robeson’s passport was revoked for his political activity, this 1949 Hearst Metrotone News story covered Robeson’s soaring voice and international career. In performing his signature song “Ol’ Man River” in English and Russian to an audience in Moscow, Robeson mobilized music and language to cultivate political ties and cultural affinities.\n\nDCP. *Courtesy of The Packard Humanities Institute and the UCLA Film & Television Archive.*\n\nIn *Song of Freedom*, Paul Robeson plays John Zinga, a London dockworker who discovers his royal African ancestry and returns to lead his ancestral community. Made during Robeson’s formative years in Britain, the film reflects his growing engagement with Pan-Africanist politics and the anti-colonial networks of African, Caribbean and Asian intellectuals and activists in interwar London. Working within the constraints of the British studio system, Robeson increasingly sought to subvert his films’ colonial premises, infusing them with a more politically conscious engagement with Black identity and diasporic connection.\n\nDirector: J. Elder Wills. Screenwriters: Ingram D’Abbes, Fenn Hill Sherie. With: Paul Robeson, Elisabeth Welch, Esmé Percy, Robert Adams.",
+      "rawTitle" : "Stories From the Blacklist: Lena Horne and Paul Robeson",
+      "start" : "2027-02-06T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/stories-from-the-blacklist-lena-horne-and-paul-robeson-2027-02-05\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "B&W",
+        "16mm",
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Song of Freedom",
+          "runtimeMinutes" : 80,
+          "year" : "1936"
+        },
+        {
+          "rawName" : "Boogie Woogie Dream",
+          "runtimeMinutes" : 13,
+          "year" : "1941"
+        },
+        {
+          "rawName" : "Hearst Metrotone News: “Paul Robeson Sings Moscow”",
+          "runtimeMinutes" : 4,
+          "year" : "1949"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 114,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014911601?aff=oddtdtcreator)**\n\nArgentina’s cycle of economic crisis and widespread corruption form the backdrop of writer-director Fabián Bielinsky’s whirlwind thriller about a pair of con artists (Gastón Pauls, Ricardo Darín) criss-crossing Buenos Aires, working the biggest scam of their lives. Bielinsky’s street-level view of a society in which everyone seems to be either predator or mark was a critical, international hit on its release. \n\nDirector\/Screenwriter: Fabián Bielinsky. With: Gastón Pauls, Ricardo Darín, Leticia Brédice. \n\n*Print from the UCLA Film & Television Archive. *",
+      "rawTitle" : "Nine Queens",
+      "start" : "2027-02-07T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/nine-queens-2027-02-06\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Nine Queens",
+          "runtimeMinutes" : 114,
+          "year" : "2000"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 87,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014936676?aff=oddtdtcreator)**\n\nWriter-director Lucrecia Martel became a central figure of the New Argentine Cinema with films (*La Cienega*, *The Holy Girl)* that submerge narrative in favor of fragmented physical and emotional geographies that illuminate the political realities beneath contemporary Argentinian society. In her third feature, the well-ordered, affluent life of Verónica (María Onetto in a hypnotic performance) is quietly upended in the aftermath of a car accident that renders her privilege bare for the first time. \n\nDCP. Director\/Screenwriter: Lucrecia Martel. With: María Onetto, Claudia Cantero, César Bordón. \n\n*Restoration produced by Rei Pictures, with the support of The Museum of Modern Art (MoMA) and the UCLA Film & Television Archive. Additional support and organization by Strand Releasing USA. Carried out at Cubic Restoration in Buenos Aires. Color grading was led by Gustavo Biazzi, under the consultation of cinematographer Bárbara Álvarez; digital image restoration by Margarita Moscoso; sound work by Federico Esquerro; and mastering by Julián Giulianelli. The project was coordinated by Fernando Madedo, and the entire process was supervised by director Lucrecia Martel.*",
+      "rawTitle" : "The Headless Woman",
+      "start" : "2027-02-08T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/headless-woman-2027-02-07\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "The Headless Woman",
+          "runtimeMinutes" : 87,
+          "year" : "2008"
         }
       ]
     },
@@ -6525,6 +6539,162 @@
       "works" : [
         {
           "rawName" : "Satellite Distro Film Fest: Cramps! A Period Piece"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 107,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006015486320?aff=oddtdtcreator)**\n\n*New print! *\n\nIn case you think our local obsession with seeing our city portrayed accurately on-screen was a recent development, the *Los Angeles Times* noted in 1944 that hometown viewers of *Double Indemnity* “will take particular delight in identifying, or thinking they identify, spots around town, for the locale is Los Angeles: Los Angeles, for once, without bunk.” See? We’ve always been a noir town. \n\nDirector: Billy Wilder. Screenwriters: Raymond Chandler, Billy Wilder. With: Fred MacMurray, Barbara Stanwyck, Edward G. Robinson. \n\n*Preservation funding provided by the David and Lucile Packard Foundation. Preserved by the UCLA Film & Television Archive from a nitrate fine grain master positive, with the cooperation of Universal Pictures. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*New print!*\n\n* **True Confession* has everything *Double Indemnity* has: infidelity, murder, Fred MacMurray (and Porter Hall, while we’re counting), but swap out Barbara Stanwyck for Carole Lombard and all bets are off. In this dizzying comedy, Lombard plays an aspiring writer whose most successful stories are the wild tales she tells about her husband, MacMurray, who is in actuality a lawyer so buttoned-down he’ll only take innocent clients — until she confesses to murder. \n\nDirector: Wesley Ruggles. Screenwriter: Claude Binyon. With: Carole Lombard, Fred MacMurray, John Barrymore. \n\n*Preservation funding provided by the David and Lucile Packard Foundation. Preserved by the UCLA Film & Television Archive. Preserved in cooperation with Universal Studios and the Library of Congress from a 35mm nitrate composite master positive. Laboratory services by YCM Laboratories. Sound services by Todd-AO, YCM Laboratories. Special thanks to David W. Packard. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*Notes written by **Senior Public Programmer Paul Malcolm.*",
+      "rawTitle" : "Double Indemnity \/ True Confession",
+      "start" : "2027-02-20T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/double-indemnity-true-confession-2027-02-19\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, B&W",
+        "35mm, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Double Indemnity",
+          "runtimeMinutes" : 107,
+          "year" : "1944"
+        },
+        {
+          "rawName" : "True Confession",
+          "runtimeMinutes" : 85,
+          "year" : "1937"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 12,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006015776187?aff=oddtdtcreator)**\n\nChildhood imagination takes flight in this charming lunar adventure. When young Mickey (Mickey McBan) and his dog journey to meet the Man in the Moon, they encounter fantastical landscapes, curious creatures and dreamlike spectacles. Combining ingenious cinematic effects with elaborate painted backdrops, this delightful silent fantasy showcases the boundless inventiveness of early cinema and its ability to make the impossible possible.\n\nDirector: William A. O'Connor. Writer: Neil McGuire. With Mickey McBan, Bynunsky Hyman.\n\n*Preservation funding provided by the Stanford Theatre Foundation. Preserved by the UCLA Film & Television Archive from a 16mm diacetate print and enlarged to 35mm*.* Laboratory services provided by the Stanford Theatre Foundation Film Preservation Center. *\n\n*New restoration!*\n\nReleased in 1922, *Grandma’s Boy* marks an important milestone in Harold Lloyd’s evolution as a feature-film comedian. Directed by Fred C. Newmeyer, this delightful comedy blends Lloyd’s inventive physical humor with a charming, character-driven story. Lloyd plays a timid young man whose confidence is transformed when his grandmother (Anna Townsend) gives him a magic talisman, endowing him with the courage needed to capture a dangerous drifter and win the heart of the girl (Mildred Davis).\n\nDirector: Fred C. Newmeyer. Screenwriters: Thomas J. Crizer, Jean Havez, Hal Roach, Sam Taylor. With: Harold Lloyd, Mildred Davis, Anna Townsend.\n\n*Digitally restored by The Packard Humanities Institute utilizing preservation elements from the UCLA Film & Television Archive and surviving holdings in the Harold Lloyd Collection.*\n\n*Programmed and notes written by Associate Motion Picture Curator Steven K. Hill.*",
+      "rawTitle" : "Grandma’s Boy",
+      "start" : "2027-02-21T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/grandmas-boy-2027-02-20\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, B&W",
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Moonland",
+          "runtimeMinutes" : 12,
+          "year" : "1922"
+        },
+        {
+          "rawName" : "Grandma’s Boy",
+          "runtimeMinutes" : 60,
+          "year" : "1922"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 30,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006018376966?aff=oddtdtcreator)**\n\nFounded during the Delano Grape Strike in 1965 by playwright Luis Valdez (*Zoot Suit*), the artistic collective El Teatro Campesino (“The Farmworkers Theater”) earned international acclaim for its wholly original blend of avant-garde theater and biting satire that eviscerated racist institutions while illuminating the struggles and social justice and political concerns of migrants, immigrants and Chicana\/o\/x people. By the 1970s, El Teatro Campesino’s proscenium expanded from packed union halls to the small screen, as the troupe broke through the whitewashed landscape of primetime television via locally and nationally broadcast productions of its groundbreaking works, “Los Vendidos” (1972) and “El Corrido” (1976; originally produced on stage as *La Gran Capra de los Rasquachis*). Showcasing profound writing, performances and staging, the innovative teleplays, which aired during a brief golden age of Federal Communications Commission efforts to increase inclusivity on television, brought piercing Chicana\/o\/x activism and culture to mainstream audiences as never seen on television before (and rarely since). \n\nPlease join the Archive for a special big screen presentation of El Teatro Campesino’s “Los Vendidos” and “El Corrido.”\n\n*Programmed and notes written by John H. Mitchell Television Curator Mark Quigley.* \n\n*Made possible by the John H. Mitchell Television Programming Endowment.*\n\nLuis Valdez’s charged teleplay, inspired by his brother’s life experience, takes on the negative power of stereotypes as a brainwashed government official tours the surreal \"Honest Sancho's Used Mexican Shop.\" Through hard-edged social satire, Valdez and El Teatro Campesino elegantly and comedically reveal the painful loss of cultural and political identity engendered by the dual pressures of assimilation and racism in the United States. \n\nKNBC. Production: KNBC Public Affairs Division. Producer: José Luis Ruíz. Director: George Paul. Writer: Luis Valdez. With: Daniel Valdez, Felix Alvarez, Enrique Castillo. *Special thanks to Phil Esparza,** El Teatro Campesino. *\n\n*Preserved from an original 2 in. videotape*\n\nLuis Valdez appears as an elder whose *corrido* (ballad) sets the stage for a surrealistic tragedy\/comedy examining the struggle of migrant Mexican farmworkers in the United States. As seen through the eyes of a hopeful itinerant worker, Jesus Rasquachi (Felix Alvarez), the harsh realities of the American dream are exposed via a kaleidoscopic odyssey of racism and exploitation — with the omnipresent specters of Death (Socorro Cruz) and El Diablo (Jose Delgado) animating the injustices in dance and song.\n\nPBS. Production: KCET. Producer: Barbara Schultz. Director: Kirk Browning. Writers: Luis Valdez, El Teatro Campesino. With: Felix Alvarez, Daniel Valdez, Luis Valdez, Della Gonzales. *Special thanks to PBS SoCal, Gerry Bryant.*\n\n*Preserved by the UCLA Film & Television Archive. Engineering services by CBS Media Exchange. *",
+      "rawTitle" : "El Teatro Campesino on 1970s Television: “Los Vendidos” and “El Corrido”",
+      "start" : "2027-02-22T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/el-teatro-campesino-on-1970s-television-los-vendidos-el-corrido-2027-02-21\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, Color",
+        "Digital, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Los Vendidos (The Sellouts)",
+          "runtimeMinutes" : 30,
+          "year" : "1972"
+        },
+        {
+          "rawName" : "Visions: “El Corrido”",
+          "runtimeMinutes" : 70,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 82,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/shanghai-express-1932-tickets-2006015823328?aff=oddtdtcreator)**\n\n*New print!*\n\n*Shanghai Express* is a film of high fashion and glamour, beautifully shot by famed cinematographer Lee Garmes, who won an Academy Award for this film. The fourth of seven films directed by Josef von Sternberg and starring Marlene Dietrich, *Shanghai Express* was considered “*Grand Hotel *on wheels.” This shamelessly fun pre-Code film questions who can be considered respectable.\n\nDirector: Josef von Sternberg. Screenwriter: Jules Furthman. With: Marlene Dietrich, Clive Brook, Anna May Wong.\n\n*Preservation funding provided by Universal Pictures. Preserved by the UCLA Film & Television Archive from 35mm safety negative and positive materials, in cooperation with Universal Pictures. Laboratory services by YCM Laboratories. Special thanks to Robert O'Neil, David B. Oakden. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*Programmed and notes written by Theater Manager Lauren Brown.*",
+      "rawTitle" : "Shanghai Express",
+      "start" : "2027-02-27T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/shanghai-express-2027-02-26\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Shanghai Express",
+          "runtimeMinutes" : 82,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 53,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006016418107?aff=oddtdtcreator)**\n\nThe new documentary *Gelato for the Gods* follows Konstantinos Karakatsanis, the passionate chef and proprietor of Django Gelato on the Greek island of Syros, on a quest to recreate the long-lost taste of ambrosia, the mythical food of the ancient Greek gods. The film traces the origins of frozen desserts across ancient Greece, revealing how mythology, history and gastronomy intertwine. More than a story about ice cream, it is a journey into cultural heritage, inviting audiences to rediscover forgotten flavors and the timeless connection between food, history and human civilization.\n\nDCP. Director: Yan Fisher. \n\n*Special thanks to Sharon Gerstel, **director, UCLA Stavros Niarchos Foundation Center for the Study of Hellenic Culture.*\n\n*Programmed and note written by Senior Public Programmer Paul Malcolm.*",
+      "rawTitle" : "Gelato for the Gods",
+      "start" : "2027-03-07T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/gelato-for-the-gods-2027-03-06\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Gelato for the Gods",
+          "runtimeMinutes" : 53,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 124,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006015835364?aff=oddtdtcreator)**\n\n*New print! *\n\nWhen Roman prefect Marcus Superbus (Fredric March) encounters beautiful Mercia, a devout Christian, his sympathetic attentions arouse the jealousy of Empress Poppaea (Claudette Colbert). The heated drama climaxes at the arena where Christians and others are sacrificed amid perverse and savage games. A smash hit, the film proclaimed director Cecil B. DeMille’s triumphant return to Paramount, where his career had first blossomed.\n\n Director: Cecil B. DeMille. Screenwriters: Waldemar Young, Sidney Bushman. With: Fredric March, Elissa Landi, Claudette Colbert. \n\n*Preservation funding provided by funding by the David and Lucile Packard Foundation and the Cecil B. DeMille Estate. Preserved by the UCLA Film & Television Archive. Preserved from Cecil B. DeMille’s personal 35mm nitrate print, with the cooperation of the Cecil B. DeMille Estate and Universal Pictures. Special thanks to Cecelia deMille Presley, Joseph W. Harper, Jr., Peter deMille Calvin, Helen Cohen, David B. Oakden and James Watters. Laboratory services by YCM. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*New print! *\n\nQueen Cleopatra (Claudette Colbert), her position in Egypt compromised by the ambitions of her brother Ptolemy, makes lovers of both Julius Caesar and (following his death) Marc Antony, by way of consolidating her power. But love has its way with her, and Cleopatra is undone by the very weapon she previously wielded. A fever dream combining Egyptian references with art deco flourishes, the film showcases coquettish Colbert to perfection.\n\nDirector: Cecil B. DeMille. Screenwriters: Waldemar Young, Vincent Lawrence. With: Claudette Colbert, Warren William, Henry Wilcoxon. \n\n*Preservation funding provided by the Cecil B. DeMille Estate. Preserved by the UCLA Film & Television Archive. Preserved from Cecil B. DeMille’s personal 35mm nitrate print, with the cooperation of the Cecil B. DeMille Estate and Universal Pictures. Special thanks to Cecelia deMille Presley, Joseph W. Harper, Jr., Peter deMille Calvin, Helen Cohen, David B. Oakden, Skip Lusk. Laboratory services by YCM. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*Notes written by **Senior Public Programmer Paul Malcolm.*",
+      "rawTitle" : "The Sign of the Cross \/ Cleopatra",
+      "start" : "2027-03-20T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/sign-of-the-cross-cleopatra-2027-03-19\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, B&W",
+        "35mm, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "The Sign of the Cross",
+          "runtimeMinutes" : 124,
+          "year" : "1932"
+        },
+        {
+          "rawName" : "Cleopatra",
+          "runtimeMinutes" : 100,
+          "year" : "1934"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 60,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006018425110?aff=oddtdtcreator)**\n\nWith the cost of a color television in 1959 prohibitive to most consumers, the Radio Corporation of America (RCA) needed to create incentives to help move their expensive, state-of-the-art TV sets into households across America. Their powerful subsidiary, the National Broadcasting Company (NBC), provided a logical platform, with the peacock network charged with producing innovative color television programming to display the cutting edge of the emerging technology. One such NBC series was the anthology *Sunday Showcase*, which utilized videotape to stage elaborate productions across a diverse range of genres that would benefit from treatment in color, including science fiction and horror. With parent company RCA presenting commercials for color television consoles within these broadcasts, the programs themselves served as entertainment and sales pitches, creatively expanding the possibilities of the medium in the process.\n\nJoin us for two exemplary primetime documents of early color videotape broadcasting from *Sunday Showcase *— “Murder and the Android” and “The Devil and Daniel Webster” — starring acting legends Rip Torn and Edward G. Robinson. In addition to their historical significance to TV technology, both dramas prove eerily timely and provocative more than 65 years after their original broadcast, allegorically illuminating permutations of the androids and devils that still bedevil the 21st century*.*\n\n*Programmed and notes written by John H. Mitchell Television Curator Mark Quigley.* \n\n*Made possible by the John H. Mitchell Television Programming Endowment. *\n\nBeloved actor and future Emmy-winner Rip Torn (*The Larry Sanders Show*) stars as an android of great artificial intelligence and longing in this prescient sci-fi drama. Featuring an all-star cast, including Suzanne Pleshette, Kevin McCarthy and noted Japanese American dancer Sono Osato, the grim tale explores prejudice, class inequalities and the existential failings of humankind as passed on to its electronic extensions. Presented in NBC “Living Color,” the program’s atmospheric space-age production design presages the bold aesthetic of *Star Trek, *which would premiere on the same network over six years later. \n\nNBC. Executive Producer: Robert Alan Aurthur. Producer\/Director: Alex March. Writer: Alfred Bester. With: Rip Torn, Kevin McCarthy, Suzanne Pleshette, Sono Osato.\n\n*Preserved from a 2 in. videotape*\n\nCinema legend Edward G. Robinson stars as attorney Daniel Webster in this Gothic horror television adaptation of Stephen Vincent Benét’s still-relevant morality tale. Prolific character actor Tim O’Connor co-stars as a beleaguered farmer who enters into a terrifying pact with the devil (David Wayne) in exchange for “seven years of glittering fortune.” The teleplay concludes with a spirited courtroom battle for the farmer’s soul, overseen by a rogue's gallery of the undead featuring impressive makeup, special effects and costumes. Originally presented on color videotape on NBC’s *Sunday Showcase* in 1960, this preservation represents a rebroadcast from the *Breck Golden Showcase* in 1962.\n\nNBC. Production: Talent Associates, Paramount Ltd. production. Executive Producer: David Susskind. Director: Tom Donovan. Writers: Stephen Vincent Benét, Phil Reisman, Jr. With: Edward G. Robinson, David Wayne, Tim O'Connor, Betty Lou Holland. \n\n*Preserved by the UCLA Film & Television Archive from 2 in. videotape. Engineering services by Don Kent. *",
+      "rawTitle" : "Early Color Videotape: Androids and Devils in Midcentury Primetime TV",
+      "start" : "2027-03-21T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/early-color-videotape-androids-and-devils-in-midcentury-primetime-tv-2027-03-20\/",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, Color",
+        "Digital, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "Sunday Showcase: “Murder and the Android”",
+          "runtimeMinutes" : 60,
+          "year" : "1959"
+        },
+        {
+          "rawName" : "Breck Golden Showcase: “The Devil and Daniel Webster”",
+          "runtimeMinutes" : 55,
+          "year" : "1960"
         }
       ]
     },
