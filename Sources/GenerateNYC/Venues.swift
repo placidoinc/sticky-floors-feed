@@ -16,5 +16,10 @@ enum Venues {
                   bio: "A Greenwich Village arthouse on Sixth Avenue showing new independent and foreign releases alongside classics and midnight movies.",
                   ticketingURL: "https://www.ifccenter.com", organizerID: nil,
                   feedPlaceID: "scrape:ifc", latitude: 40.7331, longitude: -74.0004),
+        FeedVenue(id: "quad", name: "Quad Cinema", city: "New York", neighborhood: "Greenwich Village",
+                  address: "34 W 13th St, New York",
+                  bio: "A four-screen cinema on West 13th Street in Greenwich Village, showing new films, retrospectives and repertory.",
+                  ticketingURL: "https://quadcinema.com", organizerID: nil,
+                  feedPlaceID: "scrape:quad", latitude: 40.7352, longitude: -73.9955),
     ]
 }

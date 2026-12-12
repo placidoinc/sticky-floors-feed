@@ -10,7 +10,7 @@ on:
   workflow_dispatch: {}
   # Dry-run on the development branch only: build + generate, never commit.
   push:
-    branches: ["claude/nyc-feed"]
+    branches: ["claude/nyc-*"]
 
 permissions:
   contents: write
