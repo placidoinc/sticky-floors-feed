@@ -49,7 +49,7 @@ struct IFCScraper: VenueScraper {
     private func details(for url: String) async -> Details {
         guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return Details() }
         func field(_ name: String) -> String? {
-            Text.matches("<strong>\\(name)</strong>\\s*([^<]+)</li>", in: html).first.map { Text.clean($0[0]) }
+            Text.matches("<strong>\(name)</strong>\\s*([^<]+)</li>", in: html).first.map { Text.clean($0[0]) }
         }
         let runtime = field("Running Time").flatMap { Text.matches("([0-9]+)", in: $0).first.flatMap { Int($0[0]) } }
         let year = field("Year").flatMap { Text.matches("([0-9]{4})", in: $0).first?[0] }
