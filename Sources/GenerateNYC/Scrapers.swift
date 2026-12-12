@@ -83,6 +83,47 @@ struct QuadScraper: VenueScraper {
     }
 }
 
+/// metrograph.com/nyc — one page lists about 26 days. Each day block has an
+/// explicit date in its id, then films with "Director / year / NNmin / format"
+/// metadata and one link per time (sold-out times have no link).
+struct MetrographScraper: VenueScraper {
+    let venueID = "metrograph"
+
+    func fetch() async throws -> [FeedScreening] {
+        let html = try await Net.string(from: URL(string: "https://metrograph.com/nyc/")!)
+        var out: [FeedScreening] = []
+        let days = Text.matches("<div class=\"calendar-list-day movies-grid\" id=\"calendar-list-day-([0-9]{4})-([0-9]{2})-([0-9]{2})\">(.*?)(?=<div class=\"calendar-list-day movies-grid\"|<footer)", in: html)
+        for day in days {
+            guard let y = Int(day[0]), let mo = Int(day[1]), let d = Int(day[2]) else { continue }
+            for film in Text.matches("class=\"title\">([^<]+)</a></h4>(.*?)<div class=\"showtimes\">(.*?)</div></div>", in: day[3]) {
+                let title = Text.clean(film[0])
+                var year: String?; var runtime: Int?; var director: String?; var format: String?
+                if let meta = Text.matches("<div class=\"film-metadata\">([^<]*)</div>", in: film[1]).first {
+                    let parts = Text.clean(meta[0]).components(separatedBy: " / ")
+                    for (i, p) in parts.enumerated() {
+                        if Text.matches("^[0-9]{4}$", in: p).first != nil { year = p }
+                        else if let r = Text.matches("^([0-9]+)min$", in: p).first { runtime = Int(r[0]) }
+                        else if i == parts.count - 1 && parts.count >= 3 { format = p }
+                        else if i == 0 { director = p }
+                    }
+                }
+                let work = FeedWork(rawName: title, year: year, runtimeMinutes: runtime, director: director)
+                for t in Text.matches("<a ([^>]*)>([0-9]{1,2}:[0-9]{2}[ap]m)</a>", in: film[2]) {
+                    guard let start = NYTime.date(year: y, month: mo, day: d, time: t[1]) else { continue }
+                    let href = Text.matches("href=\"([^\"]+)\"", in: t[0]).first?[0]
+                    var s = screening(venue: venueID, title: title, start: start, ticketURL: href.map { Text.clean($0) })
+                    s.feedDirectorHint = director
+                    s.feedRuntimeHint = runtime
+                    s.videoFormats = format.map { [$0] } ?? []
+                    s.works = [work]
+                    out.append(s)
+                }
+            }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper()]
 }

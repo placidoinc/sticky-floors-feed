@@ -21,5 +21,10 @@ enum Venues {
                   bio: "A four-screen cinema on West 13th Street in Greenwich Village, showing new films, retrospectives and repertory.",
                   ticketingURL: "https://quadcinema.com", organizerID: nil,
                   feedPlaceID: "scrape:quad", latitude: 40.7352, longitude: -73.9955),
+        FeedVenue(id: "metrograph", name: "Metrograph", city: "New York", neighborhood: "Lower East Side",
+                  address: "7 Ludlow St, New York",
+                  bio: "A two-screen cinema on Ludlow Street on the Lower East Side, showing new releases and repertory, much of it on 35mm.",
+                  ticketingURL: "https://metrograph.com", organizerID: nil,
+                  feedPlaceID: "scrape:metrograph", latitude: 40.7142, longitude: -73.9900),
     ]
 }

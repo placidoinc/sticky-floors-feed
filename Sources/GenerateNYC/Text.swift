@@ -86,4 +86,15 @@ enum NYTime {
         }
         return nil
     }
+
+    /// Explicit calendar date + a time like "1:35pm", in New York time.
+    static func date(year: Int, month: Int, day: Int, time: String) -> Date? {
+        guard let parts = Text.matches("([0-9]{1,2})[:.]([0-9]{2})\\s*([AaPp])[Mm]", in: time).first,
+              var hour = Int(parts[0]), let minute = Int(parts[1]) else { return nil }
+        if hour == 12 { hour = 0 }
+        if parts[2].lowercased() == "p" { hour += 12 }
+        var dc = DateComponents()
+        dc.year = year; dc.month = month; dc.day = day; dc.hour = hour; dc.minute = minute
+        return calendar.date(from: dc)
+    }
 }
