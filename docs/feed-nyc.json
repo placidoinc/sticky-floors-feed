@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T18:18:45.288Z",
+  "generatedAt" : "2026-12-12T19:27:40.048Z",
   "organizers" : [
 
   ],
@@ -185,6 +185,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jean-Marie Straub, Danièle  Huillet",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Chronicle of Anna Magdalena Bach",
+      "start" : "2026-12-12T19:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean-Marie Straub, Danièle  Huillet",
+          "rawName" : "Chronicle of Anna Magdalena Bach",
+          "runtimeMinutes" : 94,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-12T19:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -269,6 +287,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "Satyajit Ray",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "The Stranger",
+      "start" : "2026-12-12T20:50:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Satyajit Ray",
+          "rawName" : "The Stranger",
+          "runtimeMinutes" : 120,
+          "year" : "1991"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589461~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -278,6 +314,24 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mansour Sora Wade",
+      "feedRuntimeHint" : 90,
+      "rawTitle" : "Jollof Films presents The Price of Forgiveness",
+      "start" : "2026-12-12T21:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Mansour Sora Wade",
+          "rawName" : "Jollof Films presents The Price of Forgiveness",
+          "runtimeMinutes" : 90,
+          "year" : "2001"
+        }
       ]
     },
     {
@@ -401,6 +455,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Panelstory, or How a Housing Development Is Born",
+      "start" : "2026-12-12T23:30:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Panelstory, or How a Housing Development Is Born",
+          "runtimeMinutes" : 100,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589465~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -410,6 +482,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrew Norman Wilson",
+      "feedRuntimeHint" : 75,
+      "rawTitle" : "Andrew Norman Wilson: Sound Works",
+      "start" : "2026-12-12T23:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31520",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrew Norman Wilson",
+          "rawName" : "Andrew Norman Wilson: Sound Works",
+          "runtimeMinutes" : 75,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -521,6 +612,43 @@
       ]
     },
     {
+      "feedDirectorHint" : "Dario Argento",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Suspiria [4K DCP]",
+      "start" : "2026-12-13T01:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31528",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Dario Argento",
+          "rawName" : "Suspiria [4K DCP]",
+          "runtimeMinutes" : 98,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "Wolf's Hole",
+      "start" : "2026-12-13T01:40:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Wolf's Hole",
+          "runtimeMinutes" : 92,
+          "year" : "1987"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Fjord",
       "start" : "2026-12-13T02:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -590,6 +718,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lilly  Wachowski, Lana  Wachowski",
+      "feedRuntimeHint" : 129,
+      "rawTitle" : "The Matrix Revolutions",
+      "start" : "2026-12-13T03:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31525",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Lilly  Wachowski, Lana  Wachowski",
+          "rawName" : "The Matrix Revolutions",
+          "runtimeMinutes" : 129,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Pier Paolo Pasolini",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Salò, or the 120 Days of Sodom",
+      "start" : "2026-12-13T03:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31529",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Pier Paolo Pasolini",
+          "rawName" : "Salò, or the 120 Days of Sodom",
+          "runtimeMinutes" : 116,
+          "year" : "1975"
+        }
       ]
     },
     {
@@ -689,6 +855,43 @@
       ]
     },
     {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story [Easy Reader Version]",
+      "start" : "2026-12-13T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31530",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story [Easy Reader Version]",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Yuri Norstein",
+      "feedRuntimeHint" : 42,
+      "rawTitle" : "Art Cinema for Tots: Tales from the Forest",
+      "start" : "2026-12-13T16:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Yuri Norstein",
+          "rawName" : "Art Cinema for Tots: Tales from the Forest",
+          "runtimeMinutes" : 42,
+          "year" : "1973"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Possible Love",
       "start" : "2026-12-13T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592588~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -734,6 +937,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "John  Ford",
+      "feedRuntimeHint" : 87,
+      "rawTitle" : "7 Women",
+      "start" : "2026-12-13T17:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31532",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John  Ford",
+          "rawName" : "7 Women",
+          "runtimeMinutes" : 87,
+          "year" : "1966"
+        }
       ]
     },
     {
@@ -809,6 +1031,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tony Scott, D. W. Griffith",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Unstoppable + The Lonedale Operator",
+      "start" : "2026-12-13T18:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31540",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Tony Scott, D. W. Griffith",
+          "rawName" : "Unstoppable + The Lonedale Operator",
+          "runtimeMinutes" : 115,
+          "year" : "2010"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Union Town",
       "start" : "2026-12-13T18:20:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592593~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -818,6 +1059,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Albert Serra",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Afternoons of Solitude",
+      "start" : "2026-12-13T18:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31533",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Albert Serra",
+          "rawName" : "Afternoons of Solitude",
+          "runtimeMinutes" : 125,
+          "year" : "2024"
+        }
       ]
     },
     {
@@ -929,6 +1189,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Danny DeVito",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "ASC presents: Death to Smoochy",
+      "start" : "2026-12-13T20:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31539",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Danny DeVito",
+          "rawName" : "ASC presents: Death to Smoochy",
+          "runtimeMinutes" : 109,
+          "year" : "2002"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T20:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -950,6 +1229,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "Tainted Horseplay",
+      "start" : "2026-12-13T21:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31534",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Tainted Horseplay",
+          "runtimeMinutes" : 134,
+          "year" : "1988"
+        }
       ]
     },
     {
@@ -1049,6 +1347,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Brian De Palma",
+      "feedRuntimeHint" : 170,
+      "rawTitle" : "Scarface [35mm]",
+      "start" : "2026-12-13T23:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31538",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Brian De Palma",
+          "rawName" : "Scarface [35mm]",
+          "runtimeMinutes" : 170,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-13T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589466~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1058,6 +1375,24 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Prior",
+      "feedRuntimeHint" : 137,
+      "rawTitle" : "The Empty Man",
+      "start" : "2026-12-14T00:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "David Prior",
+          "rawName" : "The Empty Man",
+          "runtimeMinutes" : 137,
+          "year" : "2020"
+        }
       ]
     },
     {
@@ -1202,6 +1537,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Calamity",
+      "start" : "2026-12-14T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31536",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Calamity",
+          "runtimeMinutes" : 101,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bi Gan",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Kaili Blues",
+      "start" : "2026-12-14T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31537",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bi Gan",
+          "rawName" : "Kaili Blues",
+          "runtimeMinutes" : 109,
+          "year" : "2015"
+        }
       ]
     },
     {
@@ -1445,6 +1818,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Bi Gan",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Kaili Blues",
+      "start" : "2026-12-14T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31664",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bi Gan",
+          "rawName" : "Kaili Blues",
+          "runtimeMinutes" : 109,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Altman",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean",
+      "start" : "2026-12-14T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31665",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Robert Altman",
+          "rawName" : "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean",
+          "runtimeMinutes" : 109,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Josephine",
       "start" : "2026-12-14T21:20:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592618~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1529,6 +1940,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Akira Kurosawa",
+      "feedRuntimeHint" : 88,
+      "rawTitle" : "Rashomon",
+      "start" : "2026-12-14T23:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31671",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Akira Kurosawa",
+          "rawName" : "Rashomon",
+          "runtimeMinutes" : 88,
+          "year" : "1950"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-14T23:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -1538,6 +1968,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Derek Jarman, Stan Brakhage",
+      "feedRuntimeHint" : 81,
+      "rawTitle" : "Blue + Chinese Series",
+      "start" : "2026-12-14T23:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31666",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Derek Jarman, Stan Brakhage",
+          "rawName" : "Blue + Chinese Series",
+          "runtimeMinutes" : 81,
+          "year" : "1993"
+        }
       ]
     },
     {
@@ -1613,6 +2062,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story",
+      "start" : "2026-12-15T01:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31667",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Bunker",
       "start" : "2026-12-15T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -1634,6 +2102,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Kogonada .",
+      "feedRuntimeHint" : 99,
+      "rawTitle" : "zi",
+      "start" : "2026-12-15T01:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31670",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Kogonada .",
+          "rawName" : "zi",
+          "runtimeMinutes" : 99,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1706,6 +2193,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Dario Argento",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Suspiria [4K DCP]",
+      "start" : "2026-12-15T03:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31668",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Dario Argento",
+          "rawName" : "Suspiria [4K DCP]",
+          "runtimeMinutes" : 98,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chantal  Akerman",
+      "feedRuntimeHint" : 85,
+      "rawTitle" : "News From Home",
+      "start" : "2026-12-15T03:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31669",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Chantal  Akerman",
+          "rawName" : "News From Home",
+          "runtimeMinutes" : 85,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -1925,6 +2450,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Juho Kuosmanen",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Compartment No. 6",
+      "start" : "2026-12-15T20:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31673",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Juho Kuosmanen",
+          "rawName" : "Compartment No. 6",
+          "runtimeMinutes" : 107,
+          "year" : "2021"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-15T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589472~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1934,6 +2478,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 149,
+      "rawTitle" : "The Sacrifice",
+      "start" : "2026-12-15T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31672",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "The Sacrifice",
+          "runtimeMinutes" : 149,
+          "year" : "1986"
+        }
       ]
     },
     {
@@ -1997,6 +2560,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story",
+      "start" : "2026-12-15T23:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31674",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -2030,6 +2612,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin Scorsese",
+      "feedRuntimeHint" : 113,
+      "rawTitle" : "Taxi Driver",
+      "start" : "2026-12-16T00:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31677",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Scorsese",
+          "rawName" : "Taxi Driver",
+          "runtimeMinutes" : 113,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -2105,6 +2706,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "William A. Wellman",
+      "feedRuntimeHint" : 68,
+      "rawTitle" : "Wild Boys of the Road",
+      "start" : "2026-12-16T01:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31675",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "William A. Wellman",
+          "rawName" : "Wild Boys of the Road",
+          "runtimeMinutes" : 68,
+          "year" : "1933"
+        }
+      ]
+    },
+    {
       "rawTitle" : "In the Realm of the Senses",
       "start" : "2026-12-16T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -2126,6 +2746,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Lynch",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "Lost Highway",
+      "start" : "2026-12-16T02:25:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31678",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "David Lynch",
+          "rawName" : "Lost Highway",
+          "runtimeMinutes" : 134,
+          "year" : "1997"
+        }
       ]
     },
     {
@@ -2162,6 +2801,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Dario Argento",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Tenebrae",
+      "start" : "2026-12-16T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31676",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Dario Argento",
+          "rawName" : "Tenebrae",
+          "runtimeMinutes" : 101,
+          "year" : "1982"
+        }
       ]
     },
     {
@@ -2453,6 +3111,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee  Chang-dong",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "Poetry",
+      "start" : "2026-12-16T21:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31679",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Lee  Chang-dong",
+          "rawName" : "Poetry",
+          "runtimeMinutes" : 139,
+          "year" : "2010"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story",
+      "start" : "2026-12-16T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31680",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -2561,6 +3257,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Kon Ichikawa",
+      "feedRuntimeHint" : 146,
+      "rawTitle" : "The Inugami Family",
+      "start" : "2026-12-16T23:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31684",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Kon Ichikawa",
+          "rawName" : "The Inugami Family",
+          "runtimeMinutes" : 146,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Steven Spielberg",
+      "feedRuntimeHint" : 127,
+      "rawTitle" : "Jurassic Park",
+      "start" : "2026-12-17T00:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31681",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Steven Spielberg",
+          "rawName" : "Jurassic Park",
+          "runtimeMinutes" : 127,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -2657,6 +3391,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 136,
+      "rawTitle" : "A Clockwork Orange",
+      "start" : "2026-12-17T02:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31682",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "A Clockwork Orange",
+          "runtimeMinutes" : 136,
+          "year" : "1971"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-17T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592661~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2666,6 +3419,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Michael Mann's Manhunter: The Final Cut",
+      "start" : "2026-12-17T02:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31683",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Michael Mann's Manhunter: The Final Cut",
+          "runtimeMinutes" : 122,
+          "year" : "1986"
+        }
       ]
     },
     {
@@ -2945,6 +3717,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Julie Dash",
+      "feedRuntimeHint" : 112,
+      "rawTitle" : "Daughters of the Dust",
+      "start" : "2026-12-17T20:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31691",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Julie Dash",
+          "rawName" : "Daughters of the Dust",
+          "runtimeMinutes" : 112,
+          "year" : "1991"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T20:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -2978,6 +3769,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Pier Paolo Pasolini",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Salò, or the 120 Days of Sodom",
+      "start" : "2026-12-17T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31685",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Pier Paolo Pasolini",
+          "rawName" : "Salò, or the 120 Days of Sodom",
+          "runtimeMinutes" : 116,
+          "year" : "1975"
+        }
       ]
     },
     {
@@ -3053,6 +3863,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story",
+      "start" : "2026-12-17T22:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31690",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-17T22:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -3086,6 +3915,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian De Palma",
+      "feedRuntimeHint" : 170,
+      "rawTitle" : "Scarface [35mm]",
+      "start" : "2026-12-17T23:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31686",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Brian De Palma",
+          "rawName" : "Scarface [35mm]",
+          "runtimeMinutes" : 170,
+          "year" : "1983"
+        }
       ]
     },
     {
@@ -3158,6 +4006,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rainer Werner Fassbinder",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "Chinese Roulette",
+      "start" : "2026-12-18T01:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31689",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Rainer Werner Fassbinder",
+          "rawName" : "Chinese Roulette",
+          "runtimeMinutes" : 86,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -3245,6 +4112,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hou Hsiao-hsien",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Millennium Mambo",
+      "start" : "2026-12-18T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31688",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hou Hsiao-hsien",
+          "rawName" : "Millennium Mambo",
+          "runtimeMinutes" : 107,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
       "rawTitle" : "The Devils",
       "start" : "2026-12-18T02:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592675~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3254,6 +4140,24 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jack Auen, Kevin Walker",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Chronovisor",
+      "start" : "2026-12-18T02:50:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jack Auen, Kevin Walker",
+          "rawName" : "Chronovisor",
+          "runtimeMinutes" : 106,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3293,6 +4197,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ishiro Honda",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "Godzilla",
+      "start" : "2026-12-18T19:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31563",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ishiro Honda",
+          "rawName" : "Godzilla",
+          "runtimeMinutes" : 96,
+          "year" : "1954"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jaques Demy",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "The Umbrellas of Cherbourg",
+      "start" : "2026-12-18T19:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31568",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jaques Demy",
+          "rawName" : "The Umbrellas of Cherbourg",
+          "runtimeMinutes" : 92,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-18T19:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593024~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3326,6 +4268,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Douglas Sirk",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Imitation of Life",
+      "start" : "2026-12-18T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31564",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Douglas Sirk",
+          "rawName" : "Imitation of Life",
+          "runtimeMinutes" : 125,
+          "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ingmar Bergman",
+      "feedRuntimeHint" : 188,
+      "rawTitle" : "Fanny and Alexander (Theatrical version)",
+      "start" : "2026-12-18T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31569",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ingmar Bergman",
+          "rawName" : "Fanny and Alexander (Theatrical version)",
+          "runtimeMinutes" : 188,
+          "year" : "1982"
+        }
       ]
     },
     {
@@ -3365,6 +4345,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Alain  Gomis",
+      "feedRuntimeHint" : 65,
+      "rawTitle" : "Rewind & Play",
+      "start" : "2026-12-18T23:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31565",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Alain  Gomis",
+          "rawName" : "Rewind & Play",
+          "runtimeMinutes" : 65,
+          "year" : "2022"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-18T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589479~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3398,6 +4397,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-19T01:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31570",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Fred M. Wilcox",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Forbidden Planet",
+      "start" : "2026-12-19T01:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31566",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Fred M. Wilcox",
+          "rawName" : "Forbidden Planet",
+          "runtimeMinutes" : 98,
+          "year" : "1956"
+        }
       ]
     },
     {
@@ -3437,6 +4474,118 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tim Burton",
+      "feedRuntimeHint" : 126,
+      "rawTitle" : "Batman Returns",
+      "start" : "2026-12-19T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31567",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Tim Burton",
+          "rawName" : "Batman Returns",
+          "runtimeMinutes" : 126,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "William Friedkin",
+      "feedRuntimeHint" : 121,
+      "rawTitle" : "Sorcerer",
+      "start" : "2026-12-19T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31571",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "William Friedkin",
+          "rawName" : "Sorcerer",
+          "runtimeMinutes" : 121,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean-Marie Straub, Danièle  Huillet",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Chronicle of Anna Magdalena Bach",
+      "start" : "2026-12-19T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31572",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean-Marie Straub, Danièle  Huillet",
+          "rawName" : "Chronicle of Anna Magdalena Bach",
+          "runtimeMinutes" : 94,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian  Henson",
+      "feedRuntimeHint" : 85,
+      "rawTitle" : "The Muppet Christmas Carol",
+      "start" : "2026-12-19T16:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Brian  Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Satyajit Ray",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Pather Panchali",
+      "start" : "2026-12-19T18:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Satyajit Ray",
+          "rawName" : "Pather Panchali",
+          "runtimeMinutes" : 125,
+          "year" : "1955"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Multiple Dirs",
+      "feedRuntimeHint" : 60,
+      "rawTitle" : "Saturday Afternoon Cartoons: That Frosty Holiday",
+      "start" : "2026-12-19T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31577",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "16mm"
+      ],
+      "works" : [
+        {
+          "director" : "Multiple Dirs",
+          "rawName" : "Saturday Afternoon Cartoons: That Frosty Holiday",
+          "runtimeMinutes" : 60,
+          "year" : "1950"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-19T20:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -3446,6 +4595,81 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Yuri Norstein",
+      "feedRuntimeHint" : 42,
+      "rawTitle" : "Art Cinema for Tots: Tales from the Forest",
+      "start" : "2026-12-19T20:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31575",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Yuri Norstein",
+          "rawName" : "Art Cinema for Tots: Tales from the Forest",
+          "runtimeMinutes" : 42,
+          "year" : "1973"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Multiple Dirs",
+      "feedRuntimeHint" : 44,
+      "rawTitle" : "Drama! Experiments! Brilliant Finale!",
+      "start" : "2026-12-19T20:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31576",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Multiple Dirs",
+          "rawName" : "Drama! Experiments! Brilliant Finale!",
+          "runtimeMinutes" : 44,
+          "year" : "1906"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "The Power of Kangwon Province",
+      "start" : "2026-12-19T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31584",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Power of Kangwon Province",
+          "runtimeMinutes" : 110,
+          "year" : "1998"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Whit Stillman",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Metropolitan",
+      "start" : "2026-12-19T21:45:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Whit Stillman",
+          "rawName" : "Metropolitan",
+          "runtimeMinutes" : 98,
+          "year" : "1990"
+        }
       ]
     },
     {
@@ -3461,6 +4685,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-19T23:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31583",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean-Luc Godard",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Hail Mary preceded by The Book of Mary",
+      "start" : "2026-12-20T00:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31579",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean-Luc Godard",
+          "rawName" : "Hail Mary preceded by The Book of Mary",
+          "runtimeMinutes" : 108,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Crocodile Dose | u might have missed this...",
       "start" : "2026-12-20T00:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/crocodile-dose-qa-2\/",
@@ -3470,6 +4732,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Alain  Gomis",
+      "feedRuntimeHint" : 65,
+      "rawTitle" : "Rewind & Play",
+      "start" : "2026-12-20T01:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31582",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Alain  Gomis",
+          "rawName" : "Rewind & Play",
+          "runtimeMinutes" : 65,
+          "year" : "2022"
+        }
       ]
     },
     {
@@ -3485,6 +4766,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 188,
+      "rawTitle" : "Magnolia",
+      "start" : "2026-12-20T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Magnolia",
+          "runtimeMinutes" : 188,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 163,
+      "rawTitle" : "Stalker",
+      "start" : "2026-12-20T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31581",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "Stalker",
+          "runtimeMinutes" : 163,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gary Trousdale, Kirk Wise",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "Beauty and the Beast",
+      "start" : "2026-12-20T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31585",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Gary Trousdale, Kirk Wise",
+          "rawName" : "Beauty and the Beast",
+          "runtimeMinutes" : 84,
+          "year" : "1991"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Karel  Zeman",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "Journey to the Beginning of Time",
+      "start" : "2026-12-20T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31586",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Karel  Zeman",
+          "rawName" : "Journey to the Beginning of Time",
+          "runtimeMinutes" : 84,
+          "year" : "1955"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Carl  Theodor Dreyer",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Gertrud",
+      "start" : "2026-12-20T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31588",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Carl  Theodor Dreyer",
+          "rawName" : "Gertrud",
+          "runtimeMinutes" : 116,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Harry O. Hoyt",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "The Lost World",
+      "start" : "2026-12-20T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31587",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Harry O. Hoyt",
+          "rawName" : "The Lost World",
+          "runtimeMinutes" : 110,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-20T20:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -3494,6 +4889,62 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Joris Ivens",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "A Tale of the Wind",
+      "start" : "2026-12-20T20:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31589",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Joris Ivens",
+          "rawName" : "A Tale of the Wind",
+          "runtimeMinutes" : 80,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 90,
+      "rawTitle" : "The Day He Arrives",
+      "start" : "2026-12-20T20:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31596",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day He Arrives",
+          "runtimeMinutes" : 90,
+          "year" : "2012"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terence  Young",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "From Russia with Love",
+      "start" : "2026-12-20T22:00:00.000Z",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terence  Young",
+          "rawName" : "From Russia with Love",
+          "runtimeMinutes" : 115,
+          "year" : "1963"
+        }
       ]
     },
     {
@@ -3509,6 +4960,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-20T22:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31595",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ishiro Honda",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "Godzilla",
+      "start" : "2026-12-21T00:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31591",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ishiro Honda",
+          "rawName" : "Godzilla",
+          "runtimeMinutes" : 96,
+          "year" : "1954"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Multiple Dirs",
+      "feedRuntimeHint" : 40,
+      "rawTitle" : "Empathy and Disaster",
+      "start" : "2026-12-21T00:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31594",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Multiple Dirs",
+          "rawName" : "Empathy and Disaster",
+          "runtimeMinutes" : 40,
+          "year" : "1906"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Isaiah's Phone + Q&A",
       "start" : "2026-12-21T01:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/isaiahs-phone-qa\/",
@@ -3518,6 +5026,101 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "William Friedkin",
+      "feedRuntimeHint" : 121,
+      "rawTitle" : "Sorcerer",
+      "start" : "2026-12-21T02:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31593",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "William Friedkin",
+          "rawName" : "Sorcerer",
+          "runtimeMinutes" : 121,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Merian C.  Cooper, Ernest B.  Schoedsack",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "King Kong",
+      "start" : "2026-12-21T02:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31592",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Merian C.  Cooper, Ernest B.  Schoedsack",
+          "rawName" : "King Kong",
+          "runtimeMinutes" : 100,
+          "year" : "1933"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lee  Chang-dong",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "Poetry",
+      "start" : "2026-12-21T20:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31765",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Lee  Chang-dong",
+          "rawName" : "Poetry",
+          "runtimeMinutes" : 139,
+          "year" : "2010"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 149,
+      "rawTitle" : "The Sacrifice",
+      "start" : "2026-12-21T21:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31766",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "The Sacrifice",
+          "runtimeMinutes" : 149,
+          "year" : "1986"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-21T23:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31770",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3533,6 +5136,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Pier Paolo Pasolini",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Salò, or the 120 Days of Sodom",
+      "start" : "2026-12-22T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31767",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Pier Paolo Pasolini",
+          "rawName" : "Salò, or the 120 Days of Sodom",
+          "runtimeMinutes" : 116,
+          "year" : "1975"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "Wolf's Hole",
+      "start" : "2026-12-22T01:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31771",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Wolf's Hole",
+          "runtimeMinutes" : 92,
+          "year" : "1987"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jack Auen, Kevin Walker",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Chronovisor",
+      "start" : "2026-12-22T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31768",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jack Auen, Kevin Walker",
+          "rawName" : "Chronovisor",
+          "runtimeMinutes" : 106,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Club Kid",
       "start" : "2026-12-22T02:45:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -3542,6 +5202,63 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Dario Argento",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Suspiria [4K DCP]",
+      "start" : "2026-12-22T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31769",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Dario Argento",
+          "rawName" : "Suspiria [4K DCP]",
+          "runtimeMinutes" : 98,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin Scorsese",
+      "feedRuntimeHint" : 113,
+      "rawTitle" : "Taxi Driver",
+      "start" : "2026-12-22T20:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31773",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Scorsese",
+          "rawName" : "Taxi Driver",
+          "runtimeMinutes" : 113,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Asghar  Farhadi",
+      "feedRuntimeHint" : 123,
+      "rawTitle" : "A Separation",
+      "start" : "2026-12-22T20:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31772",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Asghar  Farhadi",
+          "rawName" : "A Separation",
+          "runtimeMinutes" : 123,
+          "year" : "2021"
+        }
       ]
     },
     {
@@ -3557,6 +5274,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Rania Stephan, Sohrab Shahid Saless",
+      "feedRuntimeHint" : 123,
+      "rawTitle" : "Still Life + Train-Trains #2: A Bypass",
+      "start" : "2026-12-22T23:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31774",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Rania Stephan, Sohrab Shahid Saless",
+          "rawName" : "Still Life + Train-Trains #2: A Bypass",
+          "runtimeMinutes" : 123,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-23T01:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31775",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-23T02:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -3566,6 +5321,120 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 163,
+      "rawTitle" : "Stalker",
+      "start" : "2026-12-23T02:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31777",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "Stalker",
+          "runtimeMinutes" : 163,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David  Robert Mitchell",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "It Follows",
+      "start" : "2026-12-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31776",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "David  Robert Mitchell",
+          "rawName" : "It Follows",
+          "runtimeMinutes" : 100,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian De Palma",
+      "feedRuntimeHint" : 170,
+      "rawTitle" : "Scarface [35mm]",
+      "start" : "2026-12-23T19:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31778",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Brian De Palma",
+          "rawName" : "Scarface [35mm]",
+          "runtimeMinutes" : 170,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sergio Leone",
+      "feedRuntimeHint" : 164,
+      "rawTitle" : "Once Upon A Time In The West",
+      "start" : "2026-12-23T19:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31779",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Sergio Leone",
+          "rawName" : "Once Upon A Time In The West",
+          "runtimeMinutes" : 164,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Věra  Chytilová",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Panelstory, or How a Housing Development Is Born",
+      "start" : "2026-12-23T22:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31780",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Věra  Chytilová",
+          "rawName" : "Panelstory, or How a Housing Development Is Born",
+          "runtimeMinutes" : 100,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hong Sangsoo",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "The Day She Returns",
+      "start" : "2026-12-23T22:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31781",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hong Sangsoo",
+          "rawName" : "The Day She Returns",
+          "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3581,6 +5450,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jack Auen, Kevin Walker",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Chronovisor",
+      "start" : "2026-12-24T00:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31782",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jack Auen, Kevin Walker",
+          "rawName" : "Chronovisor",
+          "runtimeMinutes" : 106,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Danny DeVito",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Death to Smoochy",
+      "start" : "2026-12-24T00:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31783",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Danny DeVito",
+          "rawName" : "Death to Smoochy",
+          "runtimeMinutes" : 109,
+          "year" : "2002"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Cinema Tehran presents: Cinema Paradiso",
       "start" : "2026-12-24T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-cinema-paradiso\/",
@@ -3590,6 +5497,728 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Lynch",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "Lost Highway",
+      "start" : "2026-12-24T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31784",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "David Lynch",
+          "rawName" : "Lost Highway",
+          "runtimeMinutes" : 134,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Steven Spielberg",
+      "feedRuntimeHint" : 127,
+      "rawTitle" : "Jurassic Park",
+      "start" : "2026-12-24T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31785",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Steven Spielberg",
+          "rawName" : "Jurassic Park",
+          "runtimeMinutes" : 127,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gary Trousdale, Kirk Wise",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "Beauty and the Beast",
+      "start" : "2026-12-24T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31611",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Gary Trousdale, Kirk Wise",
+          "rawName" : "Beauty and the Beast",
+          "runtimeMinutes" : 84,
+          "year" : "1991"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Don  Bluth",
+      "feedRuntimeHint" : 69,
+      "rawTitle" : "The Land Before Time",
+      "start" : "2026-12-24T16:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Don  Bluth",
+          "rawName" : "The Land Before Time",
+          "runtimeMinutes" : 69,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "W.S. Van Dyke",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "The Thin Man",
+      "start" : "2026-12-24T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "W.S. Van Dyke",
+          "rawName" : "The Thin Man",
+          "runtimeMinutes" : 93,
+          "year" : "1934"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Charlie Chaplin",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "The Gold Rush",
+      "start" : "2026-12-24T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Charlie Chaplin",
+          "rawName" : "The Gold Rush",
+          "runtimeMinutes" : 95,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story",
+      "start" : "2026-12-24T20:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean-Luc Godard",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Hail Mary preceded by The Book of Mary",
+      "start" : "2026-12-24T20:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31620",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean-Luc Godard",
+          "rawName" : "Hail Mary preceded by The Book of Mary",
+          "runtimeMinutes" : 108,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Black Narcissus",
+      "start" : "2026-12-24T22:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Powell, Emeric Pressburger",
+          "rawName" : "Black Narcissus",
+          "runtimeMinutes" : 101,
+          "year" : "1947"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jaques Demy",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "The Umbrellas of Cherbourg",
+      "start" : "2026-12-24T22:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jaques Demy",
+          "rawName" : "The Umbrellas of Cherbourg",
+          "runtimeMinutes" : 92,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [35mm]",
+      "start" : "2026-12-25T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31617",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [35mm]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Éric Rohmer",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "A Tale of Winter",
+      "start" : "2026-12-25T00:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31618",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Éric Rohmer",
+          "rawName" : "A Tale of Winter",
+          "runtimeMinutes" : 114,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian  Henson",
+      "feedRuntimeHint" : 85,
+      "rawTitle" : "The Muppet Christmas Carol",
+      "start" : "2026-12-25T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31621",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Brian  Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Don  Bluth",
+      "feedRuntimeHint" : 69,
+      "rawTitle" : "The Land Before Time",
+      "start" : "2026-12-25T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Don  Bluth",
+          "rawName" : "The Land Before Time",
+          "runtimeMinutes" : 69,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Haruki Kadokawa",
+      "feedRuntimeHint" : 106,
+      "rawTitle" : "Rex: A Dinosaur's Story [Easy Reader Version]",
+      "start" : "2026-12-25T17:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31623",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Haruki Kadokawa",
+          "rawName" : "Rex: A Dinosaur's Story [Easy Reader Version]",
+          "runtimeMinutes" : 106,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hayao  Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2026-12-25T17:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao  Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Douglas Sirk",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Imitation of Life",
+      "start" : "2026-12-25T19:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31624",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Douglas Sirk",
+          "rawName" : "Imitation of Life",
+          "runtimeMinutes" : 125,
+          "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [35mm]",
+      "start" : "2026-12-25T19:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31625",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [35mm]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Whit Stillman",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Metropolitan",
+      "start" : "2026-12-25T22:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31627",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Whit Stillman",
+          "rawName" : "Metropolitan",
+          "runtimeMinutes" : 98,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "W.S. Van Dyke",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "The Thin Man",
+      "start" : "2026-12-25T22:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31628",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "W.S. Van Dyke",
+          "rawName" : "The Thin Man",
+          "runtimeMinutes" : 93,
+          "year" : "1934"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tim Burton",
+      "feedRuntimeHint" : 126,
+      "rawTitle" : "Batman Returns",
+      "start" : "2026-12-26T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31629",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Tim Burton",
+          "rawName" : "Batman Returns",
+          "runtimeMinutes" : 126,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Éric Rohmer",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "A Tale of Winter",
+      "start" : "2026-12-26T00:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31630",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Éric Rohmer",
+          "rawName" : "A Tale of Winter",
+          "runtimeMinutes" : 114,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Thief",
+      "start" : "2026-12-26T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31632",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Thief",
+          "runtimeMinutes" : 122,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 159,
+      "rawTitle" : "Eyes Wide Shut",
+      "start" : "2026-12-26T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31631",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "Eyes Wide Shut",
+          "runtimeMinutes" : 159,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Fantasia",
+      "start" : "2026-12-26T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31633",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+          "rawName" : "Fantasia",
+          "runtimeMinutes" : 125,
+          "year" : "1940"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Black Narcissus",
+      "start" : "2026-12-26T16:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31634",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Powell, Emeric Pressburger",
+          "rawName" : "Black Narcissus",
+          "runtimeMinutes" : 101,
+          "year" : "1947"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terrence  Malick",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "The Tree of Life",
+      "start" : "2026-12-26T18:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31635",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terrence  Malick",
+          "rawName" : "The Tree of Life",
+          "runtimeMinutes" : 139,
+          "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Frankenheimer",
+      "feedRuntimeHint" : 133,
+      "rawTitle" : "The Train",
+      "start" : "2026-12-26T18:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31638",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Frankenheimer",
+          "rawName" : "The Train",
+          "runtimeMinutes" : 133,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Akira Kurosawa",
+      "feedRuntimeHint" : 143,
+      "rawTitle" : "Ikiru",
+      "start" : "2026-12-26T21:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31636",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Akira Kurosawa",
+          "rawName" : "Ikiru",
+          "runtimeMinutes" : 143,
+          "year" : "1952"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Thief",
+      "start" : "2026-12-26T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31637",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Thief",
+          "runtimeMinutes" : 122,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wong Kar-wai",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Grandmaster [Extended Hong Kong Cut]",
+      "start" : "2026-12-27T00:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31639",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wong Kar-wai",
+          "rawName" : "The Grandmaster [Extended Hong Kong Cut]",
+          "runtimeMinutes" : 130,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [DCP]",
+      "start" : "2026-12-27T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31640",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [DCP]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 155,
+      "rawTitle" : "Boogie Nights",
+      "start" : "2026-12-27T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31641",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Boogie Nights",
+          "runtimeMinutes" : 155,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hou Hsiao-hsien",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Millennium Mambo",
+      "start" : "2026-12-27T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31642",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hou Hsiao-hsien",
+          "rawName" : "Millennium Mambo",
+          "runtimeMinutes" : 107,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hayao  Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2026-12-27T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31643",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao  Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Don  Bluth",
+      "feedRuntimeHint" : 69,
+      "rawTitle" : "The Land Before Time",
+      "start" : "2026-12-27T16:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31644",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Don  Bluth",
+          "rawName" : "The Land Before Time",
+          "runtimeMinutes" : 69,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Joel Coen",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "The Hudsucker Proxy",
+      "start" : "2026-12-27T17:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31645",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Joel Coen",
+          "rawName" : "The Hudsucker Proxy",
+          "runtimeMinutes" : 111,
+          "year" : "1994"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Joris Ivens",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "A Tale of the Wind",
+      "start" : "2026-12-27T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31646",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Joris Ivens",
+          "rawName" : "A Tale of the Wind",
+          "runtimeMinutes" : 80,
+          "year" : "1988"
+        }
       ]
     },
     {
@@ -3605,6 +6234,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ingmar Bergman",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Saraband",
+      "start" : "2026-12-27T20:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31648",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ingmar Bergman",
+          "rawName" : "Saraband",
+          "runtimeMinutes" : 120,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hou Hsiao-hsien",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Millennium Mambo",
+      "start" : "2026-12-27T20:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31647",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hou Hsiao-hsien",
+          "rawName" : "Millennium Mambo",
+          "runtimeMinutes" : 107,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Leonora in the Morning Light + Q&A",
       "start" : "2026-12-27T21:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/leonora-in-the-morning-light-qa\/",
@@ -3614,6 +6281,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Éric Rohmer",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "A Tale of Winter",
+      "start" : "2026-12-27T22:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31649",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Éric Rohmer",
+          "rawName" : "A Tale of Winter",
+          "runtimeMinutes" : 114,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jonathan  Glazer",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Under The Skin",
+      "start" : "2026-12-27T22:25:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31650",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jonathan  Glazer",
+          "rawName" : "Under The Skin",
+          "runtimeMinutes" : 108,
+          "year" : "2013"
+        }
       ]
     },
     {
@@ -3629,6 +6334,196 @@
       ]
     },
     {
+      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Black Narcissus",
+      "start" : "2026-12-28T00:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31652",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Powell, Emeric Pressburger",
+          "rawName" : "Black Narcissus",
+          "runtimeMinutes" : 101,
+          "year" : "1947"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gaspar Noe",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "Climax",
+      "start" : "2026-12-28T00:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31651",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Gaspar Noe",
+          "rawName" : "Climax",
+          "runtimeMinutes" : 97,
+          "year" : "2018"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Phantom Thread [35mm]",
+      "start" : "2026-12-28T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31653",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread [35mm]",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "William Friedkin",
+      "feedRuntimeHint" : 121,
+      "rawTitle" : "Sorcerer",
+      "start" : "2026-12-28T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31654",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "William Friedkin",
+          "rawName" : "Sorcerer",
+          "runtimeMinutes" : 121,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Harry O. Hoyt",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "The Lost World",
+      "start" : "2026-12-28T17:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31693",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Harry O. Hoyt",
+          "rawName" : "The Lost World",
+          "runtimeMinutes" : 110,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [DCP]",
+      "start" : "2026-12-28T17:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31692",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [DCP]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Cocteau",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "Testament of Orpheus",
+      "start" : "2026-12-28T19:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31694",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean Cocteau",
+          "rawName" : "Testament of Orpheus",
+          "runtimeMinutes" : 80,
+          "year" : "1960"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 188,
+      "rawTitle" : "Magnolia",
+      "start" : "2026-12-28T20:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31696",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Magnolia",
+          "runtimeMinutes" : 188,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terrence  Malick",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "The Tree of Life",
+      "start" : "2026-12-28T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31695",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terrence  Malick",
+          "rawName" : "The Tree of Life",
+          "runtimeMinutes" : 139,
+          "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 132,
+      "rawTitle" : "Die Hard [35mm]",
+      "start" : "2026-12-29T00:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31712",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Die Hard [35mm]",
+          "runtimeMinutes" : 132,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-29T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -3638,6 +6533,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Satyajit Ray",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Pather Panchali",
+      "start" : "2026-12-29T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31697",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Satyajit Ray",
+          "rawName" : "Pather Panchali",
+          "runtimeMinutes" : 125,
+          "year" : "1955"
+        }
       ]
     },
     {
@@ -3653,6 +6567,139 @@
       ]
     },
     {
+      "feedDirectorHint" : "Whit Stillman",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Metropolitan",
+      "start" : "2026-12-29T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31786",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Whit Stillman",
+          "rawName" : "Metropolitan",
+          "runtimeMinutes" : 98,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Thief",
+      "start" : "2026-12-29T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31698",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Thief",
+          "runtimeMinutes" : 122,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Francis Ford  Coppola",
+      "feedRuntimeHint" : 202,
+      "rawTitle" : "The Godfather Part II",
+      "start" : "2026-12-29T17:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31700",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Francis Ford  Coppola",
+          "rawName" : "The Godfather Part II",
+          "runtimeMinutes" : 202,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Cocteau",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "Testament of Orpheus",
+      "start" : "2026-12-29T17:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31708",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jean Cocteau",
+          "rawName" : "Testament of Orpheus",
+          "runtimeMinutes" : 80,
+          "year" : "1960"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Fred M. Wilcox",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Forbidden Planet",
+      "start" : "2026-12-29T19:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31707",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Fred M. Wilcox",
+          "rawName" : "Forbidden Planet",
+          "runtimeMinutes" : 98,
+          "year" : "1956"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Phantom Thread [35mm]",
+      "start" : "2026-12-29T21:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31701",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread [35mm]",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ingmar Bergman",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Saraband",
+      "start" : "2026-12-29T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31706",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ingmar Bergman",
+          "rawName" : "Saraband",
+          "runtimeMinutes" : 120,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-29T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -3662,6 +6709,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Akira Kurosawa",
+      "feedRuntimeHint" : 143,
+      "rawTitle" : "Ikiru",
+      "start" : "2026-12-29T23:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31702",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Akira Kurosawa",
+          "rawName" : "Ikiru",
+          "runtimeMinutes" : 143,
+          "year" : "1952"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Frankenheimer",
+      "feedRuntimeHint" : 133,
+      "rawTitle" : "The Train",
+      "start" : "2026-12-30T00:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31705",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Frankenheimer",
+          "rawName" : "The Train",
+          "runtimeMinutes" : 133,
+          "year" : "1964"
+        }
       ]
     },
     {
@@ -3677,6 +6762,158 @@
       ]
     },
     {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Die Hard With A Vengeance",
+      "start" : "2026-12-30T02:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31704",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Die Hard With A Vengeance",
+          "runtimeMinutes" : 128,
+          "year" : "1995"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bong Joon Ho",
+      "feedRuntimeHint" : 126,
+      "rawTitle" : "Snowpiercer [35mm]",
+      "start" : "2026-12-30T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31703",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Bong Joon Ho",
+          "rawName" : "Snowpiercer [35mm]",
+          "runtimeMinutes" : 126,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hayao  Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2026-12-30T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31710",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao  Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ermanno Olmi",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "Il Posto",
+      "start" : "2026-12-30T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31709",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ermanno Olmi",
+          "rawName" : "Il Posto",
+          "runtimeMinutes" : 93,
+          "year" : "1961"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 132,
+      "rawTitle" : "Die Hard [35mm]",
+      "start" : "2026-12-30T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31713",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Die Hard [35mm]",
+          "runtimeMinutes" : 132,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chantal  Akerman",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "No Home Movie",
+      "start" : "2026-12-30T18:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31711",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Chantal  Akerman",
+          "rawName" : "No Home Movie",
+          "runtimeMinutes" : 115,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 159,
+      "rawTitle" : "Eyes Wide Shut",
+      "start" : "2026-12-30T20:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31714",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "Eyes Wide Shut",
+          "runtimeMinutes" : 159,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bong Joon Ho",
+      "feedRuntimeHint" : 132,
+      "rawTitle" : "Parasite",
+      "start" : "2026-12-30T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bong Joon Ho",
+          "rawName" : "Parasite",
+          "runtimeMinutes" : 132,
+          "year" : "2019"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-30T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -3689,6 +6926,82 @@
       ]
     },
     {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [DCP]",
+      "start" : "2026-12-30T23:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31715",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [DCP]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Whit Stillman",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Metropolitan",
+      "start" : "2026-12-31T00:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31716",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Whit Stillman",
+          "rawName" : "Metropolitan",
+          "runtimeMinutes" : 98,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 163,
+      "rawTitle" : "Stalker",
+      "start" : "2026-12-31T02:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31719",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "Stalker",
+          "runtimeMinutes" : 163,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 155,
+      "rawTitle" : "Boogie Nights",
+      "start" : "2026-12-31T02:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31718",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Boogie Nights",
+          "runtimeMinutes" : 155,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Club Kid",
       "start" : "2026-12-31T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -3698,6 +7011,1336 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Fantasia",
+      "start" : "2026-12-31T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31720",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+          "rawName" : "Fantasia",
+          "runtimeMinutes" : 125,
+          "year" : "1940"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Charlie Chaplin",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "The Gold Rush",
+      "start" : "2026-12-31T16:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31721",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Charlie Chaplin",
+          "rawName" : "The Gold Rush",
+          "runtimeMinutes" : 95,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 149,
+      "rawTitle" : "The Sacrifice",
+      "start" : "2026-12-31T18:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31762",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "The Sacrifice",
+          "runtimeMinutes" : 149,
+          "year" : "1986"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bong Joon Ho",
+      "feedRuntimeHint" : 132,
+      "rawTitle" : "Parasite",
+      "start" : "2026-12-31T18:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31722",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bong Joon Ho",
+          "rawName" : "Parasite",
+          "runtimeMinutes" : 132,
+          "year" : "2019"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terence  Young",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "From Russia with Love",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31724",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terence  Young",
+          "rawName" : "From Russia with Love",
+          "runtimeMinutes" : 115,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Joel Coen",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "The Hudsucker Proxy",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31725",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Joel Coen",
+          "rawName" : "The Hudsucker Proxy",
+          "runtimeMinutes" : 111,
+          "year" : "1994"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bong Joon Ho",
+      "feedRuntimeHint" : 126,
+      "rawTitle" : "Snowpiercer [35mm]",
+      "start" : "2026-12-31T23:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31726",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Bong Joon Ho",
+          "rawName" : "Snowpiercer [35mm]",
+          "runtimeMinutes" : 126,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jonathan  Glazer",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Under The Skin",
+      "start" : "2027-01-01T00:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31727",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jonathan  Glazer",
+          "rawName" : "Under The Skin",
+          "runtimeMinutes" : 108,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Phantom Thread [35mm]",
+      "start" : "2027-01-01T02:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31728",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread [35mm]",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hou Hsiao-hsien",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Millennium Mambo",
+      "start" : "2027-01-01T02:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31729",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hou Hsiao-hsien",
+          "rawName" : "Millennium Mambo",
+          "runtimeMinutes" : 107,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ermanno Olmi",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "Il Posto",
+      "start" : "2027-01-01T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31730",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ermanno Olmi",
+          "rawName" : "Il Posto",
+          "runtimeMinutes" : 93,
+          "year" : "1961"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hayao  Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2027-01-01T16:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31731",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao  Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terrence  Malick",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "The Tree of Life",
+      "start" : "2027-01-01T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31732",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terrence  Malick",
+          "rawName" : "The Tree of Life",
+          "runtimeMinutes" : 139,
+          "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Frankenheimer",
+      "feedRuntimeHint" : 133,
+      "rawTitle" : "The Train",
+      "start" : "2027-01-01T18:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31733",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Frankenheimer",
+          "rawName" : "The Train",
+          "runtimeMinutes" : 133,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "F. W. Murnau",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "Tabu: A Story of the South Seas",
+      "start" : "2027-01-01T20:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31735",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "F. W. Murnau",
+          "rawName" : "Tabu: A Story of the South Seas",
+          "runtimeMinutes" : 86,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wong Kar-wai",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Grandmaster [Extended Hong Kong Cut]",
+      "start" : "2027-01-01T20:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31734",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wong Kar-wai",
+          "rawName" : "The Grandmaster [Extended Hong Kong Cut]",
+          "runtimeMinutes" : 130,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Carpenter",
+      "feedRuntimeHint" : 91,
+      "rawTitle" : "Assault on Precinct 13",
+      "start" : "2027-01-01T22:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31736",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John Carpenter",
+          "rawName" : "Assault on Precinct 13",
+          "runtimeMinutes" : 91,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 188,
+      "rawTitle" : "Magnolia",
+      "start" : "2027-01-01T23:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31738",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Magnolia",
+          "runtimeMinutes" : 188,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Douglas Sirk",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Imitation of Life",
+      "start" : "2027-01-02T00:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31737",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Douglas Sirk",
+          "rawName" : "Imitation of Life",
+          "runtimeMinutes" : 125,
+          "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Thief",
+      "start" : "2027-01-02T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31740",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Thief",
+          "runtimeMinutes" : 122,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 159,
+      "rawTitle" : "Eyes Wide Shut",
+      "start" : "2027-01-02T03:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31739",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "Eyes Wide Shut",
+          "runtimeMinutes" : 159,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Don  Bluth",
+      "feedRuntimeHint" : 69,
+      "rawTitle" : "The Land Before Time",
+      "start" : "2027-01-02T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31751",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Don  Bluth",
+          "rawName" : "The Land Before Time",
+          "runtimeMinutes" : 69,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Francis Ford  Coppola",
+      "feedRuntimeHint" : 202,
+      "rawTitle" : "The Godfather Part II",
+      "start" : "2027-01-02T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31741",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Francis Ford  Coppola",
+          "rawName" : "The Godfather Part II",
+          "runtimeMinutes" : 202,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chantal  Akerman",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "No Home Movie",
+      "start" : "2027-01-02T17:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31750",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Chantal  Akerman",
+          "rawName" : "No Home Movie",
+          "runtimeMinutes" : 115,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 155,
+      "rawTitle" : "Boogie Nights",
+      "start" : "2027-01-02T19:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31742",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Boogie Nights",
+          "runtimeMinutes" : 155,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Tarkovsky",
+      "feedRuntimeHint" : 163,
+      "rawTitle" : "Stalker",
+      "start" : "2027-01-02T20:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31749",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Tarkovsky",
+          "rawName" : "Stalker",
+          "runtimeMinutes" : 163,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gaspar Noe",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "Climax",
+      "start" : "2027-01-02T23:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31743",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Gaspar Noe",
+          "rawName" : "Climax",
+          "runtimeMinutes" : 97,
+          "year" : "2018"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Carpenter",
+      "feedRuntimeHint" : 91,
+      "rawTitle" : "Assault on Precinct 13",
+      "start" : "2027-01-02T23:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31748",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John Carpenter",
+          "rawName" : "Assault on Precinct 13",
+          "runtimeMinutes" : 91,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Phantom Thread [35mm]",
+      "start" : "2027-01-03T01:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31744",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "Phantom Thread [35mm]",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Die Hard With A Vengeance",
+      "start" : "2027-01-03T01:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31747",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Die Hard With A Vengeance",
+          "runtimeMinutes" : 128,
+          "year" : "1995"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 117,
+      "rawTitle" : "Blade Runner: The Final Cut",
+      "start" : "2027-01-03T03:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31745",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Blade Runner: The Final Cut",
+          "runtimeMinutes" : 117,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hou Hsiao-hsien",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Millennium Mambo",
+      "start" : "2027-01-03T04:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31746",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hou Hsiao-hsien",
+          "rawName" : "Millennium Mambo",
+          "runtimeMinutes" : 107,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Fantasia",
+      "start" : "2027-01-03T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31752",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
+          "rawName" : "Fantasia",
+          "runtimeMinutes" : 125,
+          "year" : "1940"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "Carol [DCP]",
+      "start" : "2027-01-03T16:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31753",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "Carol [DCP]",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Éric Rohmer",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "A Tale of Winter",
+      "start" : "2027-01-03T18:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31754",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Éric Rohmer",
+          "rawName" : "A Tale of Winter",
+          "runtimeMinutes" : 114,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "F. W. Murnau",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "Tabu: A Story of the South Seas",
+      "start" : "2027-01-03T18:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31755",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "F. W. Murnau",
+          "rawName" : "Tabu: A Story of the South Seas",
+          "runtimeMinutes" : 86,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Black Narcissus",
+      "start" : "2027-01-03T20:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31761",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Powell, Emeric Pressburger",
+          "rawName" : "Black Narcissus",
+          "runtimeMinutes" : 101,
+          "year" : "1947"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ousmane Sembène",
+      "feedRuntimeHint" : 124,
+      "rawTitle" : "Moolaadé",
+      "start" : "2027-01-03T21:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31756",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ousmane Sembène",
+          "rawName" : "Moolaadé",
+          "runtimeMinutes" : 124,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ingmar Bergman",
+      "feedRuntimeHint" : 188,
+      "rawTitle" : "Fanny and Alexander (Theatrical version)",
+      "start" : "2027-01-03T23:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31760",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ingmar Bergman",
+          "rawName" : "Fanny and Alexander (Theatrical version)",
+          "runtimeMinutes" : 188,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 159,
+      "rawTitle" : "Eyes Wide Shut",
+      "start" : "2027-01-03T23:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31757",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "Eyes Wide Shut",
+          "runtimeMinutes" : 159,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Mann",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Thief",
+      "start" : "2027-01-04T02:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31759",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Mann",
+          "rawName" : "Thief",
+          "runtimeMinutes" : 122,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 117,
+      "rawTitle" : "Blade Runner: The Final Cut",
+      "start" : "2027-01-04T02:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31758",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Blade Runner: The Final Cut",
+          "runtimeMinutes" : 117,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sofia Coppola",
+      "feedRuntimeHint" : 123,
+      "rawTitle" : "Marie Antoinette",
+      "start" : "2027-01-08T19:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31787",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Sofia Coppola",
+          "rawName" : "Marie Antoinette",
+          "runtimeMinutes" : 123,
+          "year" : "2006"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernardo  Bertolucci",
+      "feedRuntimeHint" : 113,
+      "rawTitle" : "The Conformist",
+      "start" : "2027-01-08T19:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31788",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bernardo  Bertolucci",
+          "rawName" : "The Conformist",
+          "runtimeMinutes" : 113,
+          "year" : "1970"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bong Joon Ho",
+      "feedRuntimeHint" : 132,
+      "rawTitle" : "Parasite",
+      "start" : "2027-01-08T21:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31790",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bong Joon Ho",
+          "rawName" : "Parasite",
+          "runtimeMinutes" : 132,
+          "year" : "2019"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 135,
+      "rawTitle" : "Minotaur",
+      "start" : "2027-01-09T00:10:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31791",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 135,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Last Action Hero",
+      "start" : "2027-01-09T00:25:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31792",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Last Action Hero",
+          "runtimeMinutes" : 130,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Michôd",
+      "feedRuntimeHint" : 113,
+      "rawTitle" : "Animal Kingdom",
+      "start" : "2027-01-09T03:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31794",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "David Michôd",
+          "rawName" : "Animal Kingdom",
+          "runtimeMinutes" : 113,
+          "year" : "2010"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Predator [35mm]",
+      "start" : "2027-01-09T03:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31793",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Predator [35mm]",
+          "runtimeMinutes" : 107,
+          "year" : "1987"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Luchino  Visconti",
+      "feedRuntimeHint" : 186,
+      "rawTitle" : "The Leopard",
+      "start" : "2027-01-09T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31796",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Luchino  Visconti",
+          "rawName" : "The Leopard",
+          "runtimeMinutes" : 186,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Charlie Chaplin",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "The Gold Rush",
+      "start" : "2027-01-09T16:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31797",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Charlie Chaplin",
+          "rawName" : "The Gold Rush",
+          "runtimeMinutes" : 95,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sofia Coppola",
+      "feedRuntimeHint" : 123,
+      "rawTitle" : "Marie Antoinette",
+      "start" : "2027-01-09T18:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31798",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Sofia Coppola",
+          "rawName" : "Marie Antoinette",
+          "runtimeMinutes" : 123,
+          "year" : "2006"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "The Return",
+      "start" : "2027-01-09T19:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31799",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "The Return",
+          "runtimeMinutes" : 110,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Merian C.  Cooper, Ernest B.  Schoedsack",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "King Kong",
+      "start" : "2027-01-09T20:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31806",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Merian C.  Cooper, Ernest B.  Schoedsack",
+          "rawName" : "King Kong",
+          "runtimeMinutes" : 100,
+          "year" : "1933"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 140,
+      "rawTitle" : "Leviathan",
+      "start" : "2027-01-09T22:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31800",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Leviathan",
+          "runtimeMinutes" : 140,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernardo  Bertolucci",
+      "feedRuntimeHint" : 113,
+      "rawTitle" : "The Conformist",
+      "start" : "2027-01-09T23:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31805",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bernardo  Bertolucci",
+          "rawName" : "The Conformist",
+          "runtimeMinutes" : 113,
+          "year" : "1970"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Orson Welles",
+      "feedRuntimeHint" : 88,
+      "rawTitle" : "The Magnificent Ambersons",
+      "start" : "2027-01-10T01:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31804",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Orson Welles",
+          "rawName" : "The Magnificent Ambersons",
+          "runtimeMinutes" : 88,
+          "year" : "1942"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernardo  Bertolucci",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "The Spider's Stratagem",
+      "start" : "2027-01-10T01:20:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31801",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Bernardo  Bertolucci",
+          "rawName" : "The Spider's Stratagem",
+          "runtimeMinutes" : 100,
+          "year" : "1970"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Last Action Hero",
+      "start" : "2027-01-10T03:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31803",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "Last Action Hero",
+          "runtimeMinutes" : 130,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ken  Russell",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "The Devils",
+      "start" : "2027-01-10T03:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31802",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Ken  Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 111,
+          "year" : "1971"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hayao  Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2027-01-10T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31808",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao  Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Clyde  Geronimi, Les Clark, Eric Larson",
+      "feedRuntimeHint" : 75,
+      "rawTitle" : "Sleeping Beauty",
+      "start" : "2027-01-10T16:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31807",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Clyde  Geronimi, Les Clark, Eric Larson",
+          "rawName" : "Sleeping Beauty",
+          "runtimeMinutes" : 75,
+          "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy  Andersson",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "Halle Lindholm selects You, the Living",
+      "start" : "2027-01-10T17:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31809",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Roy  Andersson",
+          "rawName" : "Halle Lindholm selects You, the Living",
+          "runtimeMinutes" : 95,
+          "year" : "2007"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tsai Ming-liang",
+      "feedRuntimeHint" : 82,
+      "rawTitle" : "Goodbye, Dragon Inn",
+      "start" : "2027-01-10T17:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31815",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tsai Ming-liang",
+          "rawName" : "Goodbye, Dragon Inn",
+          "runtimeMinutes" : 82,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John McTiernan",
+      "feedRuntimeHint" : 135,
+      "rawTitle" : "The Hunt for Red October",
+      "start" : "2027-01-10T19:35:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31816",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John McTiernan",
+          "rawName" : "The Hunt for Red October",
+          "runtimeMinutes" : 135,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Kent Jones",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "Late Fame",
+      "start" : "2027-01-10T19:45:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31810",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Kent Jones",
+          "rawName" : "Late Fame",
+          "runtimeMinutes" : 96,
+          "year" : "2025"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Kent Jones",
+      "feedRuntimeHint" : 254,
+      "rawTitle" : "Route One\/USA",
+      "start" : "2027-01-10T22:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31817",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Kent Jones",
+          "rawName" : "Route One\/USA",
+          "runtimeMinutes" : 254,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tsai Ming-liang",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "The River",
+      "start" : "2027-01-10T22:25:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31811",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tsai Ming-liang",
+          "rawName" : "The River",
+          "runtimeMinutes" : 118,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tsai Ming-liang",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "The Hole",
+      "start" : "2027-01-11T00:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31812",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Tsai Ming-liang",
+          "rawName" : "The Hole",
+          "runtimeMinutes" : 95,
+          "year" : "1998"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Carpenter",
+      "feedRuntimeHint" : 91,
+      "rawTitle" : "Assault on Precinct 13",
+      "start" : "2027-01-11T03:00:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31814",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John Carpenter",
+          "rawName" : "Assault on Precinct 13",
+          "runtimeMinutes" : 91,
+          "year" : "1976"
+        }
       ]
     }
   ],
@@ -3737,6 +8380,18 @@
       "name" : "Quad Cinema",
       "neighborhood" : "Greenwich Village",
       "ticketingURL" : "https:\/\/quadcinema.com"
+    },
+    {
+      "address" : "7 Ludlow St, New York",
+      "bio" : "A two-screen cinema on Ludlow Street on the Lower East Side, showing new releases and repertory, much of it on 35mm.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:metrograph",
+      "id" : "metrograph",
+      "latitude" : 40.7142,
+      "longitude" : -73.99,
+      "name" : "Metrograph",
+      "neighborhood" : "Lower East Side",
+      "ticketingURL" : "https:\/\/metrograph.com"
     }
   ]
 }
