@@ -41,18 +41,43 @@ struct RoxyScraper: VenueScraper {
 struct IFCScraper: VenueScraper {
     let venueID = "ifc"
 
+    private struct Details { var year: String?; var runtime: Int?; var director: String? }
+
+    /// Each film has its own page with a "Film Details" list (Year, Running
+    /// Time, Director). The house poster needs these, so fetch once per film.
+    /// A failed fetch just means that film has no details.
+    private func details(for url: String) async -> Details {
+        guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return Details() }
+        func field(_ name: String) -> String? {
+            Text.matches("<strong>\\(name)</strong>\\s*([^<]+)</li>", in: html).first.map { Text.clean($0[0]) }
+        }
+        let runtime = field("Running Time").flatMap { Text.matches("([0-9]+)", in: $0).first.flatMap { Int($0[0]) } }
+        let year = field("Year").flatMap { Text.matches("([0-9]{4})", in: $0).first?[0] }
+        return Details(year: year, runtime: runtime, director: field("Director"))
+    }
+
     func fetch() async throws -> [FeedScreening] {
         let html = try await Net.string(from: URL(string: "https://www.ifccenter.com/")!)
         var out: [FeedScreening] = []
+        var cache: [String: Details] = [:]
         let days = Text.matches("<div class=\"daily-schedule[^\"]*\">\\s*<h3>([^<]+)</h3>(.*?)(?=<div class=\"daily-schedule|</aside>)", in: html)
         for day in days {
             let header = Text.matches("([A-Za-z]{3})\\s+([0-9]{1,2})\\s*$", in: Text.clean(day[0]))
             guard let h = header.first, let dayNum = Int(h[1]) else { continue }
-            for film in Text.matches("<h3><a href=\"[^\"]*\">([^<]+)</a></h3>\\s*<ul class=\"times\">(.*?)</ul>", in: day[1]) {
-                let title = Text.clean(film[0])
-                for t in Text.matches("<a href=\"([^\"]+)\">\\s*([0-9]{1,2}:[0-9]{2}\\s*[AaPp][Mm])\\s*</a>", in: film[1]) {
+            for film in Text.matches("<h3><a href=\"([^\"]*)\">([^<]+)</a></h3>\\s*<ul class=\"times\">(.*?)</ul>", in: day[1]) {
+                let filmURL = Text.clean(film[0])
+                let title = Text.clean(film[1])
+                if cache[filmURL] == nil { cache[filmURL] = await details(for: filmURL) }
+                let d = cache[filmURL] ?? Details()
+                for t in Text.matches("<a href=\"([^\"]+)\">\\s*([0-9]{1,2}:[0-9]{2}\\s*[AaPp][Mm])\\s*</a>", in: film[2]) {
                     guard let start = NYTime.date(monthName: h[0], day: dayNum, time: t[1]) else { continue }
-                    out.append(screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0])))
+                    var s = screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0]))
+                    s.feedDirectorHint = d.director
+                    s.feedRuntimeHint = d.runtime
+                    if d.year != nil || d.runtime != nil || d.director != nil {
+                        s.works = [FeedWork(rawName: title, year: d.year, runtimeMinutes: d.runtime, director: d.director)]
+                    }
+                    out.append(s)
                 }
             }
         }
