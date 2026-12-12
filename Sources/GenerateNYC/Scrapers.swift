@@ -141,6 +141,7 @@ struct MetrographScraper: VenueScraper {
                     s.feedRuntimeHint = runtime
                     s.videoFormats = format.map { [$0] } ?? []
                     s.works = [work]
+                    if href == nil { s.soldOut = true }
                     out.append(s)
                 }
             }
@@ -213,6 +214,7 @@ struct NitehawkScraper: VenueScraper {
                     let soldOut = t[1].contains("sold-out")
                     out.append(screening(venue: venueID, title: title, start: start,
                                          ticketURL: (soldOut || t[0].isEmpty) ? nil : Text.clean(t[0])))
+                    if soldOut { out[out.count - 1].soldOut = true }
                     found += 1
                 }
             }

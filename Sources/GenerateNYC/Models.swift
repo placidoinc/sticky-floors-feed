@@ -41,6 +41,8 @@ struct FeedScreening: Encodable {
     var rawDescription: String?
     var videoFormats: [String]
     var works: [FeedWork]
+    /// Optional; omitted from JSON unless true.
+    var soldOut: Bool?
 }
 
 struct Feed: Encodable {
