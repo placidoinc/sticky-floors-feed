@@ -198,6 +198,55 @@ struct NitehawkScraper: VenueScraper {
     }
 }
 
+/// anthologyfilmarchives.org — monthly list view. Each day has a header
+/// ("Saturday, December 12"), then showings: time, title, "by <directors>",
+/// and "1963, 79 min, 35mm". We read this month and next, and drop days
+/// before today. The link is the screening's own page on their site.
+struct AnthologyScraper: VenueScraper {
+    let venueID = "anthology"
+
+    func fetch() async throws -> [FeedScreening] {
+        let cal = NYTime.calendar
+        let now = Date()
+        let startOfToday = cal.startOfDay(for: now)
+        var out: [FeedScreening] = []
+        let monthNames = ["january", "february", "march", "april", "may", "june", "july",
+                          "august", "september", "october", "november", "december"]
+        for offset in 0...1 {
+            guard let base = cal.date(byAdding: .month, value: offset, to: now) else { continue }
+            let year = cal.component(.year, from: base), month = cal.component(.month, from: base)
+            let pageURL = "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=\(month)&year=\(year)"
+            let html: String
+            do { html = try await Net.string(from: URL(string: pageURL)!) } catch { continue }
+            let days = Text.matches("<h3 class=\"current-day\">[A-Za-z]+,\\s*([A-Za-z]+)\\s+([0-9]+)\\s*</h3>(.*?)(?=<a name=\"day-|<footer|$)", in: html)
+            for day in days {
+                guard let dayNum = Int(day[1]), monthNames.contains(day[0].lowercased()) else { continue }
+                for sh in Text.matches("<a name=\"showing-([0-9]+)\">\\s*([0-9]{1,2}:[0-9]{2}\\s*[AP]M)</a>.*?<span class=\"film-title\">([^<]+)</span><br />\\s*(.*?)<span class=\"share-toggle\"", in: day[2]) {
+                    guard let start = NYTime.date(year: year, month: month, day: dayNum, time: sh[1]),
+                          start >= startOfToday else { continue }
+                    let title = Text.clean(sh[2])
+                    var director: String?; var year4: String?; var runtime: Int?; var format: String?
+                    for line in sh[3].components(separatedBy: "<br") {
+                        let text = Text.clean(line.replacingOccurrences(of: "/>", with: "").replacingOccurrences(of: ">", with: ""))
+                        if text.hasPrefix("by ") { director = String(text.dropFirst(3)) }
+                        else if let m = Text.matches("^([0-9]{4}),\\s*([0-9]+)\\s*min(?:,\\s*(.+))?$", in: text).first {
+                            year4 = m[0]; runtime = Int(m[1]); if m.count > 2, !m[2].isEmpty { format = m[2] }
+                        }
+                    }
+                    let link = "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=\(month)&year=\(year)#showing-\(sh[0])"
+                    var s = screening(venue: venueID, title: title, start: start, ticketURL: link)
+                    s.feedDirectorHint = director
+                    s.feedRuntimeHint = runtime
+                    s.videoFormats = format.map { [$0] } ?? []
+                    s.works = [FeedWork(rawName: title, year: year4, runtimeMinutes: runtime, director: director)]
+                    out.append(s)
+                }
+            }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper()]
 }
