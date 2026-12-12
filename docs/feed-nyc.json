@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T19:44:47.096Z",
+  "generatedAt" : "2026-12-12T19:53:31.725Z",
   "organizers" : [
 
   ],
@@ -587,6 +587,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "William H. Whyte",
+      "feedRuntimeHint" : 58,
+      "rawTitle" : "THE SOCIAL LIFE OF SMALL URBAN SPACES",
+      "start" : "2026-12-12T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62370",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "William H. Whyte",
+          "rawName" : "THE SOCIAL LIFE OF SMALL URBAN SPACES",
+          "runtimeMinutes" : 58,
+          "year" : "1980"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-12T22:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -649,7 +668,6 @@
     {
       "rawTitle" : "Paper Tiger",
       "start" : "2026-12-12T23:00:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273799\/",
       "venueID" : "nitehawk",
       "videoFormats" : [
 
@@ -692,6 +710,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+      "feedRuntimeHint" : 79,
+      "rawTitle" : "THE SWORD IN THE STONE",
+      "start" : "2026-12-12T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62345",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+          "rawName" : "THE SWORD IN THE STONE",
+          "runtimeMinutes" : 79,
+          "year" : "1963"
+        }
       ]
     },
     {
@@ -752,6 +789,25 @@
           "rawName" : "Andrew Norman Wilson: Sound Works",
           "runtimeMinutes" : 75,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Peer Nugent & Gordon Hyatt",
+      "feedRuntimeHint" : 51,
+      "rawTitle" : "WHAT IS THE CITY BUT THE PEOPLE?",
+      "start" : "2026-12-13T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62373",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John Peer Nugent & Gordon Hyatt",
+          "rawName" : "WHAT IS THE CITY BUT THE PEOPLE?",
+          "runtimeMinutes" : 51,
+          "year" : "1969"
         }
       ]
     },
@@ -961,6 +1017,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ralph Bakshi",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "WIZARDS",
+      "start" : "2026-12-13T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62349",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ralph Bakshi",
+          "rawName" : "WIZARDS",
+          "runtimeMinutes" : 80,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T01:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273802\/",
@@ -970,6 +1045,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gene Searchinger",
+      "feedRuntimeHint" : 58,
+      "rawTitle" : "PARADOX ON 72ND STREET",
+      "start" : "2026-12-13T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62367",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm"
+      ],
+      "works" : [
+        {
+          "director" : "Gene Searchinger",
+          "rawName" : "PARADOX ON 72ND STREET",
+          "runtimeMinutes" : 58,
+          "year" : "1982"
+        }
       ]
     },
     {
@@ -1573,6 +1667,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Chris Sullivan",
+      "feedRuntimeHint" : 117,
+      "rawTitle" : "THE ORBIT OF MINOR SATELLITES",
+      "start" : "2026-12-13T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62435",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Chris Sullivan",
+          "rawName" : "THE ORBIT OF MINOR SATELLITES",
+          "runtimeMinutes" : 117,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T19:20:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273922\/",
@@ -1863,6 +1976,20 @@
       ]
     },
     {
+      "rawTitle" : "EYEWORKS SHORT FILM PGM 1",
+      "start" : "2026-12-13T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62437",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EYEWORKS SHORT FILM PGM 1"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Naza",
       "start" : "2026-12-13T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592598~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1884,6 +2011,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rex Ingram",
+      "feedRuntimeHint" : 88,
+      "rawTitle" : "THE MAGICIAN",
+      "start" : "2026-12-13T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62352",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Rex Ingram",
+          "rawName" : "THE MAGICIAN",
+          "runtimeMinutes" : 88,
+          "year" : "1926"
+        }
       ]
     },
     {
@@ -2116,6 +2262,20 @@
       ]
     },
     {
+      "rawTitle" : "EYEWORKS SHORT FILM PGM 2",
+      "start" : "2026-12-14T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62439",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EYEWORKS SHORT FILM PGM 2"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Bunker",
       "start" : "2026-12-14T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2149,6 +2309,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Derek Jarman",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "THE TEMPEST",
+      "start" : "2026-12-14T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62355",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Derek Jarman",
+          "rawName" : "THE TEMPEST",
+          "runtimeMinutes" : 95,
+          "year" : "1979"
+        }
       ]
     },
     {
@@ -2890,6 +3069,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+      "feedRuntimeHint" : 79,
+      "rawTitle" : "THE SWORD IN THE STONE",
+      "start" : "2026-12-14T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62346",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+          "rawName" : "THE SWORD IN THE STONE",
+          "runtimeMinutes" : 79,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
       "rawTitle" : "ALL OF A SUDDEN",
       "start" : "2026-12-14T23:30:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
@@ -2899,6 +3097,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Carol Stein & Susan Wittenberg",
+      "feedRuntimeHint" : 60,
+      "rawTitle" : "BRIGHTON BEACH (filmmakers in person!)",
+      "start" : "2026-12-14T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62364",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Carol Stein & Susan Wittenberg",
+          "rawName" : "BRIGHTON BEACH (filmmakers in person!)",
+          "runtimeMinutes" : 60,
+          "year" : "1980"
+        }
       ]
     },
     {
@@ -3072,6 +3289,20 @@
       ]
     },
     {
+      "rawTitle" : "#7 TRAIN + CHINATOWN + TOURIST BUSES GO HOME!",
+      "start" : "2026-12-15T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62397",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "#7 TRAIN + CHINATOWN + TOURIST BUSES GO HOME!"
+        }
+      ]
+    },
+    {
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-15T01:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593251~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3081,6 +3312,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rex Ingram",
+      "feedRuntimeHint" : 88,
+      "rawTitle" : "THE MAGICIAN",
+      "start" : "2026-12-15T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62353",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Rex Ingram",
+          "rawName" : "THE MAGICIAN",
+          "runtimeMinutes" : 88,
+          "year" : "1926"
+        }
       ]
     },
     {
@@ -3767,6 +4017,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Derek Jarman",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "THE TEMPEST",
+      "start" : "2026-12-15T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62356",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Derek Jarman",
+          "rawName" : "THE TEMPEST",
+          "runtimeMinutes" : 95,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Club Kid",
       "start" : "2026-12-15T23:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274156\/",
@@ -3776,6 +4045,20 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!",
+      "start" : "2026-12-15T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62241",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!"
+        }
       ]
     },
     {
@@ -3961,6 +4244,20 @@
       ]
     },
     {
+      "rawTitle" : "EC: KUCHAR \/ LYE",
+      "start" : "2026-12-16T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62243",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: KUCHAR \/ LYE"
+        }
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-16T01:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274858\/",
@@ -3970,6 +4267,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ralph Bakshi",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "WIZARDS",
+      "start" : "2026-12-16T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62350",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ralph Bakshi",
+          "rawName" : "WIZARDS",
+          "runtimeMinutes" : 80,
+          "year" : "1977"
+        }
       ]
     },
     {
@@ -4660,6 +4976,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Derek Jarman",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "THE TEMPEST",
+      "start" : "2026-12-16T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62357",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Derek Jarman",
+          "rawName" : "THE TEMPEST",
+          "runtimeMinutes" : 95,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-16T23:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4723,6 +5058,20 @@
           "rawName" : "The Inugami Family",
           "runtimeMinutes" : 146,
           "year" : "1976"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "(POSTHUMOUS) + NO TITLE",
+      "start" : "2026-12-17T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62442",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "(POSTHUMOUS) + NO TITLE"
         }
       ]
     },
@@ -4887,6 +5236,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+      "feedRuntimeHint" : 79,
+      "rawTitle" : "THE SWORD IN THE STONE",
+      "start" : "2026-12-17T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62347",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wolfgang Reitherman, Clyde Geronimi, and David Hand",
+          "rawName" : "THE SWORD IN THE STONE",
+          "runtimeMinutes" : 79,
+          "year" : "1963"
+        }
       ]
     },
     {
@@ -5712,6 +6080,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ghassan Salhab",
+      "feedRuntimeHint" : 135,
+      "rawTitle" : "THE VALLEY \/ AL-WADI",
+      "start" : "2026-12-18T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62444",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Ghassan Salhab",
+          "rawName" : "THE VALLEY \/ AL-WADI",
+          "runtimeMinutes" : 135,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Club Kid",
       "start" : "2026-12-18T00:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274295\/",
@@ -6223,6 +6610,20 @@
       ]
     },
     {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 1: CINEMA",
+      "start" : "2026-12-18T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62409",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 1: CINEMA"
+        }
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-18T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589479~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6256,6 +6657,20 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "NARROW ROOMS: TERENCE DAVIES TRILOGY",
+      "start" : "2026-12-19T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62227",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "NARROW ROOMS: TERENCE DAVIES TRILOGY"
+        }
       ]
     },
     {
@@ -6293,6 +6708,20 @@
           "rawName" : "Forbidden Planet",
           "runtimeMinutes" : 98,
           "year" : "1956"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES",
+      "start" : "2026-12-19T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62412",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES"
         }
       ]
     },
@@ -6543,6 +6972,20 @@
       ]
     },
     {
+      "rawTitle" : "EC: GEORGE LANDOW, AKA OWEN LAND",
+      "start" : "2026-12-19T21:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62244",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: GEORGE LANDOW, AKA OWEN LAND"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Hong Sangsoo",
       "feedRuntimeHint" : 110,
       "rawTitle" : "The Power of Kangwon Province",
@@ -6604,6 +7047,34 @@
       ]
     },
     {
+      "rawTitle" : "EC: LAUREL AND HARDY: OUR RELATIONS",
+      "start" : "2026-12-19T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62246",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: LAUREL AND HARDY: OUR RELATIONS"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
+      "start" : "2026-12-19T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62415",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Hong Sangsoo",
       "feedRuntimeHint" : 84,
       "rawTitle" : "The Day She Returns",
@@ -6651,6 +7122,34 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "EC: LÉGER & MURPHY \/ PICABIA & CLAIR \/ MAN RAY & DUCHAMP",
+      "start" : "2026-12-20T01:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62247",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: LÉGER & MURPHY \/ PICABIA & CLAIR \/ MAN RAY & DUCHAMP"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM",
+      "start" : "2026-12-20T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62418",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM"
+        }
       ]
     },
     {
@@ -6897,6 +7396,20 @@
       ]
     },
     {
+      "rawTitle" : "EC: CHRISTOPHER MACLAINE",
+      "start" : "2026-12-20T21:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62248",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: CHRISTOPHER MACLAINE"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Terence  Young",
       "feedRuntimeHint" : 115,
       "rawTitle" : "From Russia with Love",
@@ -6958,6 +7471,34 @@
       ]
     },
     {
+      "rawTitle" : "MONO NO AWARE XX: REDUX PROGRAM",
+      "start" : "2026-12-20T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62432",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "MONO NO AWARE XX: REDUX PROGRAM"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES",
+      "start" : "2026-12-20T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62413",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ishiro Honda",
       "feedRuntimeHint" : 96,
       "rawTitle" : "Godzilla",
@@ -7005,6 +7546,20 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
+      "start" : "2026-12-21T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62416",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION"
+        }
       ]
     },
     {
@@ -7127,6 +7682,36 @@
       ]
     },
     {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM",
+      "start" : "2026-12-21T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62419",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jonas Mekas",
+      "rawTitle" : "EC: WALDEN (DIARIES, NOTES, AND SKETCHES)",
+      "start" : "2026-12-22T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62249",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jonas Mekas",
+          "rawName" : "EC: WALDEN (DIARIES, NOTES, AND SKETCHES)"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Cinema Tehran presents: Cinema Paradiso",
       "start" : "2026-12-22T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-cinema-paradiso\/",
@@ -7173,6 +7758,20 @@
           "rawName" : "Wolf's Hole",
           "runtimeMinutes" : 92,
           "year" : "1987"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "CIPRÌ & MARESCO PGM 1: CINEMA",
+      "start" : "2026-12-22T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62410",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "CIPRÌ & MARESCO PGM 1: CINEMA"
         }
       ]
     },
@@ -7316,6 +7915,22 @@
           "rawName" : "Still Life + Train-Trains #2: A Bypass",
           "runtimeMinutes" : 123,
           "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jonas Mekas",
+      "rawTitle" : "EC: REMINISCENCES OF A JOURNEY TO LITHUANIA",
+      "start" : "2026-12-23T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62250",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jonas Mekas",
+          "rawName" : "EC: REMINISCENCES OF A JOURNEY TO LITHUANIA"
         }
       ]
     },
@@ -9761,6 +10376,20 @@
       ]
     },
     {
+      "rawTitle" : "EC: GEORGES MÉLIÈS, PROGRAM #3",
+      "start" : "2027-01-03T20:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62501",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: GEORGES MÉLIÈS, PROGRAM #3"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
       "feedRuntimeHint" : 101,
       "rawTitle" : "Black Narcissus",
@@ -9795,6 +10424,25 @@
           "rawName" : "Moolaadé",
           "runtimeMinutes" : 124,
           "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "F.W. Murnau",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "EC: SUNRISE",
+      "start" : "2027-01-03T22:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62503",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm, b&w"
+      ],
+      "works" : [
+        {
+          "director" : "F.W. Murnau",
+          "rawName" : "EC: SUNRISE",
+          "runtimeMinutes" : 95,
+          "year" : "1927"
         }
       ]
     },
@@ -9837,6 +10485,20 @@
       ]
     },
     {
+      "rawTitle" : "EC: ROBERT NELSON",
+      "start" : "2027-01-04T00:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62504",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: ROBERT NELSON"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Michael Mann",
       "feedRuntimeHint" : 122,
       "rawTitle" : "Thief",
@@ -9871,6 +10533,141 @@
           "rawName" : "Blade Runner: The Final Cut",
           "runtimeMinutes" : 117,
           "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrew Noren",
+      "feedRuntimeHint" : 48,
+      "rawTitle" : "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
+      "start" : "2027-01-04T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62505",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm, silent"
+      ],
+      "works" : [
+        {
+          "director" : "Andrew Noren",
+          "rawName" : "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
+          "runtimeMinutes" : 48,
+          "year" : "1967"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Yasujiro Ozu",
+      "rawTitle" : "EC: I WAS BORN, BUT…",
+      "start" : "2027-01-05T01:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62506",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Yasujiro Ozu",
+          "rawName" : "EC: I WAS BORN, BUT…"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "EC: SIDNEY PETERSON",
+      "start" : "2027-01-05T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62508",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: SIDNEY PETERSON"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Yasujiro Ozu",
+      "rawTitle" : "EC: I WAS BORN, BUT…",
+      "start" : "2027-01-06T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62507",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Yasujiro Ozu",
+          "rawName" : "EC: I WAS BORN, BUT…"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
+      "start" : "2027-01-06T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62519",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm (Jan 6 & 14) + DCP (Jan 9)"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "THE TEXAS CHAIN SAW MASSACRE",
+          "runtimeMinutes" : 83,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 89,
+      "rawTitle" : "EGGSHELLS",
+      "start" : "2027-01-07T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62523",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "EGGSHELLS",
+          "runtimeMinutes" : 89,
+          "year" : "1969"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
+      "rawTitle" : "GIMME SHELTER",
+      "start" : "2027-01-07T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62527",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
+          "rawName" : "GIMME SHELTER"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Hendrickson & Laurence Merrick",
+      "rawTitle" : "MANSON",
+      "start" : "2027-01-08T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62532",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Hendrickson & Laurence Merrick",
+          "rawName" : "MANSON"
         }
       ]
     },
@@ -9932,6 +10729,39 @@
       ]
     },
     {
+      "rawTitle" : "POST-MANSON CINEMA SHORTS PGM",
+      "start" : "2027-01-08T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62535",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "POST-MANSON CINEMA SHORTS PGM"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Peter Greenaway",
+      "feedRuntimeHint" : 50,
+      "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+      "start" : "2027-01-09T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62610",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "video"
+      ],
+      "works" : [
+        {
+          "director" : "Peter Greenaway",
+          "rawName" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+          "runtimeMinutes" : 50,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrey Zvyagintsev",
       "feedRuntimeHint" : 135,
       "rawTitle" : "Minotaur",
@@ -9966,6 +10796,41 @@
           "rawName" : "Last Action Hero",
           "runtimeMinutes" : 130,
           "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Schrader",
+      "rawTitle" : "MISHIMA: A LIFE IN FOUR CHAPTERS",
+      "start" : "2027-01-09T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62614",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paul Schrader",
+          "rawName" : "MISHIMA: A LIFE IN FOUR CHAPTERS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "George Romero",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "THE CRAZIES",
+      "start" : "2027-01-09T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62538",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "George Romero",
+          "rawName" : "THE CRAZIES",
+          "runtimeMinutes" : 100,
+          "year" : "1973"
         }
       ]
     },
@@ -10103,6 +10968,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "François de Menil & Barbara Rose",
+      "feedRuntimeHint" : 54,
+      "rawTitle" : "NORTH STAR: MARK DI SUVERO",
+      "start" : "2027-01-09T21:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62617",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "François de Menil & Barbara Rose",
+          "rawName" : "NORTH STAR: MARK DI SUVERO",
+          "runtimeMinutes" : 54,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 89,
+      "rawTitle" : "EGGSHELLS",
+      "start" : "2027-01-09T21:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62529",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "EGGSHELLS",
+          "runtimeMinutes" : 89,
+          "year" : "1969"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrey Zvyagintsev",
       "feedRuntimeHint" : 140,
       "rawTitle" : "Leviathan",
@@ -10141,6 +11044,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Errol Morris",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "THE THIN BLUE LINE",
+      "start" : "2027-01-09T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62620",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Errol Morris",
+          "rawName" : "THE THIN BLUE LINE",
+          "runtimeMinutes" : 101,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Waters",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "FEMALE TROUBLE",
+      "start" : "2027-01-09T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62542",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Waters",
+          "rawName" : "FEMALE TROUBLE",
+          "runtimeMinutes" : 97,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Orson Welles",
       "feedRuntimeHint" : 88,
       "rawTitle" : "The Magnificent Ambersons",
@@ -10175,6 +11116,44 @@
           "rawName" : "The Spider's Stratagem",
           "runtimeMinutes" : 100,
           "year" : "1970"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernard Rose",
+      "feedRuntimeHint" : 99,
+      "rawTitle" : "CANDYMAN",
+      "start" : "2027-01-10T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62623",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Bernard Rose",
+          "rawName" : "CANDYMAN",
+          "runtimeMinutes" : 99,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
+      "start" : "2027-01-10T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62520",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm (Jan 6 & 14) + DCP (Jan 9)"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "THE TEXAS CHAIN SAW MASSACRE",
+          "runtimeMinutes" : 83,
+          "year" : "1974"
         }
       ]
     },
@@ -10293,6 +11272,22 @@
       ]
     },
     {
+      "feedDirectorHint" : "Vsevolod I. Pudovkin",
+      "rawTitle" : "EC: MOTHER",
+      "start" : "2027-01-10T19:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62509",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Vsevolod I. Pudovkin",
+          "rawName" : "EC: MOTHER"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "John McTiernan",
       "feedRuntimeHint" : 135,
       "rawTitle" : "The Hunt for Red October",
@@ -10327,6 +11322,41 @@
           "rawName" : "Late Fame",
           "runtimeMinutes" : 96,
           "year" : "2025"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tom Gries",
+      "feedRuntimeHint" : 184,
+      "rawTitle" : "HELTER SKELTER",
+      "start" : "2027-01-10T21:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62546",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm"
+      ],
+      "works" : [
+        {
+          "director" : "Tom Gries",
+          "rawName" : "HELTER SKELTER",
+          "runtimeMinutes" : 184,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Ashley",
+      "rawTitle" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS",
+      "start" : "2027-01-10T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62627",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Ashley",
+          "rawName" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS"
         }
       ]
     },
@@ -10369,6 +11399,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin Scorsese",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "KUNDUN",
+      "start" : "2027-01-11T00:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62630",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Scorsese",
+          "rawName" : "KUNDUN",
+          "runtimeMinutes" : 134,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tsai Ming-liang",
       "feedRuntimeHint" : 95,
       "rawTitle" : "The Hole",
@@ -10388,6 +11437,22 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
+      "rawTitle" : "GIMME SHELTER",
+      "start" : "2027-01-11T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62528",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
+          "rawName" : "GIMME SHELTER"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "John Carpenter",
       "feedRuntimeHint" : 91,
       "rawTitle" : "Assault on Precinct 13",
@@ -10403,6 +11468,1280 @@
           "rawName" : "Assault on Precinct 13",
           "runtimeMinutes" : 91,
           "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mark Obenhaus",
+      "feedRuntimeHint" : 58,
+      "rawTitle" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
+      "start" : "2027-01-11T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62634",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm"
+      ],
+      "works" : [
+        {
+          "director" : "Mark Obenhaus",
+          "rawName" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
+          "runtimeMinutes" : 58,
+          "year" : "1984"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "George Romero",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "THE CRAZIES",
+      "start" : "2027-01-11T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62539",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "George Romero",
+          "rawName" : "THE CRAZIES",
+          "runtimeMinutes" : 100,
+          "year" : "1973"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gordon Quinn & Gerald Temaner",
+      "feedRuntimeHint" : 66,
+      "rawTitle" : "INQUIRING NUNS",
+      "start" : "2027-01-12T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62637",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP."
+      ],
+      "works" : [
+        {
+          "director" : "Gordon Quinn & Gerald Temaner",
+          "rawName" : "INQUIRING NUNS",
+          "runtimeMinutes" : 66,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Waters",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "FEMALE TROUBLE",
+      "start" : "2027-01-12T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62543",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Waters",
+          "rawName" : "FEMALE TROUBLE",
+          "runtimeMinutes" : 97,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Blackwood",
+      "feedRuntimeHint" : 87,
+      "rawTitle" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
+      "start" : "2027-01-12T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62640",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Blackwood",
+          "rawName" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
+          "runtimeMinutes" : 87,
+          "year" : "1986"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 89,
+      "rawTitle" : "EGGSHELLS",
+      "start" : "2027-01-12T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62530",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "EGGSHELLS",
+          "runtimeMinutes" : 89,
+          "year" : "1969"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Godfrey Reggio",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "KOYAANISQATSI",
+      "start" : "2027-01-13T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62643",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Godfrey Reggio",
+          "rawName" : "KOYAANISQATSI",
+          "runtimeMinutes" : 86,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Hendrickson & Laurence Merrick",
+      "rawTitle" : "MANSON",
+      "start" : "2027-01-13T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62533",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Hendrickson & Laurence Merrick",
+          "rawName" : "MANSON"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin Scorsese",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "KUNDUN",
+      "start" : "2027-01-13T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62631",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Martin Scorsese",
+          "rawName" : "KUNDUN",
+          "runtimeMinutes" : 134,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Waters",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "FEMALE TROUBLE",
+      "start" : "2027-01-13T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62544",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "John Waters",
+          "rawName" : "FEMALE TROUBLE",
+          "runtimeMinutes" : 97,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "POST-MANSON CINEMA SHORTS PGM",
+      "start" : "2027-01-14T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62536",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "POST-MANSON CINEMA SHORTS PGM"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernard Rose",
+      "feedRuntimeHint" : 99,
+      "rawTitle" : "CANDYMAN",
+      "start" : "2027-01-14T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62624",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Bernard Rose",
+          "rawName" : "CANDYMAN",
+          "runtimeMinutes" : 99,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Cocteau",
+      "rawTitle" : "BEAUTY AND THE BEAST",
+      "start" : "2027-01-14T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62646",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jean Cocteau",
+          "rawName" : "BEAUTY AND THE BEAST"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
+      "start" : "2027-01-15T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62521",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm (Jan 6 & 14) + DCP (Jan 9)"
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "THE TEXAS CHAIN SAW MASSACRE",
+          "runtimeMinutes" : 83,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Peter Greenaway",
+      "feedRuntimeHint" : 50,
+      "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+      "start" : "2027-01-15T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62611",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "video"
+      ],
+      "works" : [
+        {
+          "director" : "Peter Greenaway",
+          "rawName" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+          "runtimeMinutes" : 50,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "George Romero",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "THE CRAZIES",
+      "start" : "2027-01-15T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62540",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "George Romero",
+          "rawName" : "THE CRAZIES",
+          "runtimeMinutes" : 100,
+          "year" : "1973"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bernard Rose",
+      "feedRuntimeHint" : 99,
+      "rawTitle" : "CANDYMAN",
+      "start" : "2027-01-15T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62625",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Bernard Rose",
+          "rawName" : "CANDYMAN",
+          "runtimeMinutes" : 99,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "LIGHT READING + BLIND SPOT",
+      "start" : "2027-01-16T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62470",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "LIGHT READING + BLIND SPOT"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Errol Morris",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "THE THIN BLUE LINE",
+      "start" : "2027-01-16T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62621",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Errol Morris",
+          "rawName" : "THE THIN BLUE LINE",
+          "runtimeMinutes" : 101,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "EC: O’NEILL \/ RICHTER \/ SHARITS",
+      "start" : "2027-01-16T20:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62510",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "EC: O’NEILL \/ RICHTER \/ SHARITS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Peter Greenaway",
+      "feedRuntimeHint" : 50,
+      "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+      "start" : "2027-01-16T21:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62612",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "video"
+      ],
+      "works" : [
+        {
+          "director" : "Peter Greenaway",
+          "rawName" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
+          "runtimeMinutes" : 50,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "TAKE OFF + INDIA CABARET",
+      "start" : "2027-01-16T22:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62473",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "TAKE OFF + INDIA CABARET"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Schrader",
+      "rawTitle" : "MISHIMA: A LIFE IN FOUR CHAPTERS",
+      "start" : "2027-01-16T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62615",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paul Schrader",
+          "rawName" : "MISHIMA: A LIFE IN FOUR CHAPTERS"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "ILLUSIONS + FALLING LESSONS",
+      "start" : "2027-01-17T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62476",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "ILLUSIONS + FALLING LESSONS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Gordon Quinn & Gerald Temaner",
+      "feedRuntimeHint" : 66,
+      "rawTitle" : "INQUIRING NUNS",
+      "start" : "2027-01-17T21:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62638",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP."
+      ],
+      "works" : [
+        {
+          "director" : "Gordon Quinn & Gerald Temaner",
+          "rawName" : "INQUIRING NUNS",
+          "runtimeMinutes" : 66,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "DETOUR + THE ASCENT",
+      "start" : "2027-01-17T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62479",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "DETOUR + THE ASCENT"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Ashley",
+      "rawTitle" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS",
+      "start" : "2027-01-17T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62628",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Ashley",
+          "rawName" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "GHOST CARNIVAL + OUTRAGE",
+      "start" : "2027-01-18T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62482",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "GHOST CARNIVAL + OUTRAGE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "François de Menil & Barbara Rose",
+      "feedRuntimeHint" : 54,
+      "rawTitle" : "NORTH STAR: MARK DI SUVERO",
+      "start" : "2027-01-18T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62618",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "François de Menil & Barbara Rose",
+          "rawName" : "NORTH STAR: MARK DI SUVERO",
+          "runtimeMinutes" : 54,
+          "year" : "1977"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Michael Blackwood",
+      "feedRuntimeHint" : 87,
+      "rawTitle" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
+      "start" : "2027-01-18T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62641",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm-to-DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Michael Blackwood",
+          "rawName" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
+          "runtimeMinutes" : 87,
+          "year" : "1986"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE",
+      "start" : "2027-01-19T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62485",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Godfrey Reggio",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "KOYAANISQATSI",
+      "start" : "2027-01-19T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62644",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Godfrey Reggio",
+          "rawName" : "KOYAANISQATSI",
+          "runtimeMinutes" : 86,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK",
+      "start" : "2027-01-19T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62488",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Cocteau",
+      "rawTitle" : "BEAUTY AND THE BEAST",
+      "start" : "2027-01-19T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62647",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jean Cocteau",
+          "rawName" : "BEAUTY AND THE BEAST"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY",
+      "start" : "2027-01-20T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62491",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mark Obenhaus",
+      "feedRuntimeHint" : 58,
+      "rawTitle" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
+      "start" : "2027-01-20T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62635",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "16mm"
+      ],
+      "works" : [
+        {
+          "director" : "Mark Obenhaus",
+          "rawName" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
+          "runtimeMinutes" : 58,
+          "year" : "1984"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "LIGHT READING + BLIND SPOT",
+      "start" : "2027-01-21T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62471",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "LIGHT READING + BLIND SPOT"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Clarisa Navas",
+      "rawTitle" : "THE PRINCE OF NANAWA",
+      "start" : "2027-01-21T00:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62603",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Clarisa Navas",
+          "rawName" : "THE PRINCE OF NANAWA"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE",
+      "start" : "2027-01-22T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62486",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "GHOST CARNIVAL + OUTRAGE",
+      "start" : "2027-01-22T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62483",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "GHOST CARNIVAL + OUTRAGE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Per Blom",
+      "rawTitle" : "HIS MOTHER’S HOUSE \/ MORS HUS",
+      "start" : "2027-01-22T23:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62549",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Per Blom",
+          "rawName" : "HIS MOTHER’S HOUSE \/ MORS HUS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bredo Greve",
+      "rawTitle" : "THE STONE WOOD WITCHES",
+      "start" : "2027-01-23T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62552",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Bredo Greve",
+          "rawName" : "THE STONE WOOD WITCHES"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "TAKE OFF + INDIA CABARET",
+      "start" : "2027-01-23T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62474",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "TAKE OFF + INDIA CABARET"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Vibeke Løkkeberg",
+      "rawTitle" : "ÅPENBARINGEN",
+      "start" : "2027-01-23T22:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62556",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Vibeke Løkkeberg",
+          "rawName" : "ÅPENBARINGEN"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY",
+      "start" : "2027-01-23T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62492",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "DETOUR + THE ASCENT",
+      "start" : "2027-01-24T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62480",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "DETOUR + THE ASCENT"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Vibeke Løkkeberg",
+      "rawTitle" : "KAMILLA \/ LØPERJENTEN",
+      "start" : "2027-01-24T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62558",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Vibeke Løkkeberg",
+          "rawName" : "KAMILLA \/ LØPERJENTEN"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terje Kristiansen",
+      "rawTitle" : "THE CHIEFTAIN \/ HØVDINGEN",
+      "start" : "2027-01-24T21:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62561",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Terje Kristiansen",
+          "rawName" : "THE CHIEFTAIN \/ HØVDINGEN"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "ILLUSIONS + FALLING LESSONS",
+      "start" : "2027-01-24T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62477",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "ILLUSIONS + FALLING LESSONS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Svend Wam & Petter Vennerød",
+      "rawTitle" : "FAREWELL ILLUSIONS",
+      "start" : "2027-01-25T00:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62564",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Svend Wam & Petter Vennerød",
+          "rawName" : "FAREWELL ILLUSIONS"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK",
+      "start" : "2027-01-25T01:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62489",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Renoir",
+      "rawTitle" : "EC: THE RULES OF THE GAME",
+      "start" : "2027-01-25T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62511",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jean Renoir",
+          "rawName" : "EC: THE RULES OF THE GAME"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Oddvar Einarson",
+      "rawTitle" : "X",
+      "start" : "2027-01-25T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62567",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Oddvar Einarson",
+          "rawName" : "X"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roberto Rossellini",
+      "rawTitle" : "EC: THE FLOWERS OF ST. FRANCIS",
+      "start" : "2027-01-26T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62513",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roberto Rossellini",
+          "rawName" : "EC: THE FLOWERS OF ST. FRANCIS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Svend Wam",
+      "rawTitle" : "HOTEL ST. PAULI",
+      "start" : "2027-01-26T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62570",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Svend Wam",
+          "rawName" : "HOTEL ST. PAULI"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roberto Rossellini",
+      "rawTitle" : "EC: THE FLOWERS OF ST. FRANCIS",
+      "start" : "2027-01-26T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62514",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roberto Rossellini",
+          "rawName" : "EC: THE FLOWERS OF ST. FRANCIS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Aune Sand",
+      "rawTitle" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)",
+      "start" : "2027-01-27T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62573",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Aune Sand",
+          "rawName" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jean Renoir",
+      "rawTitle" : "EC: THE RULES OF THE GAME",
+      "start" : "2027-01-27T01:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62512",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jean Renoir",
+          "rawName" : "EC: THE RULES OF THE GAME"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ola Solum",
+      "rawTitle" : "SECOND SIGHT \/ TROLLSYN",
+      "start" : "2027-01-27T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62576",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ola Solum",
+          "rawName" : "SECOND SIGHT \/ TROLLSYN"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Bredo Greve",
+      "rawTitle" : "THE STONE WOOD WITCHES",
+      "start" : "2027-01-27T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62553",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Bredo Greve",
+          "rawName" : "THE STONE WOOD WITCHES"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanya Kahn",
+      "feedRuntimeHint" : 31,
+      "rawTitle" : "DENY, DEFEND, DEPOSE (FILMMAKER IN PERSON!)",
+      "start" : "2027-01-28T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62651",
+      "venueID" : "anthology",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Stanya Kahn",
+          "rawName" : "DENY, DEFEND, DEPOSE (FILMMAKER IN PERSON!)",
+          "runtimeMinutes" : 31,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Svend Wam & Petter Vennerød",
+      "rawTitle" : "FAREWELL ILLUSIONS",
+      "start" : "2027-01-28T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62565",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Svend Wam & Petter Vennerød",
+          "rawName" : "FAREWELL ILLUSIONS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Vibeke Løkkeberg",
+      "rawTitle" : "ÅPENBARINGEN",
+      "start" : "2027-01-28T23:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62555",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Vibeke Løkkeberg",
+          "rawName" : "ÅPENBARINGEN"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE WOMEN’S FILM PRESERVATION FUND OF NYWIFT PRESENTS: TESTING, TESTING: THE FILMS OF SHEILA PAIGE",
+      "start" : "2027-01-29T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62649",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "THE WOMEN’S FILM PRESERVATION FUND OF NYWIFT PRESENTS: TESTING, TESTING: THE FILMS OF SHEILA PAIGE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terje Kristiansen",
+      "rawTitle" : "THE CHIEFTAIN \/ HØVDINGEN",
+      "start" : "2027-01-29T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62562",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Terje Kristiansen",
+          "rawName" : "THE CHIEFTAIN \/ HØVDINGEN"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "FAR FROM HOME",
+      "start" : "2027-01-30T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62580",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "FAR FROM HOME"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "BONDAGE ECSTASY + TEMPTATION OF THE MASK",
+      "start" : "2027-01-30T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62605",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "BONDAGE ECSTASY + TEMPTATION OF THE MASK"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "STILL LIFE",
+      "start" : "2027-01-30T20:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62584",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "STILL LIFE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ola Solum",
+      "rawTitle" : "SECOND SIGHT \/ TROLLSYN",
+      "start" : "2027-01-30T21:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62577",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ola Solum",
+          "rawName" : "SECOND SIGHT \/ TROLLSYN"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "TIME OF MATURITY \/ REIFEZEIT",
+      "start" : "2027-01-30T23:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62587",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "TIME OF MATURITY \/ REIFEZEIT"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Aune Sand",
+      "rawTitle" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)",
+      "start" : "2027-01-31T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62574",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Aune Sand",
+          "rawName" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "DIARY OF A LOVER",
+      "start" : "2027-01-31T02:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62591",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "DIARY OF A LOVER"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Per Blom",
+      "rawTitle" : "HIS MOTHER’S HOUSE \/ MORS HUS",
+      "start" : "2027-01-31T02:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62550",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Per Blom",
+          "rawName" : "HIS MOTHER’S HOUSE \/ MORS HUS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Svend Wam",
+      "rawTitle" : "HOTEL ST. PAULI",
+      "start" : "2027-01-31T20:00:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62571",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Svend Wam",
+          "rawName" : "HOTEL ST. PAULI"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "UTOPIA",
+      "start" : "2027-01-31T20:15:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62594",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "UTOPIA"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Vibeke Løkkeberg",
+      "rawTitle" : "KAMILLA \/ LØPERJENTEN",
+      "start" : "2027-01-31T22:45:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62559",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Vibeke Løkkeberg",
+          "rawName" : "KAMILLA \/ LØPERJENTEN"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sohrab Shahid Saless",
+      "rawTitle" : "HANS – A YOUNG MAN IN GERMANY",
+      "start" : "2027-02-01T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62597",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sohrab Shahid Saless",
+          "rawName" : "HANS – A YOUNG MAN IN GERMANY"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Oddvar Einarson",
+      "rawTitle" : "X",
+      "start" : "2027-02-01T01:30:00.000Z",
+      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62568",
+      "venueID" : "anthology",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Oddvar Einarson",
+          "rawName" : "X"
         }
       ]
     }
@@ -10479,6 +12818,18 @@
       "name" : "Nitehawk Cinema Williamsburg",
       "neighborhood" : "Williamsburg",
       "ticketingURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/"
+    },
+    {
+      "address" : "32 Second Ave, New York",
+      "bio" : "An East Village film archive and cinema on Second Avenue, dedicated to preserving and showing avant-garde, experimental and independent film.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:anthology",
+      "id" : "anthology",
+      "latitude" : 40.7243,
+      "longitude" : -73.9916,
+      "name" : "Anthology Film Archives",
+      "neighborhood" : "East Village",
+      "ticketingURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings"
     }
   ]
 }
