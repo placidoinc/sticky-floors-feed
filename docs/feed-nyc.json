@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T19:36:01.302Z",
+  "generatedAt" : "2026-12-12T19:44:47.096Z",
   "organizers" : [
 
   ],
@@ -53,10 +53,46 @@
       ]
     },
     {
+      "rawTitle" : "Love Actually",
+      "start" : "2026-12-12T16:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274378\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Possible Love",
       "start" : "2026-12-12T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592564~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "101 Dalmatians",
+      "start" : "2026-12-12T16:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274384\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-12T16:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273824\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -221,6 +257,30 @@
       ]
     },
     {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-12T18:40:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273845\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Behemoth!",
+      "start" : "2026-12-12T18:55:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273797\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-12T18:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -255,6 +315,18 @@
       "start" : "2026-12-12T19:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-12T19:20:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273828\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -431,6 +503,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-12T21:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273798\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The Cat in the Hat | Shot By...",
       "start" : "2026-12-12T21:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-cat-in-the-hat-35mm\/",
@@ -447,6 +531,18 @@
       "start" : "2026-12-12T21:35:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-12T21:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273803\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -543,6 +639,18 @@
       "start" : "2026-12-12T23:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
       "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-12T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273799\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -648,6 +756,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T00:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273801\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -676,6 +796,18 @@
       "start" : "2026-12-13T00:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-13T00:25:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273800\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -829,6 +961,18 @@
       ]
     },
     {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-13T01:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273802\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Fjord",
       "start" : "2026-12-13T02:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -893,6 +1037,30 @@
       "start" : "2026-12-13T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592582~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T02:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273804\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "The Devils",
+      "start" : "2026-12-13T03:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273796\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -1084,6 +1252,18 @@
       ]
     },
     {
+      "rawTitle" : "Love Actually",
+      "start" : "2026-12-13T16:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274389\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "THE PARENT TRAP",
       "start" : "2026-12-13T16:05:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-parent-trap-ffjr-2026",
@@ -1108,6 +1288,18 @@
       ]
     },
     {
+      "rawTitle" : "101 Dalmatians",
+      "start" : "2026-12-13T16:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274388\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Bunker",
       "start" : "2026-12-13T16:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1124,6 +1316,18 @@
       "start" : "2026-12-13T16:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593180~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T16:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273920\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -1314,6 +1518,18 @@
       ]
     },
     {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-13T18:40:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273919\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Albert Serra",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Afternoons of Solitude",
@@ -1337,6 +1553,30 @@
       "start" : "2026-12-13T18:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Behemoth!",
+      "start" : "2026-12-13T18:55:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273921\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-13T19:20:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273922\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -1520,6 +1760,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T21:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273923\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-13T21:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -1548,6 +1800,18 @@
           "runtimeMinutes" : 134,
           "year" : "1988"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-13T21:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273924\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1639,6 +1903,18 @@
       "start" : "2026-12-13T23:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
       "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-13T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273926\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -1744,6 +2020,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T00:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273925\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-14T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1772,6 +2060,18 @@
       "start" : "2026-12-14T00:20:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-14T00:25:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273927\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -1864,6 +2164,18 @@
       ]
     },
     {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-14T01:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273928\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-14T02:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593181~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1931,6 +2243,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T02:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273929\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Bi Gan",
       "feedRuntimeHint" : 109,
       "rawTitle" : "Kaili Blues",
@@ -1947,6 +2271,18 @@
           "runtimeMinutes" : 109,
           "year" : "2015"
         }
+      ]
+    },
+    {
+      "rawTitle" : "The Devils",
+      "start" : "2026-12-14T03:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273930\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2250,6 +2586,30 @@
       ]
     },
     {
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-14T20:25:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273809\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T20:25:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273808\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The Devils",
       "start" : "2026-12-14T20:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592616~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2309,6 +2669,18 @@
           "runtimeMinutes" : 109,
           "year" : "1982"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Behemoth!",
+      "start" : "2026-12-14T21:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273807\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2432,6 +2804,18 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274012\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Union Town",
       "start" : "2026-12-14T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592619~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2491,6 +2875,18 @@
           "runtimeMinutes" : 81,
           "year" : "1993"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-14T23:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273810\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2688,6 +3084,30 @@
       ]
     },
     {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T02:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274014\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Black Christmas (2006)",
+      "start" : "2026-12-15T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24901265\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The Tree of Life - 35MM | Shot By...",
       "start" : "2026-12-15T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-tree-of-life-35mm-shot-by\/",
@@ -2704,6 +3124,18 @@
       "start" : "2026-12-15T02:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592624~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-15T02:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273812\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -3086,6 +3518,30 @@
       ]
     },
     {
+      "rawTitle" : "Behemoth!",
+      "start" : "2026-12-15T20:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274155\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T20:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274153\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Juho Kuosmanen",
       "feedRuntimeHint" : 107,
       "rawTitle" : "Compartment No. 6",
@@ -3145,6 +3601,18 @@
           "runtimeMinutes" : 149,
           "year" : "1986"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-15T21:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274890\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -3275,10 +3743,34 @@
       ]
     },
     {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-15T23:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274157\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "ONCE UPON A TIME IN HARLEM",
       "start" : "2026-12-15T23:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
       "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T23:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274156\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -3469,6 +3961,18 @@
       ]
     },
     {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-16T01:55:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274858\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "David Lynch",
       "feedRuntimeHint" : 134,
       "rawTitle" : "Lost Highway",
@@ -3485,6 +3989,17 @@
           "runtimeMinutes" : 134,
           "year" : "1997"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Glitter",
+      "start" : "2026-12-16T02:30:00.000Z",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -3540,6 +4055,18 @@
           "runtimeMinutes" : 101,
           "year" : "1982"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T02:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274159\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -3891,6 +4418,30 @@
       ]
     },
     {
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-16T20:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274162\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T20:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274161\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-16T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589473~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3907,6 +4458,18 @@
       "start" : "2026-12-16T21:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
       "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Behemoth!",
+      "start" : "2026-12-16T21:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274163\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -4085,10 +4648,34 @@
       ]
     },
     {
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-16T23:10:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274164\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-16T23:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T23:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274275\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -4156,6 +4743,18 @@
           "runtimeMinutes" : 127,
           "year" : "1993"
         }
+      ]
+    },
+    {
+      "rawTitle" : "The Most Wonderful Time shorts program",
+      "start" : "2026-12-17T00:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25019954\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4279,10 +4878,46 @@
       ]
     },
     {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-17T01:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274266\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-17T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274168\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-17T02:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593183~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-17T02:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274165\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -4689,10 +5324,46 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-17T20:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978407\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-17T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592671~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-17T20:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274359\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-17T20:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274319\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -4938,6 +5609,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-17T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978405\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -4954,6 +5637,18 @@
       "start" : "2026-12-17T23:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=590608~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-17T23:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042437\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -5009,6 +5704,18 @@
       "start" : "2026-12-17T23:45:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/split-rock-35mm-qa\/",
       "venueID" : "roxy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-18T00:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274295\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -5168,6 +5875,30 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-18T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978404\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Feeders 2: Slay Bells",
+      "start" : "2026-12-18T02:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/showtimes\/feeders-2-slay-bells-12-17-26-930-pm\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-18T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -5232,6 +5963,18 @@
           "runtimeMinutes" : 107,
           "year" : "2001"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-18T02:45:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274294\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -5449,6 +6192,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-18T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042529\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Alain  Gomis",
       "feedRuntimeHint" : 65,
       "rawTitle" : "Rewind & Play",
@@ -5546,6 +6301,18 @@
       "start" : "2026-12-19T02:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593036~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042530\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -5653,6 +6420,30 @@
       ]
     },
     {
+      "rawTitle" : "Spoons Toons & Booze Christmas Special",
+      "start" : "2026-12-19T16:20:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25049343\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "The Preacher’s Wife",
+      "start" : "2026-12-19T16:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24877130\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Satyajit Ray",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Pather Panchali",
@@ -5687,6 +6478,18 @@
           "runtimeMinutes" : 60,
           "year" : "1950"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T19:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042611\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -5789,6 +6592,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T22:35:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042543\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Hong Sangsoo",
       "feedRuntimeHint" : 84,
       "rawTitle" : "The Day She Returns",
@@ -5855,6 +6670,18 @@
           "runtimeMinutes" : 65,
           "year" : "2022"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T01:55:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042544\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -5946,6 +6773,30 @@
       ]
     },
     {
+      "rawTitle" : "Spoons Toons & Booze Christmas Special",
+      "start" : "2026-12-20T16:20:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25049347\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "The Preacher’s Wife",
+      "start" : "2026-12-20T16:30:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24877135\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Carl  Theodor Dreyer",
       "feedRuntimeHint" : 116,
       "rawTitle" : "Gertrud",
@@ -5981,6 +6832,18 @@
           "runtimeMinutes" : 110,
           "year" : "1925"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T19:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042623\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -6083,6 +6946,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T22:35:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042624\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Ishiro Honda",
       "feedRuntimeHint" : 96,
       "rawTitle" : "Godzilla",
@@ -6125,6 +7000,18 @@
       "start" : "2026-12-21T01:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/isaiahs-phone-qa\/",
       "venueID" : "roxy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-21T01:55:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042628\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -6209,6 +7096,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-21T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042547\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Hong Sangsoo",
       "feedRuntimeHint" : 84,
       "rawTitle" : "The Day She Returns",
@@ -6275,6 +7174,18 @@
           "runtimeMinutes" : 92,
           "year" : "1987"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-22T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042549\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -6366,6 +7277,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-22T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042579\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Amadeus (4K Restoration)",
       "start" : "2026-12-22T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/amadeus-4k\/",
@@ -6420,6 +7343,18 @@
       "start" : "2026-12-23T02:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
       "venueID" : "roxy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-23T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042581\/",
+      "venueID" : "nitehawk",
       "videoFormats" : [
 
       ],
@@ -6542,6 +7477,18 @@
       ]
     },
     {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-23T23:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042584\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-24T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -6589,6 +7536,18 @@
           "runtimeMinutes" : 109,
           "year" : "2002"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-24T02:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042586\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -9508,6 +10467,18 @@
       "name" : "Film Forum",
       "neighborhood" : "West Village",
       "ticketingURL" : "https:\/\/filmforum.org"
+    },
+    {
+      "address" : "136 Metropolitan Ave, Brooklyn",
+      "bio" : "A Williamsburg dinner-and-a-movie theater with in-seat food and drink service, showing new releases, repertory and special series.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:nitehawk",
+      "id" : "nitehawk",
+      "latitude" : 40.7164,
+      "longitude" : -73.9609,
+      "name" : "Nitehawk Cinema Williamsburg",
+      "neighborhood" : "Williamsburg",
+      "ticketingURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/"
     }
   ]
 }
