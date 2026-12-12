@@ -60,6 +60,29 @@ struct IFCScraper: VenueScraper {
     }
 }
 
+/// quadcinema.com — home page lists the next 7 days; each day block holds
+/// films with one time link per showing. Days carry only a day number.
+struct QuadScraper: VenueScraper {
+    let venueID = "quad"
+
+    func fetch() async throws -> [FeedScreening] {
+        let html = try await Net.string(from: URL(string: "https://quadcinema.com/")!)
+        var out: [FeedScreening] = []
+        let days = Text.matches("<div class=\"day-wrap date-([0-9]+)[^\"]*\">(.*?)(?=<div class=\"day-wrap date-|</main>|<footer)", in: html)
+        for day in days {
+            guard let dayNum = Int(day[0]) else { continue }
+            for film in Text.matches("<h4><a href=\"[^\"]*\">([^<]+)</a></h4><ul class=\"showtimes-list[^\"]*\">(.*?)</ul>", in: day[1]) {
+                let title = Text.clean(film[0])
+                for t in Text.matches("<li class=\"time-[0-9a-z]+\"><a href=\"([^\"]+)\">([0-9]{1,2}\\.[0-9]{2}[ap]m)</a>", in: film[1]) {
+                    guard let start = NYTime.date(dayOfMonth: dayNum, time: t[1]) else { continue }
+                    out.append(screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0])))
+                }
+            }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper()]
 }

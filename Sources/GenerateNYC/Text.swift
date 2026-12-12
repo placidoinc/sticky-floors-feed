@@ -67,4 +67,23 @@ enum NYTime {
         }
         return nil
     }
+
+    /// For pages that show only a day number ("12"): pick the month that puts
+    /// the date at or just after today (this month, else next, else last).
+    static func date(dayOfMonth day: Int, time: String, now: Date = Date()) -> Date? {
+        guard let parts = Text.matches("([0-9]{1,2})[:.]([0-9]{2})\\s*([AaPp])[Mm]", in: time).first,
+              var hour = Int(parts[0]), let minute = Int(parts[1]) else { return nil }
+        if hour == 12 { hour = 0 }
+        if parts[2].lowercased() == "p" { hour += 12 }
+        let cal = calendar
+        for offset in [0, 1, -1] {
+            guard let base = cal.date(byAdding: .month, value: offset, to: now) else { continue }
+            var dc = DateComponents()
+            dc.year = cal.component(.year, from: base); dc.month = cal.component(.month, from: base)
+            dc.day = day; dc.hour = hour; dc.minute = minute
+            if let d = cal.date(from: dc), cal.component(.day, from: d) == day,
+               d > now.addingTimeInterval(-2 * 86400) { return d }
+        }
+        return nil
+    }
 }
