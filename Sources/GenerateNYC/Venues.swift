@@ -41,5 +41,10 @@ enum Venues {
                   bio: "An East Village film archive and cinema on Second Avenue, dedicated to preserving and showing avant-garde, experimental and independent film.",
                   ticketingURL: "https://www.anthologyfilmarchives.org/film_screenings", organizerID: nil,
                   feedPlaceID: "scrape:anthology", latitude: 40.7243, longitude: -73.9916),
+        FeedVenue(id: "maysles", name: "Maysles Documentary Center", city: "New York", neighborhood: "Harlem",
+                  address: "343 Malcolm X Blvd, New York",
+                  bio: "A documentary cinema and center in Harlem on Malcolm X Boulevard, showing documentary films, retrospectives and community programs.",
+                  ticketingURL: "https://www.maysles.org/calendar", organizerID: nil,
+                  feedPlaceID: "scrape:maysles", latitude: 40.8094, longitude: -73.9448),
     ]
 }

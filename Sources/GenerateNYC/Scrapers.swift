@@ -247,6 +247,33 @@ struct AnthologyScraper: VenueScraper {
     }
 }
 
+/// maysles.org/calendar — a Squarespace site; appending ?format=json returns
+/// the calendar as data, with each event's start as epoch milliseconds (true
+/// UTC, so no time-zone guessing). Past events are included; drop them.
+struct MayslesScraper: VenueScraper {
+    let venueID = "maysles"
+
+    func fetch() async throws -> [FeedScreening] {
+        let text = try await Net.string(from: URL(string: "https://www.maysles.org/calendar?format=json")!)
+        guard let root = try JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any],
+              let items = root["items"] as? [[String: Any]] else { return [] }
+        let startOfToday = NYTime.calendar.startOfDay(for: Date())
+        var out: [FeedScreening] = []
+        for item in items {
+            guard let rawTitle = item["title"] as? String,
+                  let ms = (item["startDate"] as? NSNumber)?.doubleValue else { continue }
+            let start = Date(timeIntervalSince1970: ms / 1000)
+            guard start >= startOfToday else { continue }
+            let title = Text.clean(rawTitle).split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
+            if title.isEmpty { continue }
+            let path = item["fullUrl"] as? String
+            out.append(screening(venue: venueID, title: title, start: start,
+                                 ticketURL: path.map { "https://www.maysles.org" + $0 }))
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper(), MayslesScraper()]
 }
