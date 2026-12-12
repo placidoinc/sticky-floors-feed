@@ -36,5 +36,10 @@ enum Venues {
                   bio: "A Williamsburg dinner-and-a-movie theater with in-seat food and drink service, showing new releases, repertory and special series.",
                   ticketingURL: "https://nitehawkcinema.com/williamsburg/", organizerID: nil,
                   feedPlaceID: "scrape:nitehawk", latitude: 40.7164, longitude: -73.9609),
+        FeedVenue(id: "anthology", name: "Anthology Film Archives", city: "New York", neighborhood: "East Village",
+                  address: "32 Second Ave, New York",
+                  bio: "An East Village film archive and cinema on Second Avenue, dedicated to preserving and showing avant-garde, experimental and independent film.",
+                  ticketingURL: "https://www.anthologyfilmarchives.org/film_screenings", organizerID: nil,
+                  feedPlaceID: "scrape:anthology", latitude: 40.7243, longitude: -73.9916),
     ]
 }
