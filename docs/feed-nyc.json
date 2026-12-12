@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T19:27:40.048Z",
+  "generatedAt" : "2026-12-12T19:36:01.302Z",
   "organizers" : [
 
   ],
@@ -113,10 +113,58 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-12T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-12T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-12T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jean-Michel Basquiat (Open Captioning)",
       "start" : "2026-12-12T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592568~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-12T18:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -215,6 +263,18 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-12T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose",
       "start" : "2026-12-12T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591294~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -251,6 +311,18 @@
       ]
     },
     {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-12T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-12T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592571~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -267,6 +339,18 @@
       "start" : "2026-12-12T20:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-12T20:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -332,6 +416,18 @@
           "runtimeMinutes" : 90,
           "year" : "2001"
         }
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-12T21:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -407,10 +503,46 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-12T22:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Naza",
       "start" : "2026-12-12T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592574~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-12T22:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-12T23:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -447,6 +579,18 @@
       "start" : "2026-12-12T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592575~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-12T23:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -564,6 +708,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-13T00:45:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Love Exposure",
       "start" : "2026-12-13T01:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/love-exposure\/",
@@ -576,10 +732,34 @@
       ]
     },
     {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-13T01:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-13T01:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -855,6 +1035,18 @@
       ]
     },
     {
+      "rawTitle" : "THE PARENT TRAP",
+      "start" : "2026-12-13T16:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-parent-trap-ffjr-2026",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Haruki Kadokawa",
       "feedRuntimeHint" : 106,
       "rawTitle" : "Rex: A Dinosaur's Story [Easy Reader Version]",
@@ -889,6 +1081,18 @@
           "runtimeMinutes" : 42,
           "year" : "1973"
         }
+      ]
+    },
+    {
+      "rawTitle" : "THE PARENT TRAP",
+      "start" : "2026-12-13T16:05:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-parent-trap-ffjr-2026",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -995,6 +1199,30 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-13T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-13T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-13T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592592~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1062,6 +1290,30 @@
       ]
     },
     {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-13T18:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-13T18:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Albert Serra",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Afternoons of Solitude",
@@ -1097,6 +1349,18 @@
       "start" : "2026-12-13T19:20:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-13T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1208,6 +1472,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-13T20:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T20:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1224,6 +1500,30 @@
       "start" : "2026-12-13T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589462~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-13T21:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-13T21:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1323,6 +1623,30 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-13T23:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-13T23:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Castration Movie ⅗ Year of the Hyaena + Q&A",
       "start" : "2026-12-13T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/castration-movie-iii-qa-3\/",
@@ -1339,6 +1663,18 @@
       "start" : "2026-12-13T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592599~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-13T23:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1370,6 +1706,18 @@
       "start" : "2026-12-13T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589466~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-14T00:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1472,6 +1820,30 @@
       "start" : "2026-12-14T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-14T01:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-14T01:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1686,10 +2058,58 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-14T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-14T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-14T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-14T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592614~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-14T18:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1746,6 +2166,18 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-14T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose",
       "start" : "2026-12-14T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591296~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1770,6 +2202,18 @@
       ]
     },
     {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-14T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-14T20:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -1786,6 +2230,18 @@
       "start" : "2026-12-14T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592617~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-14T20:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1856,6 +2312,18 @@
       ]
     },
     {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-14T21:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Josephine",
       "start" : "2026-12-14T21:20:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592618~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1916,10 +2384,46 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-14T22:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Naza",
       "start" : "2026-12-14T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592620~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-14T23:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE OYSTER PRINCESS",
+      "start" : "2026-12-14T23:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-oyster-princess-silent-lubitsch",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -1987,6 +2491,18 @@
           "runtimeMinutes" : 81,
           "year" : "1993"
         }
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-14T23:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2062,6 +2578,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-15T00:45:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Haruki Kadokawa",
       "feedRuntimeHint" : 106,
       "rawTitle" : "Rex: A Dinosaur's Story",
@@ -2093,10 +2621,34 @@
       ]
     },
     {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-15T01:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T01:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-15T01:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2318,6 +2870,42 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-15T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-15T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-15T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-15T17:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -2334,6 +2922,18 @@
       "start" : "2026-12-15T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592630~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-15T18:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2390,6 +2990,18 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-15T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose",
       "start" : "2026-12-15T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591312~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2426,10 +3038,34 @@
       ]
     },
     {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-15T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-15T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592633~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-15T20:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2473,6 +3109,18 @@
       "start" : "2026-12-15T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589472~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-15T21:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2560,6 +3208,30 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-15T22:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-15T22:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Haruki Kadokawa",
       "feedRuntimeHint" : 106,
       "rawTitle" : "Rex: A Dinosaur's Story",
@@ -2595,6 +3267,18 @@
       "start" : "2026-12-15T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592636~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-15T23:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2694,6 +3378,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-16T00:45:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Bunker",
       "start" : "2026-12-16T00:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -2729,6 +3425,30 @@
       "start" : "2026-12-16T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-16T01:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-16T01:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -2955,6 +3675,54 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-16T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-16T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-16T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-16T17:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-16T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592649~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3015,6 +3783,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-16T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose",
       "start" : "2026-12-16T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591313~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3043,6 +3823,30 @@
       "start" : "2026-12-16T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592653~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-16T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-16T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3091,6 +3895,18 @@
       "start" : "2026-12-16T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589473~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-16T21:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3149,6 +3965,18 @@
       ]
     },
     {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-16T21:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -3197,10 +4025,34 @@
       ]
     },
     {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-16T22:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Naza",
       "start" : "2026-12-16T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592654~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-16T22:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3237,6 +4089,18 @@
       "start" : "2026-12-16T23:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-16T23:35:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3355,10 +4219,58 @@
       ]
     },
     {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-17T00:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-17T00:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "In the Realm of the Senses",
       "start" : "2026-12-17T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-17T01:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-17T01:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3585,10 +4497,58 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-17T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-17T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ONCE UPON A TIME IN HARLEM",
+      "start" : "2026-12-17T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/once-upon-a-time-in-harlem",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T17:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-17T17:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3657,6 +4617,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-17T19:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Rose",
       "start" : "2026-12-17T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591314~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3685,6 +4657,30 @@
       "start" : "2026-12-17T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592672~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-17T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-17T20:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3772,6 +4768,18 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-17T21:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Pier Paolo Pasolini",
       "feedRuntimeHint" : 116,
       "rawTitle" : "Salò, or the 120 Days of Sodom",
@@ -3807,6 +4815,18 @@
       "start" : "2026-12-17T21:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/film-about-a-father-who-qa\/",
       "venueID" : "roxy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-17T21:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3851,10 +4871,34 @@
       ]
     },
     {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-17T22:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Naza",
       "start" : "2026-12-17T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592673~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-17T22:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -3937,6 +4981,18 @@
       ]
     },
     {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-17T23:35:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-17T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589478~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4009,6 +5065,30 @@
       ]
     },
     {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-18T00:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-18T00:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Rainer Werner Fassbinder",
       "feedRuntimeHint" : 86,
       "rawTitle" : "Chinese Roulette",
@@ -4044,6 +5124,30 @@
       "start" : "2026-12-18T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
       "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "L'INNOCENTE",
+      "start" : "2026-12-18T01:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-18T01:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
       "videoFormats" : [
 
       ],
@@ -8392,6 +9496,18 @@
       "name" : "Metrograph",
       "neighborhood" : "Lower East Side",
       "ticketingURL" : "https:\/\/metrograph.com"
+    },
+    {
+      "address" : "209 W Houston St, New York",
+      "bio" : "A nonprofit cinema on West Houston Street, showing new independent films and repertory programs since 1970.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:filmforum",
+      "id" : "filmforum",
+      "latitude" : 40.7287,
+      "longitude" : -74.0047,
+      "name" : "Film Forum",
+      "neighborhood" : "West Village",
+      "ticketingURL" : "https:\/\/filmforum.org"
     }
   ]
 }
