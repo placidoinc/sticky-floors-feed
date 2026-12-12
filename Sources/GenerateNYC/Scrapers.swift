@@ -124,6 +124,41 @@ struct MetrographScraper: VenueScraper {
     }
 }
 
+/// filmforum.org/now_playing — a 7-day table. Each day block is labelled only
+/// by its day number, and times carry no AM/PM ("12:20 3:00 5:40"), so the
+/// meridiem is inferred: a film's times are listed in order, so each time is
+/// the earliest one after the previous. The first time of a film is AM only
+/// for 10 and 11 (kids' matinees), PM otherwise. A lone 10 PM first showing
+/// would be misread as morning; Film Forum does not do those.
+struct FilmForumScraper: VenueScraper {
+    let venueID = "filmforum"
+
+    func fetch() async throws -> [FeedScreening] {
+        let html = try await Net.string(from: URL(string: "https://filmforum.org/now_playing")!)
+        var out: [FeedScreening] = []
+        let days = Text.matches("<div id=\"tabs-[0-9]\">\\s*<!-- ([0-9]+) -->(.*?)(?=<div id=\"tabs-[0-9]\">|<div class=\"module )", in: html)
+        for day in days {
+            guard let dayNum = Int(day[0]) else { continue }
+            for film in Text.matches("<strong><a href=\"([^\"]+)\">([^<]+)</a></strong><br />\\s*(.*?)</p>", in: day[1]) {
+                let url = Text.clean(film[0]), title = Text.clean(film[1])
+                var previous = -1
+                for t in Text.matches("<span>([0-9]{1,2}):([0-9]{2})", in: film[2]) {
+                    guard let h = Int(t[0]), let m = Int(t[1]) else { continue }
+                    let am = (h % 12) * 60 + m
+                    let candidates = [am, am + 720]
+                    let minutes: Int
+                    if previous < 0 { minutes = (h == 10 || h == 11) ? candidates[0] : candidates[1] }
+                    else { minutes = candidates.first { $0 > previous } ?? candidates[1] }
+                    previous = minutes
+                    guard let start = NYTime.date(dayOfMonth: dayNum, minutes: minutes) else { continue }
+                    out.append(screening(venue: venueID, title: title, start: start, ticketURL: url))
+                }
+            }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper()]
 }
