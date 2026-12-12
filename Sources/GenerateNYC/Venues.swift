@@ -31,5 +31,10 @@ enum Venues {
                   bio: "A nonprofit cinema on West Houston Street, showing new independent films and repertory programs since 1970.",
                   ticketingURL: "https://filmforum.org", organizerID: nil,
                   feedPlaceID: "scrape:filmforum", latitude: 40.7287, longitude: -74.0047),
+        FeedVenue(id: "nitehawk", name: "Nitehawk Cinema Williamsburg", city: "New York", neighborhood: "Williamsburg",
+                  address: "136 Metropolitan Ave, Brooklyn",
+                  bio: "A Williamsburg dinner-and-a-movie theater with in-seat food and drink service, showing new releases, repertory and special series.",
+                  ticketingURL: "https://nitehawkcinema.com/williamsburg/", organizerID: nil,
+                  feedPlaceID: "scrape:nitehawk", latitude: 40.7164, longitude: -73.9609),
     ]
 }

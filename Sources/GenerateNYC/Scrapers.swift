@@ -159,6 +159,45 @@ struct FilmForumScraper: VenueScraper {
     }
 }
 
+/// nitehawkcinema.com/williamsburg — one page per day at /williamsburg/YYYY-MM-DD/N/
+/// (N = days from today). The site books about two weeks out; stop after two
+/// empty days in a row. Sold-out times have no usable ticket link.
+struct NitehawkScraper: VenueScraper {
+    let venueID = "nitehawk"
+
+    func fetch() async throws -> [FeedScreening] {
+        var out: [FeedScreening] = []
+        let cal = NYTime.calendar
+        let today = cal.startOfDay(for: Date())
+        var emptyInARow = 0
+        for offset in 0..<24 {
+            guard let day = cal.date(byAdding: .day, value: offset, to: today) else { continue }
+            let c = cal.dateComponents([.year, .month, .day], from: day)
+            guard let y = c.year, let m = c.month, let d = c.day else { continue }
+            let path = String(format: "%04d-%02d-%02d/%d", y, m, d, offset)
+            let html: String
+            do { html = try await Net.string(from: URL(string: "https://nitehawkcinema.com/williamsburg/\(path)/")!) }
+            catch { emptyInARow += 1; if emptyInARow >= 2 { break } else { continue } }
+
+            var found = 0
+            for block in Text.matches("<li class=\"show-container thumbnail\"(.*?)(?=<li class=\"show-container thumbnail\"|$)", in: html) {
+                guard let title = Text.matches("class=\"show-title\">([^<]+)<", in: block[0]).first.map({ Text.clean($0[0]) }),
+                      !title.isEmpty else { continue }
+                for t in Text.matches("<(?:a|span) href=\"([^\"]*)\"[^>]*class=\"(showtime[^\"]*)\"[^>]*>\\s*([0-9]{1,2}:[0-9]{2}\\s*[ap]m)", in: block[0]) {
+                    guard let start = NYTime.date(year: y, month: m, day: d, time: t[2]) else { continue }
+                    let soldOut = t[1].contains("sold-out")
+                    out.append(screening(venue: venueID, title: title, start: start,
+                                         ticketURL: (soldOut || t[0].isEmpty) ? nil : Text.clean(t[0])))
+                    found += 1
+                }
+            }
+            emptyInARow = found == 0 ? emptyInARow + 1 : 0
+            if emptyInARow >= 2 { break }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper()]
 }
