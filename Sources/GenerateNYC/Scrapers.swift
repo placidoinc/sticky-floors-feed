@@ -230,7 +230,7 @@ struct AnthologyScraper: VenueScraper {
                         let text = Text.clean(line.replacingOccurrences(of: "/>", with: "").replacingOccurrences(of: ">", with: ""))
                         if text.hasPrefix("by ") { director = String(text.dropFirst(3)) }
                         else if let m = Text.matches("^([0-9]{4}),\\s*([0-9]+)\\s*min(?:,\\s*(.+))?$", in: text).first {
-                            year4 = m[0]; runtime = Int(m[1]); if m.count > 2, !m[2].isEmpty { format = m[2] }
+                            year4 = m[0]; runtime = Int(m[1]); if m.count > 2, !m[2].isEmpty { format = m[2].components(separatedBy: ". ").first }
                         }
                     }
                     let link = "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=\(month)&year=\(year)#showing-\(sh[0])"
