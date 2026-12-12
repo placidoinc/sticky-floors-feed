@@ -97,4 +97,19 @@ enum NYTime {
         dc.year = year; dc.month = month; dc.day = day; dc.hour = hour; dc.minute = minute
         return calendar.date(from: dc)
     }
+
+    /// Day number + minutes since midnight (24h), month inferred as in
+    /// `date(dayOfMonth:time:)`.
+    static func date(dayOfMonth day: Int, minutes: Int, now: Date = Date()) -> Date? {
+        let cal = calendar
+        for offset in [0, 1, -1] {
+            guard let base = cal.date(byAdding: .month, value: offset, to: now) else { continue }
+            var dc = DateComponents()
+            dc.year = cal.component(.year, from: base); dc.month = cal.component(.month, from: base)
+            dc.day = day; dc.hour = minutes / 60; dc.minute = minutes % 60
+            if let d = cal.date(from: dc), cal.component(.day, from: d) == day,
+               d > now.addingTimeInterval(-2 * 86400) { return d }
+        }
+        return nil
+    }
 }

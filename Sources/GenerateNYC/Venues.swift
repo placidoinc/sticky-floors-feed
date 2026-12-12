@@ -26,5 +26,10 @@ enum Venues {
                   bio: "A two-screen cinema on Ludlow Street on the Lower East Side, showing new releases and repertory, much of it on 35mm.",
                   ticketingURL: "https://metrograph.com", organizerID: nil,
                   feedPlaceID: "scrape:metrograph", latitude: 40.7142, longitude: -73.9900),
+        FeedVenue(id: "filmforum", name: "Film Forum", city: "New York", neighborhood: "West Village",
+                  address: "209 W Houston St, New York",
+                  bio: "A nonprofit cinema on West Houston Street, showing new independent films and repertory programs since 1970.",
+                  ticketingURL: "https://filmforum.org", organizerID: nil,
+                  feedPlaceID: "scrape:filmforum", latitude: 40.7287, longitude: -74.0047),
     ]
 }
