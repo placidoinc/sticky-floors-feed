@@ -1,10 +1,12 @@
 {
-  "generatedAt" : "2026-12-12T20:02:50.273Z",
+  "generatedAt" : "2026-12-12T20:08:42.064Z",
   "organizers" : [
 
   ],
   "screenings" : [
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592563~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -13,10 +15,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-12T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592565~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -25,10 +34,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-12T15:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592567~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -37,10 +53,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-12T16:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592566~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -49,7 +72,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -65,6 +93,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-12T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592564~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -73,7 +103,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -185,6 +220,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat (Open Captioning)",
       "start" : "2026-12-12T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592568~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -193,7 +230,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat (Open Captioning)",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -209,6 +251,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-12T18:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592569~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -217,10 +261,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-12T18:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593249~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -229,10 +280,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589457~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -241,7 +299,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -347,6 +410,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-12T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591294~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -355,7 +420,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -371,6 +441,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-12T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592573~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -379,7 +451,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -395,6 +472,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-12T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592571~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -403,7 +482,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -431,6 +514,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-12T20:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592572~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -439,7 +524,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -461,6 +551,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589461~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -469,7 +561,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -551,6 +648,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-12T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591298~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -559,10 +658,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-12T21:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592576~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -571,7 +677,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -630,6 +741,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-12T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592574~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -638,7 +751,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -701,6 +819,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-12T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592575~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -709,7 +829,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -762,6 +887,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-12T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589465~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -770,7 +897,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -836,6 +968,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-13T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591302~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -844,7 +978,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -872,6 +1011,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-13T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592578~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -880,10 +1021,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-13T00:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592580~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -892,7 +1040,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -968,6 +1121,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-13T01:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592579~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -976,7 +1131,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -1091,6 +1250,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-13T02:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591306~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1099,10 +1260,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-13T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592577~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1111,10 +1279,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-13T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592584~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1123,10 +1298,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-13T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592582~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1135,7 +1317,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -1201,6 +1387,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Alejandro Jodorowsky",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Holy Mountain",
       "start" : "2026-12-13T04:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592583~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1209,10 +1397,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Alejandro Jodorowsky",
+          "rawName" : "The Holy Mountain",
+          "runtimeMinutes" : 114,
+          "year" : "1973"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 83,
       "rawTitle" : "The Texas Chainsaw Massacre",
       "start" : "2026-12-13T04:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592586~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1221,10 +1416,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "The Texas Chainsaw Massacre",
+          "runtimeMinutes" : 83,
+          "year" : "1974"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "William Friedkin",
+      "feedRuntimeHint" : 121,
       "rawTitle" : "Sorcerer",
       "start" : "2026-12-13T04:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592752~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1233,10 +1435,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "William Friedkin",
+          "rawName" : "Sorcerer",
+          "runtimeMinutes" : 121,
+          "year" : "1977"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Bob Clark",
+      "feedRuntimeHint" : 98,
       "rawTitle" : "Black Christmas",
       "start" : "2026-12-13T04:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592581~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1245,10 +1454,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Bob Clark",
+          "rawName" : "Black Christmas",
+          "runtimeMinutes" : 98,
+          "year" : "1974"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Satoshi Kon",
+      "feedRuntimeHint" : 92,
       "rawTitle" : "Tokyo Godfathers",
       "start" : "2026-12-13T04:59:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1257,10 +1473,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Satoshi Kon",
+          "rawName" : "Tokyo Godfathers",
+          "runtimeMinutes" : 92,
+          "year" : "2003"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-13T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592587~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1269,10 +1492,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-13T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592589~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1281,10 +1511,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-13T15:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592591~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1293,7 +1530,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1370,6 +1612,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-13T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592588~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1378,7 +1622,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1406,6 +1655,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-13T16:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593180~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1414,7 +1665,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose (Open Captioning)",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1521,6 +1777,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-13T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592592~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1529,10 +1787,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-13T17:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592594~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1541,10 +1806,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-13T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589458~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1553,7 +1825,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -1576,6 +1853,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-13T18:20:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592593~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1584,7 +1863,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1722,6 +2006,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-13T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591295~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1730,7 +2016,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1746,6 +2037,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-13T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592597~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1754,10 +2047,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-13T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592595~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1766,10 +2066,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-13T20:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592596~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1778,7 +2084,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -1849,6 +2160,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-13T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589462~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1857,7 +2170,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -1940,6 +2258,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-13T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591299~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1948,10 +2268,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-13T21:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592600~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1960,7 +2287,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1990,6 +2322,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-13T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592598~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -1998,7 +2332,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2081,6 +2420,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-13T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592599~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2089,7 +2430,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2124,6 +2470,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-13T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589466~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2132,7 +2480,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -2190,6 +2543,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-14T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591303~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2198,7 +2553,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2226,6 +2586,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat (Open Captioning)",
       "start" : "2026-12-14T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592602~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2234,7 +2596,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat (Open Captioning)",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2250,6 +2617,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-14T00:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593250~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2258,7 +2627,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
@@ -2331,6 +2705,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-14T01:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592603~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2339,7 +2715,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -2355,6 +2735,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-14T02:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593181~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2363,10 +2745,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose (Open Captioning)",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-14T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592601~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2375,10 +2764,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-14T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592606~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2387,10 +2783,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-14T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592605~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2399,7 +2802,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -2465,6 +2872,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-14T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592607~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2473,10 +2882,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-14T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592611~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2485,10 +2901,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-14T15:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592608~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2497,10 +2920,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-14T16:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592610~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2509,10 +2939,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-14T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592609~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2521,7 +2958,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2609,6 +3051,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-14T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592614~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2617,7 +3061,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2633,6 +3082,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-14T18:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592613~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2641,10 +3092,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-14T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589459~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2653,10 +3111,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-14T19:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592615~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2665,7 +3130,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -2693,6 +3163,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-14T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591296~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2701,7 +3173,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2741,6 +3218,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-14T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592617~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2749,7 +3228,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -2789,6 +3272,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-14T20:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592616~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2797,10 +3282,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-14T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589463~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2809,7 +3301,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -2875,6 +3372,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-14T21:20:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592618~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2883,7 +3382,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2899,6 +3403,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-14T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591300~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2907,7 +3413,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2947,6 +3458,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-14T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592620~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -2955,7 +3468,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2995,6 +3513,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-14T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592619~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3003,7 +3523,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3119,6 +3644,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-14T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589467~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3127,7 +3654,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -3155,6 +3687,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-15T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591304~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3163,10 +3697,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat (Open Captioning)",
       "start" : "2026-12-15T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592623~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3175,7 +3716,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat (Open Captioning)",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3303,6 +3849,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-15T01:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593251~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3311,7 +3859,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
@@ -3370,6 +3923,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-15T02:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592624~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3378,7 +3933,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -3394,6 +3954,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-15T02:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591308~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3402,10 +3964,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-15T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592621~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3414,10 +3983,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-15T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592625~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3426,7 +4002,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -3468,6 +4048,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-15T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592626~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3476,10 +4058,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-15T15:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592629~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3488,10 +4077,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-15T16:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593182~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3500,10 +4096,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose (Open Captioning)",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-15T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592627~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3512,7 +4115,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3600,6 +4208,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat (Open Captioning)",
       "start" : "2026-12-15T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592630~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3608,7 +4218,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat (Open Captioning)",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3624,6 +4239,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-15T18:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592631~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3632,10 +4249,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-15T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589468~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3644,7 +4268,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -3684,6 +4313,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-15T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591312~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3692,7 +4323,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3708,6 +4344,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-15T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592635~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3716,7 +4354,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -3732,6 +4375,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-15T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592633~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3740,7 +4385,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -3756,6 +4405,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-15T20:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592634~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3764,7 +4415,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -3811,6 +4467,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-15T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589472~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3819,7 +4477,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -3890,6 +4553,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-15T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591315~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3898,10 +4563,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-15T21:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592637~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3910,7 +4582,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3981,6 +4658,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Barbara Kopple",
+      "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
       "start" : "2026-12-15T23:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592636~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -3989,7 +4668,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Barbara Kopple",
+          "rawName" : "Union Town",
+          "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4074,6 +4758,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-15T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589476~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4082,7 +4768,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -4129,6 +4820,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-16T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591375~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4137,10 +4830,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-16T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592641~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4149,7 +4849,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4244,6 +4949,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-16T01:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592640~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4252,7 +4959,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -4343,6 +5054,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-16T02:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591309~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4351,10 +5064,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-16T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592642~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4363,7 +5083,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -4398,6 +5123,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-16T02:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592638~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4406,10 +5133,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-16T02:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593252~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4418,10 +5152,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-16T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592643~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4430,10 +5171,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-16T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592645~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4442,10 +5190,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-16T15:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592647~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4454,10 +5209,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-16T16:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592644~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4466,10 +5227,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-16T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592646~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4478,7 +5246,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4578,6 +5351,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-16T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592649~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4586,10 +5361,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-16T18:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592648~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4598,10 +5380,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-16T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589469~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4610,7 +5398,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -4650,6 +5443,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-16T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591313~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4658,7 +5453,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4674,6 +5474,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-16T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592653~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4682,7 +5484,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -4722,6 +5529,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-16T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592652~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4730,10 +5539,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-16T20:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592651~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4742,7 +5557,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -4770,6 +5590,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-16T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589473~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4778,7 +5600,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -4880,6 +5707,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-16T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591316~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4888,10 +5717,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-16T21:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592655~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4900,7 +5736,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4928,6 +5769,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-16T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592654~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -4936,7 +5779,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5007,6 +5855,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-16T23:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5015,7 +5865,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5043,6 +5898,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-16T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589477~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5051,7 +5908,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -5131,6 +5993,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-17T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591373~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5139,10 +6003,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-17T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592658~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5151,10 +6022,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-17T00:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593253~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5163,7 +6041,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
@@ -5282,6 +6165,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose (Open Captioning)",
       "start" : "2026-12-17T02:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593183~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5290,7 +6175,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose (Open Captioning)",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5337,6 +6227,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-17T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592661~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5345,7 +6237,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -5368,6 +6265,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-17T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592660~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5376,10 +6275,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-17T02:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592656~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5388,10 +6293,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-17T02:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592657~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5400,7 +6312,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5416,6 +6333,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-17T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592662~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5424,10 +6343,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-17T15:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592664~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5436,10 +6362,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-17T15:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592666~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5448,10 +6381,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-17T16:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592663~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5460,10 +6399,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
       "start" : "2026-12-17T16:05:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592665~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5472,7 +6418,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5572,6 +6523,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-17T17:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592668~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5580,10 +6533,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-17T18:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592667~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5592,10 +6552,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-17T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589470~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5604,7 +6570,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -5644,6 +6615,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-17T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591314~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5652,7 +6625,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5668,6 +6646,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-17T19:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592672~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5676,7 +6656,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -5716,6 +6701,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-17T20:10:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592671~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5724,7 +6711,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -5752,6 +6743,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-17T20:25:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592670~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5760,7 +6753,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -5795,6 +6793,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-17T20:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589474~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5803,7 +6803,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -5886,6 +6891,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-17T21:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591317~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5894,10 +6901,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
       "start" : "2026-12-17T21:55:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592674~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5906,7 +6920,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5934,6 +6953,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
       "rawTitle" : "Naza",
       "start" : "2026-12-17T22:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592673~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -5942,7 +6963,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6013,6 +7039,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
       "rawTitle" : "Coward",
       "start" : "2026-12-17T23:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=590608~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6021,7 +7049,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6068,6 +7101,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-17T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589478~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6076,7 +7111,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -6135,6 +7175,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-18T00:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591374~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6143,10 +7185,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Quinn Wilson and Viridiana Lieberman",
+      "feedRuntimeHint" : 97,
       "rawTitle" : "Jean-Michel Basquiat",
       "start" : "2026-12-18T00:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592676~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6155,10 +7204,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Quinn Wilson and Viridiana Lieberman",
+          "rawName" : "Jean-Michel Basquiat",
+          "runtimeMinutes" : 97,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
+      "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
       "start" : "2026-12-18T00:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592677~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6167,7 +7223,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Gabriela Osio Vanden, Jack Weisman",
+          "rawName" : "Nuisance Bear",
+          "runtimeMinutes" : 89,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -6262,6 +7323,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
       "rawTitle" : "Coward",
       "start" : "2026-12-18T02:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592078~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6270,7 +7333,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6310,6 +7378,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
       "start" : "2026-12-18T02:35:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=591311~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6318,10 +7388,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
       "start" : "2026-12-18T02:40:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593254~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6330,10 +7407,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Brian Henson",
+          "rawName" : "The Muppet Christmas Carol",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
       "start" : "2026-12-18T02:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592678~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6342,7 +7426,11 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
       ]
     },
     {
@@ -6377,6 +7465,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-18T02:50:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=592675~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6385,7 +7475,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -6407,6 +7502,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-18T16:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593017~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6415,7 +7512,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6431,6 +7533,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-18T18:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589471~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6439,7 +7543,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -6481,6 +7590,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-18T19:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593024~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6489,7 +7600,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6505,6 +7621,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-18T21:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589475~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6513,7 +7631,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -6579,6 +7702,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-18T23:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589586~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6587,7 +7712,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6636,6 +7766,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
       "start" : "2026-12-18T23:45:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589479~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6644,7 +7776,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frank Capra",
+          "rawName" : "It's a Wonderful Life",
+          "runtimeMinutes" : 130,
+          "year" : "1946"
+        }
       ]
     },
     {
@@ -6750,6 +7887,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
       "start" : "2026-12-19T02:15:00.000Z",
       "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593036~8722a542-64c1-4c0b-af02-c3e8a239d769&",
@@ -6758,7 +7897,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
       ]
     },
     {
