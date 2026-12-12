@@ -1,0 +1,20 @@
+// The tracked NYC venue list. Source of truth for which venues appear in the
+// NYC feed. Each venue has its own scraper (see Scrapers.swift); there is no
+// generic "scrape any theater" layer, same convention as the LA side.
+
+enum Venues {
+    static let organizers: [FeedOrganizer] = []
+
+    static let all: [FeedVenue] = [
+        FeedVenue(id: "roxy", name: "Roxy Cinema", city: "New York", neighborhood: "Tribeca",
+                  address: "2 Avenue of the Americas, New York",
+                  bio: "A single-screen, 118-seat cinema in the cellar of The Roxy Hotel in Tribeca, programming independent films, rare classics, foreign films and cult favorites.",
+                  ticketingURL: "https://www.roxycinemanewyork.com", organizerID: nil,
+                  feedPlaceID: "scrape:roxy", latitude: 40.7208, longitude: -74.0050),
+        FeedVenue(id: "ifc", name: "IFC Center", city: "New York", neighborhood: "Greenwich Village",
+                  address: "323 Sixth Ave, New York",
+                  bio: "A Greenwich Village arthouse on Sixth Avenue showing new independent and foreign releases alongside classics and midnight movies.",
+                  ticketingURL: "https://www.ifccenter.com", organizerID: nil,
+                  feedPlaceID: "scrape:ifc", latitude: 40.7331, longitude: -74.0004),
+    ]
+}

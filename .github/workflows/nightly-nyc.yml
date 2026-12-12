@@ -1,0 +1,57 @@
+name: Nightly NYC feed refresh
+
+# Separate from nightly.yml (LA) on purpose: a problem here can never stop the
+# LA feed from refreshing. Writes docs/feed-nyc.json only.
+
+on:
+  schedule:
+    # 9:30 UTC — half an hour after the LA job, so the two don't push at once.
+    - cron: "30 9 * * *"
+  workflow_dispatch: {}
+  # Dry-run on the development branch only: build + generate, never commit.
+  push:
+    branches: ["claude/nyc-feed"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-push
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    container: swift:5.10-jammy
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install curl
+        run: |
+          if command -v curl >/dev/null; then curl --version | head -1; exit 0; fi
+          apt-get -o Acquire::Retries=5 update -qq
+          apt-get -o Acquire::Retries=5 install -qq -y curl >/dev/null
+
+      # Builds BOTH executables, so a broken Package.swift or LA target is
+      # caught here too, not only when LA's own job runs.
+      - name: Build everything
+        run: swift build
+
+      - name: Generate NYC feed
+        run: swift run GenerateNYC
+
+      - name: Show a preview (dry-run branches only)
+        if: github.ref != 'refs/heads/main'
+        run: head -c 1500 docs/feed-nyc.json
+
+      - name: Commit and push if the feed changed
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config user.name "sticky-floors-bot"
+          git config user.email "actions@github.com"
+          git add docs/feed-nyc.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Nightly NYC feed refresh"
+          git pull --rebase origin main
+          git push
