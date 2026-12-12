@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T19:53:31.725Z",
+  "generatedAt" : "2026-12-12T20:02:50.273Z",
   "organizers" : [
 
   ],
@@ -4048,6 +4048,18 @@
       ]
     },
     {
+      "rawTitle" : "THE BENGALI",
+      "start" : "2026-12-15T23:30:00.682Z",
+      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/the-bengali",
+      "venueID" : "maysles",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!",
       "start" : "2026-12-15T23:45:00.000Z",
       "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62241",
@@ -6648,6 +6660,18 @@
       ]
     },
     {
+      "rawTitle" : "A PEOPLE'S HOLIDAY: MILL-IN + I LOVE BOOSTERS",
+      "start" : "2026-12-19T00:00:00.372Z",
+      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/shoplifting-the-revolution-mill-in-boosters",
+      "venueID" : "maysles",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "Teenage Emotions + Q&A",
       "start" : "2026-12-19T00:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/teenage-emotions-qa\/",
@@ -7496,6 +7520,18 @@
         {
           "rawName" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES"
         }
+      ]
+    },
+    {
+      "rawTitle" : "SUNDAY WITH GENET: Cinema, Desire, and Revolt",
+      "start" : "2026-12-21T00:00:00.562Z",
+      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/sunday-with-genet-cinema-desire-and-revolt",
+      "venueID" : "maysles",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -12830,6 +12866,18 @@
       "name" : "Anthology Film Archives",
       "neighborhood" : "East Village",
       "ticketingURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings"
+    },
+    {
+      "address" : "343 Malcolm X Blvd, New York",
+      "bio" : "A documentary cinema and center in Harlem on Malcolm X Boulevard, showing documentary films, retrospectives and community programs.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:maysles",
+      "id" : "maysles",
+      "latitude" : 40.8094,
+      "longitude" : -73.9448,
+      "name" : "Maysles Documentary Center",
+      "neighborhood" : "Harlem",
+      "ticketingURL" : "https:\/\/www.maysles.org\/calendar"
     }
   ]
 }
