@@ -20,17 +20,47 @@ private func screening(venue: String, title: String, start: Date, ticketURL: Str
 struct RoxyScraper: VenueScraper {
     let venueID = "roxy"
 
+    private struct Details { var year: String?; var runtime: Int?; var director: String? }
+
+    /// Film pages carry "Genres | 1984 | 160MIN" and a Director block.
+    /// A failed fetch just means that film has no details.
+    private func details(for url: String) async -> Details {
+        guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return Details() }
+        var d = Details()
+        if let m = Text.matches("class='event-hero__info'>\\s*([^<]*)<", in: html).first {
+            let parts = m[0].components(separatedBy: "|").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            for p in parts {
+                if d.year == nil, let y = Text.matches("^([0-9]{4})$", in: p).first { d.year = y[0] }
+                if d.runtime == nil, let r = Text.matches("^([0-9]+)\\s*MIN$", in: p).first { d.runtime = Int(r[0]) }
+            }
+        }
+        if let m = Text.matches("class='event-info__header'>\\s*Director\\s*</p>\\s*<p class='event-info__info'>\\s*([^<]+)<", in: html).first {
+            d.director = Text.clean(m[0])
+        }
+        return d
+    }
+
     func fetch() async throws -> [FeedScreening] {
         let html = try await Net.string(from: URL(string: "https://www.roxycinemanewyork.com/")!)
         let f = DateFormatter()
         f.locale = Locale(identifier: "en_US_POSIX")
         f.dateFormat = "yyyy-MM-dd HH:mm:ss Z"
         var out: [FeedScreening] = []
+        var cache: [String: Details] = [:]
         for m in Text.matches("data-datetime='([^']+)'.*?class=\"screening__cta\" href=\"([^\"]+)\">([^<]*)</a>", in: html) {
             guard let start = f.date(from: m[0]) else { continue }
             let title = Text.clean(m[2])
             if title.isEmpty { continue }
-            out.append(screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(m[1])))
+            let url = Text.clean(m[1])
+            if cache[url] == nil { cache[url] = await details(for: url) }
+            let d = cache[url] ?? Details()
+            var s = screening(venue: venueID, title: title, start: start, ticketURL: url)
+            s.feedDirectorHint = d.director
+            s.feedRuntimeHint = d.runtime
+            if d.year != nil || d.runtime != nil || d.director != nil {
+                s.works = [FeedWork(rawName: title, year: d.year, runtimeMinutes: d.runtime, director: d.director)]
+            }
+            out.append(s)
         }
         return out
     }
