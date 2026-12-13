@@ -9,9 +9,15 @@ protocol VenueScraper {
     func fetch() async throws -> [FeedScreening]
 }
 
+/// Venues whose per-screening link is an information page, not checkout. The
+/// feed leaves ticketURL empty for them so the app shows the venue-only
+/// (outlined) stub, which opens the venue's own site.
+private let infoLinkVenues: Set<String> = ["anthology", "maysles", "spectacle"]
+
 private func screening(venue: String, title: String, start: Date, ticketURL: String?) -> FeedScreening {
     FeedScreening(rawTitle: title, venueID: venue, start: NYTime.iso.string(from: start),
-                  feedDirectorHint: nil, feedRuntimeHint: nil, ticketURL: ticketURL,
+                  feedDirectorHint: nil, feedRuntimeHint: nil,
+                  ticketURL: infoLinkVenues.contains(venue) ? nil : ticketURL,
                   rawDescription: nil, videoFormats: [], works: [])
 }
 
