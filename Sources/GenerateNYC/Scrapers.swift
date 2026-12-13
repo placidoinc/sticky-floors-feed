@@ -15,6 +15,16 @@ private func screening(venue: String, title: String, start: Date, ticketURL: Str
                   rawDescription: nil, videoFormats: [], works: [])
 }
 
+/// Per-film-page metadata, shared by venues whose schedule lists titles only.
+struct FilmMeta { var year: String?; var runtime: Int?; var director: String?
+    var any: Bool { year != nil || runtime != nil || director != nil } }
+
+private func apply(_ m: FilmMeta, title: String, to s: inout FeedScreening) {
+    s.feedDirectorHint = m.director
+    s.feedRuntimeHint = m.runtime
+    if m.any { s.works = [FeedWork(rawName: title, year: m.year, runtimeMinutes: m.runtime, director: m.director)] }
+}
+
 /// roxycinemanewyork.com — home page "Now Showing" cards carry an exact
 /// timestamp (data-datetime, with UTC offset), a title and a film page link.
 struct RoxyScraper: VenueScraper {
@@ -120,17 +130,30 @@ struct IFCScraper: VenueScraper {
 struct QuadScraper: VenueScraper {
     let venueID = "quad"
 
+    /// Film pages carry JSON-LD with the director only.
+    private func details(for url: String) async -> FilmMeta {
+        guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return FilmMeta() }
+        let d = Text.matches("\"director\"\\s*:\\s*\\{[^}]*\"name\"\\s*:\\s*\"([^\"]+)\"", in: html).first.map { Text.clean($0[0]) }
+        return FilmMeta(year: nil, runtime: nil, director: d)
+    }
+
     func fetch() async throws -> [FeedScreening] {
         let html = try await Net.string(from: URL(string: "https://quadcinema.com/")!)
         var out: [FeedScreening] = []
+        var cache: [String: FilmMeta] = [:]
         let days = Text.matches("<div class=\"day-wrap date-([0-9]+)[^\"]*\">(.*?)(?=<div class=\"day-wrap date-|</main>|<footer)", in: html)
         for day in days {
             guard let dayNum = Int(day[0]) else { continue }
-            for film in Text.matches("<h4><a href=\"[^\"]*\">([^<]+)</a></h4><ul class=\"showtimes-list[^\"]*\">(.*?)</ul>", in: day[1]) {
-                let title = Text.clean(film[0])
-                for t in Text.matches("<li class=\"time-[0-9a-z]+\"><a href=\"([^\"]+)\">([0-9]{1,2}\\.[0-9]{2}[ap]m)</a>", in: film[1]) {
+            for film in Text.matches("<h4><a href=\"([^\"]*)\">([^<]+)</a></h4><ul class=\"showtimes-list[^\"]*\">(.*?)</ul>", in: day[1]) {
+                let title = Text.clean(film[1])
+                let filmURL = Text.clean(film[0])
+                if cache[filmURL] == nil { cache[filmURL] = await details(for: filmURL) }
+                let meta = cache[filmURL] ?? FilmMeta()
+                for t in Text.matches("<li class=\"time-[0-9a-z]+\"><a href=\"([^\"]+)\">([0-9]{1,2}\\.[0-9]{2}[ap]m)</a>", in: film[2]) {
                     guard let start = NYTime.date(dayOfMonth: dayNum, time: t[1]) else { continue }
-                    out.append(screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0])))
+                    var sc = screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0]))
+                    apply(meta, title: title, to: &sc)
+                    out.append(sc)
                 }
             }
         }
@@ -189,14 +212,28 @@ struct MetrographScraper: VenueScraper {
 struct FilmForumScraper: VenueScraper {
     let venueID = "filmforum"
 
+    /// Film pages say "Italy/France, 1976 / Directed by X / Approx. 129 min."
+    private func details(for url: String) async -> FilmMeta {
+        guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return FilmMeta() }
+        let head = Text.matches("<p><strong>((?:(?!</strong>)[^<]|<br />)*?Directed by(?:(?!</strong>)[^<]|<br />)*)</strong>", in: html).first?[0] ?? ""
+        let text = Text.clean(head.replacingOccurrences(of: "<br />", with: " | "))
+        let year = Text.matches("(?:^|[ ,])((?:19|20)[0-9]{2})(?:[ ,|]|$)", in: text).first?[0]
+        let runtime = Text.matches("([0-9]{2,3}) min", in: text).first.flatMap { Int($0[0]) }
+        let director = Text.matches("Directed by ([^|]+)", in: text).first.map { Text.clean($0[0]) }
+        return FilmMeta(year: year, runtime: runtime, director: director)
+    }
+
     func fetch() async throws -> [FeedScreening] {
         let html = try await Net.string(from: URL(string: "https://filmforum.org/now_playing")!)
         var out: [FeedScreening] = []
+        var cache: [String: FilmMeta] = [:]
         let days = Text.matches("<div id=\"tabs-[0-9]\">\\s*<!-- ([0-9]+) -->(.*?)(?=<div id=\"tabs-[0-9]\">|<div class=\"module )", in: html)
         for day in days {
             guard let dayNum = Int(day[0]) else { continue }
             for film in Text.matches("<strong><a href=\"([^\"]+)\">([^<]+)</a></strong><br />\\s*(.*?)</p>", in: day[1]) {
                 let url = Text.clean(film[0]), title = Text.clean(film[1])
+                if cache[url] == nil { cache[url] = await details(for: url) }
+                let meta = cache[url] ?? FilmMeta()
                 var previous = -1
                 for t in Text.matches("<span>([0-9]{1,2}):([0-9]{2})", in: film[2]) {
                     guard let h = Int(t[0]), let m = Int(t[1]) else { continue }
@@ -207,7 +244,9 @@ struct FilmForumScraper: VenueScraper {
                     else { minutes = candidates.first { $0 > previous } ?? candidates[1] }
                     previous = minutes
                     guard let start = NYTime.date(dayOfMonth: dayNum, minutes: minutes) else { continue }
-                    out.append(screening(venue: venueID, title: title, start: start, ticketURL: url))
+                    var sc = screening(venue: venueID, title: title, start: start, ticketURL: url)
+                    apply(meta, title: title, to: &sc)
+                    out.append(sc)
                 }
             }
         }
@@ -221,8 +260,20 @@ struct FilmForumScraper: VenueScraper {
 struct NitehawkScraper: VenueScraper {
     let venueID = "nitehawk"
 
+    /// Movie pages have "Director: X  Run Time: 115 min.  Release Year: 2026".
+    private func details(for url: String) async -> FilmMeta {
+        guard let u = URL(string: url), let html = try? await Net.string(from: u) else { return FilmMeta() }
+        func field(_ label: String) -> String? {
+            Text.matches("show-spec-label\">\(label):</span>\\s*([^<]+)<", in: html).first.map { Text.clean($0[0]) }
+        }
+        let runtime = field("Run Time").flatMap { Text.matches("([0-9]+)", in: $0).first.flatMap { Int($0[0]) } }
+        let year = field("Release Year").flatMap { Text.matches("((?:19|20)[0-9]{2})", in: $0).first?[0] }
+        return FilmMeta(year: year, runtime: runtime, director: field("Director"))
+    }
+
     func fetch() async throws -> [FeedScreening] {
         var out: [FeedScreening] = []
+        var cache: [String: FilmMeta] = [:]
         let cal = NYTime.calendar
         let today = cal.startOfDay(for: Date())
         var emptyInARow = 0
@@ -239,12 +290,19 @@ struct NitehawkScraper: VenueScraper {
             for block in Text.matches("<li class=\"show-container thumbnail\"(.*?)(?=<li class=\"show-container thumbnail\"|$)", in: html) {
                 guard let title = Text.matches("class=\"show-title\">([^<]+)<", in: block[0]).first.map({ Text.clean($0[0]) }),
                       !title.isEmpty else { continue }
+                var meta = FilmMeta()
+                if let link = Text.matches("class=\"overlay-link\" href=\"([^\"?]+)", in: block[0]).first?[0] {
+                    if cache[link] == nil { cache[link] = await details(for: link) }
+                    meta = cache[link] ?? FilmMeta()
+                }
                 for t in Text.matches("<(?:a|span) href=\"([^\"]*)\"[^>]*class=\"(showtime[^\"]*)\"[^>]*>\\s*([0-9]{1,2}:[0-9]{2}\\s*[ap]m)", in: block[0]) {
                     guard let start = NYTime.date(year: y, month: m, day: d, time: t[2]) else { continue }
                     let soldOut = t[1].contains("sold-out")
-                    out.append(screening(venue: venueID, title: title, start: start,
-                                         ticketURL: (soldOut || t[0].isEmpty) ? nil : Text.clean(t[0])))
-                    if soldOut { out[out.count - 1].soldOut = true }
+                    var sc = screening(venue: venueID, title: title, start: start,
+                                       ticketURL: (soldOut || t[0].isEmpty) ? nil : Text.clean(t[0]))
+                    if soldOut { sc.soldOut = true }
+                    apply(meta, title: title, to: &sc)
+                    out.append(sc)
                     found += 1
                 }
             }
