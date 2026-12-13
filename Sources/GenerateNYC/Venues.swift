@@ -46,5 +46,10 @@ enum Venues {
                   bio: "A documentary cinema and center in Harlem on Malcolm X Boulevard, showing documentary films, retrospectives and community programs.",
                   ticketingURL: "https://www.maysles.org/calendar", organizerID: nil,
                   feedPlaceID: "scrape:maysles", latitude: 40.8094, longitude: -73.9448),
+        FeedVenue(id: "spectacle", name: "Spectacle Theater", city: "New York", neighborhood: "Williamsburg",
+                  address: "124 S 3rd St, Brooklyn",
+                  bio: "A volunteer-run Williamsburg screening space, open seven days a week, showing overlooked works, offbeat gems, contemporary art and live performance. Cash only at the door.",
+                  ticketingURL: "https://www.spectacletheater.com", organizerID: nil,
+                  feedPlaceID: "scrape:spectacle", latitude: 40.7100, longitude: -73.9627),
     ]
 }

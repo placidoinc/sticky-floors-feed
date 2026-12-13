@@ -389,6 +389,48 @@ struct MayslesScraper: VenueScraper {
     }
 }
 
+/// spectacletheater.com — the home page embeds /spex-rolling.html, a 7-day
+/// table. The header row carries each date in an HTML comment (<!-- 2026-12-12 -->);
+/// each cell is one screening (link, time, poster whose alt text is the title).
+/// Cells can span several rows (rowspan), so columns are tracked explicitly.
+/// Spectacle is cash-only at the door and also sells advance tickets via its
+/// film pages, so the cell's link is used as the ticket link.
+struct SpectacleScraper: VenueScraper {
+    let venueID = "spectacle"
+
+    func fetch() async throws -> [FeedScreening] {
+        let html = try await Net.string(from: URL(string: "https://www.spectacletheater.com/spex-rolling.html")!)
+        let dates = Text.matches("<th>[^<]*<!-- ([0-9]{4})-([0-9]{2})-([0-9]{2}) -->", in: html)
+            .compactMap { m -> (Int, Int, Int)? in
+                guard let y = Int(m[0]), let mo = Int(m[1]), let d = Int(m[2]) else { return nil }
+                return (y, mo, d)
+            }
+        guard !dates.isEmpty else { return [] }
+        var out: [FeedScreening] = []
+        var blocked: [Int: Int] = [:] // column -> rows still occupied by a rowspan
+        for row in Text.matches("<tr>(.*?)</tr>", in: html) {
+            if row[0].contains("<th") { continue }
+            var col = 0
+            for cell in Text.matches("<td([^>]*)>(.*?)</td>", in: row[0]) {
+                while blocked[col, default: 0] > 0 { col += 1 }
+                let span = Text.matches("rowspan=\"([0-9]+)\"", in: cell[0]).first.flatMap { Int($0[0]) } ?? 1
+                defer { if span > 1 { blocked[col] = span }; col += 1 }
+                guard col < dates.count,
+                      let t = Text.matches("([0-9]{1,2}:[0-9]{2})(?:&#8239;|&nbsp;|\\s)*([AaPp][Mm])", in: cell[1]).first,
+                      let title = Text.matches("alt=\"([^\"]+)\"", in: cell[1]).first.map({ Text.clean($0[0]) }),
+                      !title.isEmpty,
+                      let start = NYTime.date(year: dates[col].0, month: dates[col].1, day: dates[col].2, time: t[0] + t[1])
+                else { continue }
+                var link: String? = Text.matches("<a href=\"([^\"]+)\"", in: cell[1]).first.map { Text.clean($0[0]) }
+                if let l = link, l.hasPrefix("/") { link = "https://www.spectacletheater.com" + l }
+                out.append(screening(venue: venueID, title: title, start: start, ticketURL: link))
+            }
+            for k in Array(blocked.keys) where blocked[k]! > 0 { blocked[k]! -= 1 }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper(), MayslesScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper(), MayslesScraper(), SpectacleScraper()]
 }
