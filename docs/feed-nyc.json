@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-12T20:16:32.213Z",
+  "generatedAt" : "2026-12-13T00:22:33.106Z",
   "organizers" : [
 
   ],
@@ -136,54 +136,6 @@
       ]
     },
     {
-      "rawTitle" : "Jane Elliott Against the World",
-      "start" : "2026-12-12T16:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-12T17:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "Bunker",
-      "start" : "2026-12-12T17:05:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-12T17:10:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "rawTitle" : "ALL OF A SUDDEN",
       "start" : "2026-12-12T17:15:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
@@ -308,6 +260,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Terrence Malick",
+      "feedRuntimeHint" : 139,
       "rawTitle" : "The Tree of Life - 35MM | Shot By...",
       "start" : "2026-12-12T18:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-tree-of-life-35mm-shot-by\/",
@@ -316,7 +270,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Terrence Malick",
+          "rawName" : "The Tree of Life - 35MM | Shot By...",
+          "runtimeMinutes" : 139,
+          "year" : "2011"
+        }
       ]
     },
     {
@@ -336,30 +295,6 @@
       "start" : "2026-12-12T18:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273797\/",
       "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-12T18:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-12T19:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
       "videoFormats" : [
 
       ],
@@ -408,18 +343,6 @@
           "runtimeMinutes" : 94,
           "year" : "2026"
         }
-      ]
-    },
-    {
-      "rawTitle" : "Bunker",
-      "start" : "2026-12-12T19:30:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -515,25 +438,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Satyajit Ray",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "The Stranger",
-      "soldOut" : true,
-      "start" : "2026-12-12T20:50:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Satyajit Ray",
-          "rawName" : "The Stranger",
-          "runtimeMinutes" : 120,
-          "year" : "1991"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -549,25 +453,6 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Mansour Sora Wade",
-      "feedRuntimeHint" : 90,
-      "rawTitle" : "Jollof Films presents The Price of Forgiveness",
-      "soldOut" : true,
-      "start" : "2026-12-12T21:00:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Mansour Sora Wade",
-          "rawName" : "Jollof Films presents The Price of Forgiveness",
-          "runtimeMinutes" : 90,
-          "year" : "2001"
         }
       ]
     },
@@ -596,6 +481,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Bo Welch",
+      "feedRuntimeHint" : 82,
       "rawTitle" : "The Cat in the Hat | Shot By...",
       "start" : "2026-12-12T21:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-cat-in-the-hat-35mm\/",
@@ -604,7 +491,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Bo Welch",
+          "rawName" : "The Cat in the Hat | Shot By...",
+          "runtimeMinutes" : 82,
+          "year" : "2003"
+        }
       ]
     },
     {
@@ -792,6 +684,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristophe Gans",
+      "feedRuntimeHint" : 106,
       "rawTitle" : "Return to Silent HIll | u might have missed this...",
       "start" : "2026-12-12T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/return-to-silent-hill\/",
@@ -800,7 +694,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristophe Gans",
+          "rawName" : "Return to Silent HIll | u might have missed this...",
+          "runtimeMinutes" : 106,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -854,25 +753,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Věra  Chytilová",
-      "feedRuntimeHint" : 100,
-      "rawTitle" : "Panelstory, or How a Housing Development Is Born",
-      "soldOut" : true,
-      "start" : "2026-12-12T23:30:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Věra  Chytilová",
-          "rawName" : "Panelstory, or How a Housing Development Is Born",
-          "runtimeMinutes" : 100,
-          "year" : "1979"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -888,25 +768,6 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrew Norman Wilson",
-      "feedRuntimeHint" : 75,
-      "rawTitle" : "Andrew Norman Wilson: Sound Works",
-      "start" : "2026-12-12T23:45:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31520",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Andrew Norman Wilson",
-          "rawName" : "Andrew Norman Wilson: Sound Works",
-          "runtimeMinutes" : 75,
-          "year" : "2026"
         }
       ]
     },
@@ -1047,6 +908,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Sion Sono",
+      "feedRuntimeHint" : 237,
       "rawTitle" : "Love Exposure",
       "start" : "2026-12-13T01:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/love-exposure\/",
@@ -1055,7 +918,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Sion Sono",
+          "rawName" : "Love Exposure",
+          "runtimeMinutes" : 237,
+          "year" : "2008"
+        }
       ]
     },
     {
@@ -1717,6 +1585,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Patrick Wang",
+      "feedRuntimeHint" : 175,
       "rawTitle" : "A. Rimbaud",
       "start" : "2026-12-13T17:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/a-rimbaud-2\/",
@@ -1725,7 +1595,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Patrick Wang",
+          "rawName" : "A. Rimbaud",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2081,6 +1956,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Louise Weard",
+      "feedRuntimeHint" : 126,
       "rawTitle" : "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage | u might have missed this...",
       "start" : "2026-12-13T20:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/castration-movie-iii-qa-2\/",
@@ -2089,7 +1966,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Louise Weard",
+          "rawName" : "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage | u might have missed this...",
+          "runtimeMinutes" : 126,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2396,6 +2278,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Louise Weard",
+      "feedRuntimeHint" : 311,
       "rawTitle" : "Castration Movie ⅗ Year of the Hyaena + Q&A",
       "start" : "2026-12-13T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/castration-movie-iii-qa-3\/",
@@ -2404,7 +2288,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Louise Weard",
+          "rawName" : "Castration Movie ⅗ Year of the Hyaena + Q&A",
+          "runtimeMinutes" : 311,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3664,6 +3553,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lynne Sachs",
+      "feedRuntimeHint" : 74,
       "rawTitle" : "Film About A Father Who + Q&A",
       "start" : "2026-12-15T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/film-about-a-father-who-qa\/",
@@ -3672,7 +3563,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lynne Sachs",
+          "rawName" : "Film About A Father Who + Q&A",
+          "runtimeMinutes" : 74,
+          "year" : "2021"
+        }
       ]
     },
     {
@@ -3900,6 +3796,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Terrence Malick",
+      "feedRuntimeHint" : 139,
       "rawTitle" : "The Tree of Life - 35MM | Shot By...",
       "start" : "2026-12-15T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-tree-of-life-35mm-shot-by\/",
@@ -3908,7 +3806,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Terrence Malick",
+          "rawName" : "The Tree of Life - 35MM | Shot By...",
+          "runtimeMinutes" : 139,
+          "year" : "2011"
+        }
       ]
     },
     {
@@ -4797,6 +4700,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Hammer",
+      "feedRuntimeHint" : 121,
       "rawTitle" : "Queen at Sea",
       "start" : "2026-12-16T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/queen-at-sea\/",
@@ -4805,7 +4710,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Hammer",
+          "rawName" : "Queen at Sea",
+          "runtimeMinutes" : 121,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5032,6 +4942,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-16T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -5040,7 +4952,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love - 35MM",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6186,6 +6103,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-17T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -6194,7 +6113,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6857,6 +6781,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lynne Sachs",
+      "feedRuntimeHint" : 74,
       "rawTitle" : "Film About A Father Who + Q&A",
       "start" : "2026-12-17T21:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/film-about-a-father-who-qa\/",
@@ -6865,7 +6791,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lynne Sachs",
+          "rawName" : "Film About A Father Who + Q&A",
+          "runtimeMinutes" : 74,
+          "year" : "2021"
+        }
       ]
     },
     {
@@ -7110,6 +7041,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryan Glover",
+      "feedRuntimeHint" : 98,
       "rawTitle" : "Split Rock - 35MM + Q&A",
       "start" : "2026-12-17T23:45:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/split-rock-35mm-qa\/",
@@ -7118,7 +7051,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ryan Glover",
+          "rawName" : "Split Rock - 35MM + Q&A",
+          "runtimeMinutes" : 98,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -7356,6 +7294,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marjane Satrapi",
+      "feedRuntimeHint" : 96,
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-18T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -7364,7 +7304,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marjane Satrapi",
+          "rawName" : "Cinema Tehran presents: Persepolis - 35MM",
+          "runtimeMinutes" : 96,
+          "year" : "2007"
+        }
       ]
     },
     {
@@ -7477,8 +7422,8 @@
       "feedDirectorHint" : "Jack Auen, Kevin Walker",
       "feedRuntimeHint" : 106,
       "rawTitle" : "Chronovisor",
-      "soldOut" : true,
       "start" : "2026-12-18T02:50:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31687",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -7669,6 +7614,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Thor Klein",
+      "feedRuntimeHint" : 103,
       "rawTitle" : "Leonora in the Morning Light + Q&A",
       "start" : "2026-12-18T21:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/leonora-in-the-morning-light-qa\/",
@@ -7677,7 +7624,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Thor Klein",
+          "rawName" : "Leonora in the Morning Light + Q&A",
+          "runtimeMinutes" : 103,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -7800,6 +7752,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frédéric Da",
+      "feedRuntimeHint" : 72,
       "rawTitle" : "Teenage Emotions + Q&A",
       "start" : "2026-12-19T00:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/teenage-emotions-qa\/",
@@ -7808,7 +7762,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frédéric Da",
+          "rawName" : "Teenage Emotions + Q&A",
+          "runtimeMinutes" : 72,
+          "year" : "2021"
+        }
       ]
     },
     {
@@ -7921,6 +7880,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryan Glover",
+      "feedRuntimeHint" : 98,
       "rawTitle" : "Split Rock - 35MM + Q&A",
       "start" : "2026-12-19T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/split-rock-35mm-qa\/",
@@ -7929,7 +7890,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ryan Glover",
+          "rawName" : "Split Rock - 35MM + Q&A",
+          "runtimeMinutes" : 98,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8083,6 +8049,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hayao Miyazaki",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-19T20:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -8091,7 +8059,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Hayao Miyazaki",
+          "rawName" : "Spirited Away - 35MM",
+          "runtimeMinutes" : 124,
+          "year" : "2001"
+        }
       ]
     },
     {
@@ -8185,6 +8158,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Bo Welch",
+      "feedRuntimeHint" : 82,
       "rawTitle" : "The Cat in the Hat | Shot By...",
       "start" : "2026-12-19T22:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/the-cat-in-the-hat-35mm\/",
@@ -8193,7 +8168,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Bo Welch",
+          "rawName" : "The Cat in the Hat | Shot By...",
+          "runtimeMinutes" : 82,
+          "year" : "2003"
+        }
       ]
     },
     {
@@ -8275,6 +8255,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jason Waters",
+      "feedRuntimeHint" : 70,
       "rawTitle" : "Crocodile Dose | u might have missed this...",
       "start" : "2026-12-20T00:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/crocodile-dose-qa-2\/",
@@ -8283,7 +8265,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jason Waters",
+          "rawName" : "Crocodile Dose | u might have missed this...",
+          "runtimeMinutes" : 70,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8346,6 +8333,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Rafael Villanueva",
+      "feedRuntimeHint" : 70,
       "rawTitle" : "Baddie Cannibal + Q&A",
       "start" : "2026-12-20T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/baddie-cannibal\/",
@@ -8354,7 +8343,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Rafael Villanueva",
+          "rawName" : "Baddie Cannibal + Q&A",
+          "runtimeMinutes" : 70,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8508,6 +8502,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marjane Satrapi",
+      "feedRuntimeHint" : 96,
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-20T20:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -8516,7 +8512,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marjane Satrapi",
+          "rawName" : "Cinema Tehran presents: Persepolis - 35MM",
+          "runtimeMinutes" : 96,
+          "year" : "2007"
+        }
       ]
     },
     {
@@ -8591,6 +8592,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tyler Taorima",
+      "feedRuntimeHint" : 106,
       "rawTitle" : "Christmas Eve in Miller's Point - 35MM + Q&A",
       "start" : "2026-12-20T22:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/christmas-eve-in-millers-point-35mm-qa\/",
@@ -8599,7 +8602,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tyler Taorima",
+          "rawName" : "Christmas Eve in Miller's Point - 35MM + Q&A",
+          "runtimeMinutes" : 106,
+          "year" : "2024"
+        }
       ]
     },
     {
@@ -8712,6 +8720,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frédéric Da",
+      "feedRuntimeHint" : 75,
       "rawTitle" : "Isaiah's Phone + Q&A",
       "start" : "2026-12-21T01:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/isaiahs-phone-qa\/",
@@ -8720,7 +8730,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Frédéric Da",
+          "rawName" : "Isaiah's Phone + Q&A",
+          "runtimeMinutes" : 75,
+          "year" : "2024"
+        }
       ]
     },
     {
@@ -8887,6 +8902,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Giuseppe Tornatore",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "Cinema Tehran presents: Cinema Paradiso",
       "start" : "2026-12-22T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-cinema-paradiso\/",
@@ -8895,7 +8912,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Giuseppe Tornatore",
+          "rawName" : "Cinema Tehran presents: Cinema Paradiso",
+          "runtimeMinutes" : 124,
+          "year" : "1988"
+        }
       ]
     },
     {
@@ -8982,6 +9004,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-22T02:45:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -8990,7 +9014,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -9063,6 +9092,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Milos Forman",
+      "feedRuntimeHint" : 160,
       "rawTitle" : "Amadeus (4K Restoration)",
       "start" : "2026-12-22T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/amadeus-4k\/",
@@ -9071,7 +9102,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Milos Forman",
+          "rawName" : "Amadeus (4K Restoration)",
+          "runtimeMinutes" : 160,
+          "year" : "1984"
+        }
       ]
     },
     {
@@ -9129,6 +9165,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hayao Miyazaki",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-23T02:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -9137,7 +9175,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Hayao Miyazaki",
+          "rawName" : "Spirited Away - 35MM",
+          "runtimeMinutes" : 124,
+          "year" : "2001"
+        }
       ]
     },
     {
@@ -9279,6 +9322,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marjane Satrapi",
+      "feedRuntimeHint" : 96,
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
       "start" : "2026-12-24T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-persepolis-35mm\/",
@@ -9287,7 +9332,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Marjane Satrapi",
+          "rawName" : "Cinema Tehran presents: Persepolis - 35MM",
+          "runtimeMinutes" : 96,
+          "year" : "2007"
+        }
       ]
     },
     {
@@ -9341,6 +9391,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Giuseppe Tornatore",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "Cinema Tehran presents: Cinema Paradiso",
       "start" : "2026-12-24T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/cinema-tehran-presents-cinema-paradiso\/",
@@ -9349,7 +9401,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Giuseppe Tornatore",
+          "rawName" : "Cinema Tehran presents: Cinema Paradiso",
+          "runtimeMinutes" : 124,
+          "year" : "1988"
+        }
       ]
     },
     {
@@ -10075,6 +10132,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Milos Forman",
+      "feedRuntimeHint" : 160,
       "rawTitle" : "Amadeus (4K Restoration)",
       "start" : "2026-12-27T18:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/amadeus-4k\/",
@@ -10083,7 +10142,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Milos Forman",
+          "rawName" : "Amadeus (4K Restoration)",
+          "runtimeMinutes" : 160,
+          "year" : "1984"
+        }
       ]
     },
     {
@@ -10125,6 +10189,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Thor Klein",
+      "feedRuntimeHint" : 103,
       "rawTitle" : "Leonora in the Morning Light + Q&A",
       "start" : "2026-12-27T21:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/leonora-in-the-morning-light-qa\/",
@@ -10133,7 +10199,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Thor Klein",
+          "rawName" : "Leonora in the Morning Light + Q&A",
+          "runtimeMinutes" : 103,
+          "year" : "2025"
+        }
       ]
     },
     {
@@ -10175,6 +10246,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-28T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -10183,7 +10256,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love - 35MM",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -10377,6 +10455,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hayao Miyazaki",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "Spirited Away - 35MM",
       "start" : "2026-12-29T00:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/spirited-away-35mm\/",
@@ -10385,7 +10465,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Hayao Miyazaki",
+          "rawName" : "Spirited Away - 35MM",
+          "runtimeMinutes" : 124,
+          "year" : "2001"
+        }
       ]
     },
     {
@@ -10408,6 +10493,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-29T02:30:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -10416,7 +10503,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love - 35MM",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -10553,6 +10645,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-29T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -10561,7 +10655,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love - 35MM",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -10603,6 +10702,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-30T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -10611,7 +10712,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -10767,6 +10873,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
       "start" : "2026-12-30T23:00:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/possible-love\/",
@@ -10775,7 +10883,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love - 35MM",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -10855,6 +10968,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-31T02:15:00.000Z",
       "ticketURL" : "https:\/\/www.roxycinemanewyork.com\/screenings\/club-kid\/",
@@ -10863,7 +10978,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
