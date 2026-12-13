@@ -431,6 +431,41 @@ struct SpectacleScraper: VenueScraper {
     }
 }
 
+/// bam.org/film — the listing links to one page per film; each page that is
+/// showing has an "UPCOMING Screenings" list ("Sun, Dec 13 at 3:30PM") whose
+/// links go straight to checkout, plus "Directed by X", "(2026)" and "197min".
+/// Pages for past films have no list and yield nothing.
+struct BAMScraper: VenueScraper {
+    let venueID = "bam"
+
+    func fetch() async throws -> [FeedScreening] {
+        let listing = try await Net.string(from: URL(string: "https://www.bam.org/film")!)
+        var seen = Set<String>()
+        var paths: [String] = []
+        for m in Text.matches("href=\"(/film/20[0-9]{2}/[^\"#?]+)\"", in: listing) where seen.insert(m[0]).inserted { paths.append(m[0]) }
+        var out: [FeedScreening] = []
+        for path in paths {
+            guard let u = URL(string: "https://www.bam.org" + path), let html = try? await Net.string(from: u) else { continue }
+            let times = Text.matches("<li><a href='([^']+)'><span class='perfData'>[A-Za-z]{3}, ([A-Za-z]{3}) ([0-9]{1,2}) at ([0-9]{1,2})(?::([0-9]{2}))?\\s*([AaPp][Mm])</span>", in: html)
+            if times.isEmpty { continue }
+            guard let title = Text.matches("<h1>([^<]+)</h1>", in: html).first.map({ Text.clean($0[0]) }), !title.isEmpty else { continue }
+            let director = Text.matches("<span>Directed by ([^<]+)</span>", in: html).first.map { Text.clean($0[0]) }
+            let year = Text.matches("<span>\\(((?:19|20)[0-9]{2})\\)</span>", in: html).first?[0]
+            let runtime = Text.matches("([0-9]{2,3})\\s*min", in: html).first.flatMap { Int($0[0]) }
+            let meta = FilmMeta(year: year, runtime: runtime, director: director)
+            for t in times {
+                guard let day = Int(t[2]) else { continue }
+                let minutes = t[4].isEmpty ? "00" : t[4]
+                guard let start = NYTime.date(monthName: t[1], day: day, time: "\(t[3]):\(minutes) \(t[5])") else { continue }
+                var sc = screening(venue: venueID, title: title, start: start, ticketURL: Text.clean(t[0]))
+                apply(meta, title: title, to: &sc)
+                out.append(sc)
+            }
+        }
+        return out
+    }
+}
+
 enum Scrapers {
-    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper(), MayslesScraper(), SpectacleScraper()]
+    static let all: [VenueScraper] = [RoxyScraper(), IFCScraper(), QuadScraper(), MetrographScraper(), FilmForumScraper(), NitehawkScraper(), AnthologyScraper(), MayslesScraper(), SpectacleScraper(), BAMScraper()]
 }
