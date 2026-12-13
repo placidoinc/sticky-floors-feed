@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-13T01:33:44.048Z",
+  "generatedAt" : "2026-12-13T02:25:02.595Z",
   "organizers" : [
 
   ],
@@ -435,7 +435,6 @@
     {
       "rawTitle" : "ANIME NO GOGO",
       "start" : "2026-12-12T20:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/anime-no-gogo\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -640,7 +639,6 @@
       "feedRuntimeHint" : 58,
       "rawTitle" : "THE SOCIAL LIFE OF SMALL URBAN SPACES",
       "start" : "2026-12-12T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62370",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -657,7 +655,6 @@
     {
       "rawTitle" : "HOWLING FOR GOD",
       "start" : "2026-12-12T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#howling",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -806,7 +803,6 @@
       "feedRuntimeHint" : 79,
       "rawTitle" : "THE SWORD IN THE STONE",
       "start" : "2026-12-12T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62345",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -856,7 +852,6 @@
       "feedRuntimeHint" : 51,
       "rawTitle" : "WHAT IS THE CITY BUT THE PEOPLE?",
       "start" : "2026-12-13T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62373",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -981,7 +976,6 @@
     {
       "rawTitle" : "SHUTKA BOOK OF RECORDS",
       "start" : "2026-12-13T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -1122,49 +1116,10 @@
       ]
     },
     {
-      "feedDirectorHint" : "Dario Argento",
-      "feedRuntimeHint" : 98,
-      "rawTitle" : "Suspiria [4K DCP]",
-      "start" : "2026-12-13T01:35:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31528",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Dario Argento",
-          "rawName" : "Suspiria [4K DCP]",
-          "runtimeMinutes" : 98,
-          "year" : "1977"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Věra  Chytilová",
-      "feedRuntimeHint" : 92,
-      "rawTitle" : "Wolf's Hole",
-      "soldOut" : true,
-      "start" : "2026-12-13T01:40:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Věra  Chytilová",
-          "rawName" : "Wolf's Hole",
-          "runtimeMinutes" : 92,
-          "year" : "1987"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Ralph Bakshi",
       "feedRuntimeHint" : 80,
       "rawTitle" : "WIZARDS",
       "start" : "2026-12-13T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62349",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -1202,7 +1157,6 @@
       "feedRuntimeHint" : 58,
       "rawTitle" : "PARADOX ON 72ND STREET",
       "start" : "2026-12-13T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62367",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm"
@@ -1213,25 +1167,6 @@
           "rawName" : "PARADOX ON 72ND STREET",
           "runtimeMinutes" : 58,
           "year" : "1982"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-13T02:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60322",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
         }
       ]
     },
@@ -1250,25 +1185,6 @@
           "director" : "Andrey Zvyagintsev",
           "rawName" : "Minotaur",
           "runtimeMinutes" : 142,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-13T02:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60346",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -1440,7 +1356,6 @@
     {
       "rawTitle" : "GARCIA SHORTS",
       "start" : "2026-12-13T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.google.com\/url?q=https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -1566,7 +1481,6 @@
     {
       "rawTitle" : "MEAT MACHINE",
       "start" : "2026-12-13T04:55:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -2266,7 +2180,6 @@
       "feedRuntimeHint" : 117,
       "rawTitle" : "THE ORBIT OF MINOR SATELLITES",
       "start" : "2026-12-13T19:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62435",
       "venueID" : "anthology",
       "videoFormats" : [
         "DCP"
@@ -2384,7 +2297,6 @@
     {
       "rawTitle" : "BLOOD BRUNCH",
       "start" : "2026-12-13T20:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/blood-brunch-2\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -2806,7 +2718,6 @@
     {
       "rawTitle" : "VILLAGE LIFE, VILLAGE DEATH",
       "start" : "2026-12-13T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -2818,7 +2729,6 @@
     {
       "rawTitle" : "EYEWORKS SHORT FILM PGM 1",
       "start" : "2026-12-13T22:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62437",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -2869,7 +2779,6 @@
       "feedRuntimeHint" : 88,
       "rawTitle" : "THE MAGICIAN",
       "start" : "2026-12-13T23:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62352",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -3293,7 +3202,6 @@
     {
       "rawTitle" : "FANTASTIC GAMES",
       "start" : "2026-12-14T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/psychotic-holidays-two-more-from-passeri\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -3324,7 +3232,6 @@
     {
       "rawTitle" : "EYEWORKS SHORT FILM PGM 2",
       "start" : "2026-12-14T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62439",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -3380,7 +3287,6 @@
       "feedRuntimeHint" : 95,
       "rawTitle" : "THE TEMPEST",
       "start" : "2026-12-14T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62355",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -4599,7 +4505,6 @@
       "feedRuntimeHint" : 79,
       "rawTitle" : "THE SWORD IN THE STONE",
       "start" : "2026-12-14T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62346",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -4649,7 +4554,6 @@
       "feedRuntimeHint" : 60,
       "rawTitle" : "BRIGHTON BEACH (filmmakers in person!)",
       "start" : "2026-12-14T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62364",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -4869,7 +4773,6 @@
     {
       "rawTitle" : "AVEC L&#x27;AMOUR",
       "start" : "2026-12-15T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -4994,7 +4897,6 @@
     {
       "rawTitle" : "#7 TRAIN + CHINATOWN + TOURIST BUSES GO HOME!",
       "start" : "2026-12-15T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62397",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -5029,7 +4931,6 @@
       "feedRuntimeHint" : 88,
       "rawTitle" : "THE MAGICIAN",
       "start" : "2026-12-15T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62353",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -5273,7 +5174,6 @@
     {
       "rawTitle" : "MEAT MACHINE",
       "start" : "2026-12-15T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -6185,7 +6085,6 @@
       "feedRuntimeHint" : 95,
       "rawTitle" : "THE TEMPEST",
       "start" : "2026-12-15T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62356",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -6221,7 +6120,6 @@
     {
       "rawTitle" : "THE BENGALI",
       "start" : "2026-12-15T23:30:00.682Z",
-      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/the-bengali",
       "venueID" : "maysles",
       "videoFormats" : [
 
@@ -6252,7 +6150,6 @@
     {
       "rawTitle" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!",
       "start" : "2026-12-15T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62241",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -6488,7 +6385,6 @@
     {
       "rawTitle" : "MARJOE",
       "start" : "2026-12-16T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#marjoe",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -6612,7 +6508,6 @@
     {
       "rawTitle" : "EC: KUCHAR \/ LYE",
       "start" : "2026-12-16T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62243",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -6647,7 +6542,6 @@
       "feedRuntimeHint" : 80,
       "rawTitle" : "WIZARDS",
       "start" : "2026-12-16T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62350",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -6911,7 +6805,6 @@
     {
       "rawTitle" : "PSYCHOVISION",
       "start" : "2026-12-16T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/psychotic-holidays-two-more-from-passeri\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -7815,7 +7708,6 @@
       "feedRuntimeHint" : 95,
       "rawTitle" : "THE TEMPEST",
       "start" : "2026-12-16T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62357",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -7977,7 +7869,6 @@
     {
       "rawTitle" : "(POSTHUMOUS) + NO TITLE",
       "start" : "2026-12-17T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62442",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -8138,7 +8029,6 @@
     {
       "rawTitle" : "HOLIDAY TRADITIONS",
       "start" : "2026-12-17T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -8277,7 +8167,6 @@
       "feedRuntimeHint" : 79,
       "rawTitle" : "THE SWORD IN THE STONE",
       "start" : "2026-12-17T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62347",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm-to-DCP"
@@ -8559,7 +8448,6 @@
     {
       "rawTitle" : "GARCIA SHORTS",
       "start" : "2026-12-17T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.google.com\/url?q=https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -9662,7 +9550,6 @@
       "feedRuntimeHint" : 135,
       "rawTitle" : "THE VALLEY \/ AL-WADI",
       "start" : "2026-12-18T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62444",
       "venueID" : "anthology",
       "videoFormats" : [
         "DCP"
@@ -9828,7 +9715,6 @@
     {
       "rawTitle" : "MAN OF THE MOUNTAINS",
       "start" : "2026-12-18T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -10249,7 +10135,6 @@
     {
       "rawTitle" : "HOWLING FOR GOD",
       "start" : "2026-12-18T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#howling",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -10518,7 +10403,6 @@
     {
       "rawTitle" : "AVEC L&#x27;AMOUR",
       "start" : "2026-12-18T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -10587,7 +10471,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 1: CINEMA",
       "start" : "2026-12-18T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62409",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -10636,7 +10519,6 @@
     {
       "rawTitle" : "A PEOPLE'S HOLIDAY: MILL-IN + I LOVE BOOSTERS",
       "start" : "2026-12-19T00:00:00.372Z",
-      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/shoplifting-the-revolution-mill-in-boosters",
       "venueID" : "maysles",
       "videoFormats" : [
 
@@ -10667,7 +10549,6 @@
     {
       "rawTitle" : "NARROW ROOMS: TERENCE DAVIES TRILOGY",
       "start" : "2026-12-19T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62227",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -10700,7 +10581,6 @@
     {
       "rawTitle" : "DIGGING",
       "start" : "2026-12-19T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -10750,7 +10630,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES",
       "start" : "2026-12-19T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62412",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -10875,7 +10754,6 @@
     {
       "rawTitle" : "VILLAGE LIFE, VILLAGE DEATH",
       "start" : "2026-12-19T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -10887,7 +10765,6 @@
     {
       "rawTitle" : "HENRIETTA AND HER DISMAL DISPLAY OF AFFECTION",
       "start" : "2026-12-19T04:55:00.000Z",
-      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
       "venueID" : "spectacle",
       "videoFormats" : [
 
@@ -11105,7 +10982,6 @@
     {
       "rawTitle" : "EC: GEORGE LANDOW, AKA OWEN LAND",
       "start" : "2026-12-19T21:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62244",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11214,7 +11090,6 @@
     {
       "rawTitle" : "EC: LAUREL AND HARDY: OUR RELATIONS",
       "start" : "2026-12-19T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62246",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11228,7 +11103,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
       "start" : "2026-12-19T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62415",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11318,7 +11192,6 @@
     {
       "rawTitle" : "EC: LÉGER & MURPHY \/ PICABIA & CLAIR \/ MAN RAY & DUCHAMP",
       "start" : "2026-12-20T01:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62247",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11332,7 +11205,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM",
       "start" : "2026-12-20T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62418",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11647,7 +11519,6 @@
     {
       "rawTitle" : "EC: CHRISTOPHER MACLAINE",
       "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62248",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11756,7 +11627,6 @@
     {
       "rawTitle" : "MONO NO AWARE XX: REDUX PROGRAM",
       "start" : "2026-12-20T23:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62432",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11770,7 +11640,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES",
       "start" : "2026-12-20T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62413",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -11784,7 +11653,6 @@
     {
       "rawTitle" : "SUNDAY WITH GENET: Cinema, Desire, and Revolt",
       "start" : "2026-12-21T00:00:00.562Z",
-      "ticketURL" : "https:\/\/www.maysles.org\/calendar\/sunday-with-genet-cinema-desire-and-revolt",
       "venueID" : "maysles",
       "videoFormats" : [
 
@@ -11872,7 +11740,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
       "start" : "2026-12-21T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62416",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -12038,7 +11905,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 4: WITH(OUT) FREEDOM",
       "start" : "2026-12-21T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62419",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -12053,7 +11919,6 @@
       "feedDirectorHint" : "Jonas Mekas",
       "rawTitle" : "EC: WALDEN (DIARIES, NOTES, AND SKETCHES)",
       "start" : "2026-12-22T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62249",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -12144,7 +12009,6 @@
     {
       "rawTitle" : "CIPRÌ & MARESCO PGM 1: CINEMA",
       "start" : "2026-12-22T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62410",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -12349,7 +12213,6 @@
       "feedDirectorHint" : "Jonas Mekas",
       "rawTitle" : "EC: REMINISCENCES OF A JOURNEY TO LITHUANIA",
       "start" : "2026-12-23T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62250",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16145,7 +16008,6 @@
     {
       "rawTitle" : "EC: GEORGES MÉLIÈS, PROGRAM #3",
       "start" : "2027-01-03T20:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62501",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16199,7 +16061,6 @@
       "feedRuntimeHint" : 95,
       "rawTitle" : "EC: SUNRISE",
       "start" : "2027-01-03T22:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62503",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm, b&w"
@@ -16254,7 +16115,6 @@
     {
       "rawTitle" : "EC: ROBERT NELSON",
       "start" : "2027-01-04T00:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62504",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16308,7 +16168,6 @@
       "feedRuntimeHint" : 48,
       "rawTitle" : "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
       "start" : "2027-01-04T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62505",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm, silent"
@@ -16326,7 +16185,6 @@
       "feedDirectorHint" : "Yasujiro Ozu",
       "rawTitle" : "EC: I WAS BORN, BUT…",
       "start" : "2027-01-05T01:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62506",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16341,7 +16199,6 @@
     {
       "rawTitle" : "EC: SIDNEY PETERSON",
       "start" : "2027-01-05T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62508",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16356,7 +16213,6 @@
       "feedDirectorHint" : "Yasujiro Ozu",
       "rawTitle" : "EC: I WAS BORN, BUT…",
       "start" : "2027-01-06T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62507",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16373,7 +16229,6 @@
       "feedRuntimeHint" : 83,
       "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
       "start" : "2027-01-06T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62519",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16392,7 +16247,6 @@
       "feedRuntimeHint" : 89,
       "rawTitle" : "EGGSHELLS",
       "start" : "2027-01-07T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62523",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -16410,7 +16264,6 @@
       "feedDirectorHint" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
       "rawTitle" : "GIMME SHELTER",
       "start" : "2027-01-07T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62527",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16426,7 +16279,6 @@
       "feedDirectorHint" : "Robert Hendrickson & Laurence Merrick",
       "rawTitle" : "MANSON",
       "start" : "2027-01-08T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62532",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16498,7 +16350,6 @@
     {
       "rawTitle" : "POST-MANSON CINEMA SHORTS PGM",
       "start" : "2027-01-08T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62535",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16514,7 +16365,6 @@
       "feedRuntimeHint" : 50,
       "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
       "start" : "2027-01-09T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62610",
       "venueID" : "anthology",
       "videoFormats" : [
         "video"
@@ -16570,7 +16420,6 @@
       "feedDirectorHint" : "Paul Schrader",
       "rawTitle" : "MISHIMA: A LIFE IN FOUR CHAPTERS",
       "start" : "2027-01-09T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62614",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -16587,7 +16436,6 @@
       "feedRuntimeHint" : 100,
       "rawTitle" : "THE CRAZIES",
       "start" : "2027-01-09T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62538",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -16739,7 +16587,6 @@
       "feedRuntimeHint" : 54,
       "rawTitle" : "NORTH STAR: MARK DI SUVERO",
       "start" : "2027-01-09T21:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62617",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -16758,7 +16605,6 @@
       "feedRuntimeHint" : 89,
       "rawTitle" : "EGGSHELLS",
       "start" : "2027-01-09T21:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62529",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -16815,7 +16661,6 @@
       "feedRuntimeHint" : 101,
       "rawTitle" : "THE THIN BLUE LINE",
       "start" : "2027-01-09T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62620",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -16834,7 +16679,6 @@
       "feedRuntimeHint" : 97,
       "rawTitle" : "FEMALE TROUBLE",
       "start" : "2027-01-09T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62542",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -16891,7 +16735,6 @@
       "feedRuntimeHint" : 99,
       "rawTitle" : "CANDYMAN",
       "start" : "2027-01-10T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62623",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -16910,7 +16753,6 @@
       "feedRuntimeHint" : 83,
       "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
       "start" : "2027-01-10T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62520",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17042,7 +16884,6 @@
       "feedDirectorHint" : "Vsevolod I. Pudovkin",
       "rawTitle" : "EC: MOTHER",
       "start" : "2027-01-10T19:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62509",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17097,7 +16938,6 @@
       "feedRuntimeHint" : 184,
       "rawTitle" : "HELTER SKELTER",
       "start" : "2027-01-10T21:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62546",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm"
@@ -17115,7 +16955,6 @@
       "feedDirectorHint" : "Robert Ashley",
       "rawTitle" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS",
       "start" : "2027-01-10T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62627",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17170,7 +17009,6 @@
       "feedRuntimeHint" : 134,
       "rawTitle" : "KUNDUN",
       "start" : "2027-01-11T00:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62630",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17207,7 +17045,6 @@
       "feedDirectorHint" : "David Maysles, Albert Maysles, and Charlotte Zwerin",
       "rawTitle" : "GIMME SHELTER",
       "start" : "2027-01-11T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62528",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17243,7 +17080,6 @@
       "feedRuntimeHint" : 58,
       "rawTitle" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
       "start" : "2027-01-11T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62634",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm"
@@ -17262,7 +17098,6 @@
       "feedRuntimeHint" : 100,
       "rawTitle" : "THE CRAZIES",
       "start" : "2027-01-11T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62539",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17281,7 +17116,6 @@
       "feedRuntimeHint" : 66,
       "rawTitle" : "INQUIRING NUNS",
       "start" : "2027-01-12T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62637",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP."
@@ -17300,7 +17134,6 @@
       "feedRuntimeHint" : 97,
       "rawTitle" : "FEMALE TROUBLE",
       "start" : "2027-01-12T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62543",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17319,7 +17152,6 @@
       "feedRuntimeHint" : 87,
       "rawTitle" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
       "start" : "2027-01-12T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62640",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -17338,7 +17170,6 @@
       "feedRuntimeHint" : 89,
       "rawTitle" : "EGGSHELLS",
       "start" : "2027-01-12T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62530",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -17357,7 +17188,6 @@
       "feedRuntimeHint" : 86,
       "rawTitle" : "KOYAANISQATSI",
       "start" : "2027-01-13T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62643",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17375,7 +17205,6 @@
       "feedDirectorHint" : "Robert Hendrickson & Laurence Merrick",
       "rawTitle" : "MANSON",
       "start" : "2027-01-13T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62533",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17392,7 +17221,6 @@
       "feedRuntimeHint" : 134,
       "rawTitle" : "KUNDUN",
       "start" : "2027-01-13T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62631",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17411,7 +17239,6 @@
       "feedRuntimeHint" : 97,
       "rawTitle" : "FEMALE TROUBLE",
       "start" : "2027-01-13T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62544",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17428,7 +17255,6 @@
     {
       "rawTitle" : "POST-MANSON CINEMA SHORTS PGM",
       "start" : "2027-01-14T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62536",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17444,7 +17270,6 @@
       "feedRuntimeHint" : 99,
       "rawTitle" : "CANDYMAN",
       "start" : "2027-01-14T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62624",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17462,7 +17287,6 @@
       "feedDirectorHint" : "Jean Cocteau",
       "rawTitle" : "BEAUTY AND THE BEAST",
       "start" : "2027-01-14T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62646",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17479,7 +17303,6 @@
       "feedRuntimeHint" : 83,
       "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
       "start" : "2027-01-15T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62521",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17498,7 +17321,6 @@
       "feedRuntimeHint" : 50,
       "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
       "start" : "2027-01-15T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62611",
       "venueID" : "anthology",
       "videoFormats" : [
         "video"
@@ -17517,7 +17339,6 @@
       "feedRuntimeHint" : 100,
       "rawTitle" : "THE CRAZIES",
       "start" : "2027-01-15T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62540",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17536,7 +17357,6 @@
       "feedRuntimeHint" : 99,
       "rawTitle" : "CANDYMAN",
       "start" : "2027-01-15T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62625",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17553,7 +17373,6 @@
     {
       "rawTitle" : "LIGHT READING + BLIND SPOT",
       "start" : "2027-01-16T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62470",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17569,7 +17388,6 @@
       "feedRuntimeHint" : 101,
       "rawTitle" : "THE THIN BLUE LINE",
       "start" : "2027-01-16T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62621",
       "venueID" : "anthology",
       "videoFormats" : [
         "35mm"
@@ -17586,7 +17404,6 @@
     {
       "rawTitle" : "EC: O’NEILL \/ RICHTER \/ SHARITS",
       "start" : "2027-01-16T20:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62510",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17602,7 +17419,6 @@
       "feedRuntimeHint" : 50,
       "rawTitle" : "FOUR AMERICAN COMPOSERS: PHILIP GLASS",
       "start" : "2027-01-16T21:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62612",
       "venueID" : "anthology",
       "videoFormats" : [
         "video"
@@ -17619,7 +17435,6 @@
     {
       "rawTitle" : "TAKE OFF + INDIA CABARET",
       "start" : "2027-01-16T22:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62473",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17634,7 +17449,6 @@
       "feedDirectorHint" : "Paul Schrader",
       "rawTitle" : "MISHIMA: A LIFE IN FOUR CHAPTERS",
       "start" : "2027-01-16T23:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62615",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17649,7 +17463,6 @@
     {
       "rawTitle" : "ILLUSIONS + FALLING LESSONS",
       "start" : "2027-01-17T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62476",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17665,7 +17478,6 @@
       "feedRuntimeHint" : 66,
       "rawTitle" : "INQUIRING NUNS",
       "start" : "2027-01-17T21:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62638",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP."
@@ -17682,7 +17494,6 @@
     {
       "rawTitle" : "DETOUR + THE ASCENT",
       "start" : "2027-01-17T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62479",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17697,7 +17508,6 @@
       "feedDirectorHint" : "Robert Ashley",
       "rawTitle" : "MUSIC WITH ROOTS IN THE AETHER: LANDSCAPE WITH PHILIP GLASS",
       "start" : "2027-01-17T23:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62628",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17712,7 +17522,6 @@
     {
       "rawTitle" : "GHOST CARNIVAL + OUTRAGE",
       "start" : "2027-01-18T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62482",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17728,7 +17537,6 @@
       "feedRuntimeHint" : 54,
       "rawTitle" : "NORTH STAR: MARK DI SUVERO",
       "start" : "2027-01-18T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62618",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -17747,7 +17555,6 @@
       "feedRuntimeHint" : 87,
       "rawTitle" : "A COMPOSER’S NOTES: PHILIP GLASS AND THE MAKING OF AN OPERA",
       "start" : "2027-01-18T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62641",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm-to-DCP"
@@ -17764,7 +17571,6 @@
     {
       "rawTitle" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE",
       "start" : "2027-01-19T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62485",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17780,7 +17586,6 @@
       "feedRuntimeHint" : 86,
       "rawTitle" : "KOYAANISQATSI",
       "start" : "2027-01-19T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62644",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17797,7 +17602,6 @@
     {
       "rawTitle" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK",
       "start" : "2027-01-19T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62488",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17812,7 +17616,6 @@
       "feedDirectorHint" : "Jean Cocteau",
       "rawTitle" : "BEAUTY AND THE BEAST",
       "start" : "2027-01-19T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62647",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17827,7 +17630,6 @@
     {
       "rawTitle" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY",
       "start" : "2027-01-20T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62491",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17843,7 +17645,6 @@
       "feedRuntimeHint" : 58,
       "rawTitle" : "EINSTEIN ON THE BEACH: THE CHANGING IMAGE OF OPERA",
       "start" : "2027-01-20T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62635",
       "venueID" : "anthology",
       "videoFormats" : [
         "16mm"
@@ -17860,7 +17661,6 @@
     {
       "rawTitle" : "LIGHT READING + BLIND SPOT",
       "start" : "2027-01-21T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62471",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17875,7 +17675,6 @@
       "feedDirectorHint" : "Clarisa Navas",
       "rawTitle" : "THE PRINCE OF NANAWA",
       "start" : "2027-01-21T00:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62603",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17890,7 +17689,6 @@
     {
       "rawTitle" : "THE SMILING MME BEUDET + A QUESTION OF SILENCE",
       "start" : "2027-01-22T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62486",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17904,7 +17702,6 @@
     {
       "rawTitle" : "GHOST CARNIVAL + OUTRAGE",
       "start" : "2027-01-22T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62483",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17919,7 +17716,6 @@
       "feedDirectorHint" : "Per Blom",
       "rawTitle" : "HIS MOTHER’S HOUSE \/ MORS HUS",
       "start" : "2027-01-22T23:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62549",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17935,7 +17731,6 @@
       "feedDirectorHint" : "Bredo Greve",
       "rawTitle" : "THE STONE WOOD WITCHES",
       "start" : "2027-01-23T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62552",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17950,7 +17745,6 @@
     {
       "rawTitle" : "TAKE OFF + INDIA CABARET",
       "start" : "2027-01-23T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62474",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17965,7 +17759,6 @@
       "feedDirectorHint" : "Vibeke Løkkeberg",
       "rawTitle" : "ÅPENBARINGEN",
       "start" : "2027-01-23T22:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62556",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17980,7 +17773,6 @@
     {
       "rawTitle" : "THE DRAGON IS THE FRAME + MUNDANE HISTORY",
       "start" : "2027-01-23T22:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62492",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -17994,7 +17786,6 @@
     {
       "rawTitle" : "DETOUR + THE ASCENT",
       "start" : "2027-01-24T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62480",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18009,7 +17800,6 @@
       "feedDirectorHint" : "Vibeke Løkkeberg",
       "rawTitle" : "KAMILLA \/ LØPERJENTEN",
       "start" : "2027-01-24T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62558",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18025,7 +17815,6 @@
       "feedDirectorHint" : "Terje Kristiansen",
       "rawTitle" : "THE CHIEFTAIN \/ HØVDINGEN",
       "start" : "2027-01-24T21:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62561",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18040,7 +17829,6 @@
     {
       "rawTitle" : "ILLUSIONS + FALLING LESSONS",
       "start" : "2027-01-24T22:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62477",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18055,7 +17843,6 @@
       "feedDirectorHint" : "Svend Wam & Petter Vennerød",
       "rawTitle" : "FAREWELL ILLUSIONS",
       "start" : "2027-01-25T00:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62564",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18070,7 +17857,6 @@
     {
       "rawTitle" : "OBSERVANDO EL CIELO + BERLIN – FROM DAWN TO DUSK",
       "start" : "2027-01-25T01:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62489",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18085,7 +17871,6 @@
       "feedDirectorHint" : "Jean Renoir",
       "rawTitle" : "EC: THE RULES OF THE GAME",
       "start" : "2027-01-25T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62511",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18101,7 +17886,6 @@
       "feedDirectorHint" : "Oddvar Einarson",
       "rawTitle" : "X",
       "start" : "2027-01-25T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62567",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18117,7 +17901,6 @@
       "feedDirectorHint" : "Roberto Rossellini",
       "rawTitle" : "EC: THE FLOWERS OF ST. FRANCIS",
       "start" : "2027-01-26T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62513",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18133,7 +17916,6 @@
       "feedDirectorHint" : "Svend Wam",
       "rawTitle" : "HOTEL ST. PAULI",
       "start" : "2027-01-26T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62570",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18149,7 +17931,6 @@
       "feedDirectorHint" : "Roberto Rossellini",
       "rawTitle" : "EC: THE FLOWERS OF ST. FRANCIS",
       "start" : "2027-01-26T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62514",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18165,7 +17946,6 @@
       "feedDirectorHint" : "Aune Sand",
       "rawTitle" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)",
       "start" : "2027-01-27T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62573",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18181,7 +17961,6 @@
       "feedDirectorHint" : "Jean Renoir",
       "rawTitle" : "EC: THE RULES OF THE GAME",
       "start" : "2027-01-27T01:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62512",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18197,7 +17976,6 @@
       "feedDirectorHint" : "Ola Solum",
       "rawTitle" : "SECOND SIGHT \/ TROLLSYN",
       "start" : "2027-01-27T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62576",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18213,7 +17991,6 @@
       "feedDirectorHint" : "Bredo Greve",
       "rawTitle" : "THE STONE WOOD WITCHES",
       "start" : "2027-01-27T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62553",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18230,7 +18007,6 @@
       "feedRuntimeHint" : 31,
       "rawTitle" : "DENY, DEFEND, DEPOSE (FILMMAKER IN PERSON!)",
       "start" : "2027-01-28T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62651",
       "venueID" : "anthology",
       "videoFormats" : [
         "DCP"
@@ -18248,7 +18024,6 @@
       "feedDirectorHint" : "Svend Wam & Petter Vennerød",
       "rawTitle" : "FAREWELL ILLUSIONS",
       "start" : "2027-01-28T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62565",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18264,7 +18039,6 @@
       "feedDirectorHint" : "Vibeke Løkkeberg",
       "rawTitle" : "ÅPENBARINGEN",
       "start" : "2027-01-28T23:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62555",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18279,7 +18053,6 @@
     {
       "rawTitle" : "THE WOMEN’S FILM PRESERVATION FUND OF NYWIFT PRESENTS: TESTING, TESTING: THE FILMS OF SHEILA PAIGE",
       "start" : "2027-01-29T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62649",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18294,7 +18067,6 @@
       "feedDirectorHint" : "Terje Kristiansen",
       "rawTitle" : "THE CHIEFTAIN \/ HØVDINGEN",
       "start" : "2027-01-29T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62562",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18310,7 +18082,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "FAR FROM HOME",
       "start" : "2027-01-30T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62580",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18325,7 +18096,6 @@
     {
       "rawTitle" : "BONDAGE ECSTASY + TEMPTATION OF THE MASK",
       "start" : "2027-01-30T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62605",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18340,7 +18110,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "STILL LIFE",
       "start" : "2027-01-30T20:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62584",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18356,7 +18125,6 @@
       "feedDirectorHint" : "Ola Solum",
       "rawTitle" : "SECOND SIGHT \/ TROLLSYN",
       "start" : "2027-01-30T21:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62577",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18372,7 +18140,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "TIME OF MATURITY \/ REIFEZEIT",
       "start" : "2027-01-30T23:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62587",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18388,7 +18155,6 @@
       "feedDirectorHint" : "Aune Sand",
       "rawTitle" : "DIS – A STORY ABOUT LOVE (FILMMAKER IN PERSON!)",
       "start" : "2027-01-31T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62574",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18404,7 +18170,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "DIARY OF A LOVER",
       "start" : "2027-01-31T02:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62591",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18420,7 +18185,6 @@
       "feedDirectorHint" : "Per Blom",
       "rawTitle" : "HIS MOTHER’S HOUSE \/ MORS HUS",
       "start" : "2027-01-31T02:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62550",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18436,7 +18200,6 @@
       "feedDirectorHint" : "Svend Wam",
       "rawTitle" : "HOTEL ST. PAULI",
       "start" : "2027-01-31T20:00:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62571",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18452,7 +18215,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "UTOPIA",
       "start" : "2027-01-31T20:15:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62594",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18468,7 +18230,6 @@
       "feedDirectorHint" : "Vibeke Løkkeberg",
       "rawTitle" : "KAMILLA \/ LØPERJENTEN",
       "start" : "2027-01-31T22:45:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62559",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18484,7 +18245,6 @@
       "feedDirectorHint" : "Sohrab Shahid Saless",
       "rawTitle" : "HANS – A YOUNG MAN IN GERMANY",
       "start" : "2027-02-01T00:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62597",
       "venueID" : "anthology",
       "videoFormats" : [
 
@@ -18500,7 +18260,6 @@
       "feedDirectorHint" : "Oddvar Einarson",
       "rawTitle" : "X",
       "start" : "2027-02-01T01:30:00.000Z",
-      "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=1&year=2027#showing-62568",
       "venueID" : "anthology",
       "videoFormats" : [
 
