@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-13T01:07:49.739Z",
+  "generatedAt" : "2026-12-13T01:33:44.048Z",
   "organizers" : [
 
   ],
@@ -1217,6 +1217,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-13T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60322",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-13T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60291",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60346",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-13T02:25:00.000Z",
@@ -1229,6 +1286,25 @@
         {
           "director" : "Cristian Mungiu",
           "rawName" : "Fjord"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-13T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60257",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -1911,6 +1987,82 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-13T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60279",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-13T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60184",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-13T18:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60258",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-13T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60308",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -1949,6 +2101,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-13T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60323",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Barbara Kopple",
       "feedRuntimeHint" : 110,
       "rawTitle" : "Union Town",
@@ -1963,6 +2134,25 @@
           "director" : "Barbara Kopple",
           "rawName" : "Union Town",
           "runtimeMinutes" : 110,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60347",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -2222,6 +2412,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-13T20:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60247",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ken Russell",
       "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
@@ -2295,6 +2504,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-13T20:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60292",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
       "start" : "2026-12-13T20:50:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
@@ -2319,6 +2547,25 @@
         {
           "director" : "Judd Ehrlich",
           "rawName" : "Jane Elliott Against the World"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-13T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60324",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
         }
       ]
     },
@@ -2351,6 +2598,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60348",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2407,6 +2673,44 @@
           "rawName" : "Tainted Horseplay",
           "runtimeMinutes" : 134,
           "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-13T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60309",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-13T21:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60259",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -2692,6 +2996,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-13T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60325",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-13T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60310",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -2707,6 +3049,44 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-13T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60349",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-14T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60260",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -2784,6 +3164,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-14T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60280",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -2798,6 +3197,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-14T00:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60248",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
           "year" : "2026"
         }
       ]
@@ -3014,6 +3432,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-14T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60326",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-14T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60293",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60350",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose (Open Captioning)",
@@ -3028,6 +3503,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose (Open Captioning)",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-14T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60261",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -3640,6 +4134,82 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-14T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60281",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-14T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60187",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-14T20:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60294",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-14T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60327",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -3728,6 +4298,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60351",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Beth de Araújo",
       "feedRuntimeHint" : 119,
       "rawTitle" : "Josephine",
@@ -3742,6 +4331,25 @@
           "director" : "Beth de Araújo",
           "rawName" : "Josephine",
           "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-14T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60263",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -4018,6 +4626,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-14T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60328",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Carol Stein & Susan Wittenberg",
       "feedRuntimeHint" : 60,
       "rawTitle" : "BRIGHTON BEACH (filmmakers in person!)",
@@ -4037,6 +4664,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-14T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60311",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -4052,6 +4698,25 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-14T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60352",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -4091,6 +4756,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-15T00:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60249",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-15T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60282",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -4105,6 +4808,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-15T00:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60264",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -4341,6 +5063,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-15T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60329",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-15T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60295",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Glen Morgan",
       "feedRuntimeHint" : 90,
       "rawTitle" : "Black Christmas (2006)",
@@ -4375,6 +5135,44 @@
           "rawName" : "The Tree of Life - 35MM | Shot By...",
           "runtimeMinutes" : 139,
           "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60353",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-15T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60265",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -4979,6 +5777,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-15T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60283",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-15T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60189",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Juho Kuosmanen",
       "feedRuntimeHint" : 107,
       "rawTitle" : "Compartment No. 6",
@@ -4998,6 +5834,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-15T20:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60296",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -5013,6 +5868,25 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-15T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60330",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
         }
       ]
     },
@@ -5079,6 +5953,44 @@
         {
           "director" : "Judd Ehrlich",
           "rawName" : "Jane Elliott Against the World"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60354",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-15T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60266",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -5319,6 +6231,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-15T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60331",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!",
       "start" : "2026-12-15T23:45:00.000Z",
       "ticketURL" : "https:\/\/www.anthologyfilmarchives.org\/film_screenings\/calendar?view=list&month=12&year=2026#showing-62241",
@@ -5329,6 +6260,25 @@
       "works" : [
         {
           "rawName" : "EC: PETER KUBELKA (THE COMPLETE WORKS): NEW 35MM PRINTS!"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-15T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60312",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
         }
       ]
     },
@@ -5348,6 +6298,25 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-15T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60355",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -5406,6 +6375,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-16T00:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60190",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-16T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60284",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -5420,6 +6427,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-16T00:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60267",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -5636,6 +6662,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-16T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60332",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-16T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60297",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60356",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Lynch",
       "feedRuntimeHint" : 134,
       "rawTitle" : "Lost Highway",
@@ -5651,6 +6734,25 @@
           "rawName" : "Lost Highway",
           "runtimeMinutes" : 134,
           "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-16T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60268",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -6289,6 +7391,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-16T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60285",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-16T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60191",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jordan Firstman",
       "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
@@ -6303,6 +7443,25 @@
           "director" : "Jordan Firstman",
           "rawName" : "Club Kid",
           "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-16T20:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60298",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
           "year" : "2026"
         }
       ]
@@ -6323,6 +7482,25 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-16T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60333",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
         }
       ]
     },
@@ -6389,6 +7567,44 @@
           "rawName" : "Poetry",
           "runtimeMinutes" : 139,
           "year" : "2010"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60357",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-16T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60269",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -6664,6 +7880,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-16T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60334",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-16T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60313",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -6698,6 +7952,25 @@
           "rawName" : "The Inugami Family",
           "runtimeMinutes" : 146,
           "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-16T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60358",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -6768,6 +8041,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-17T00:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60192",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-17T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60286",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -6782,6 +8093,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-17T00:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60270",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -6963,6 +8293,44 @@
     },
     {
       "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-17T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60335",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-17T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60299",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
       "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-17T02:15:00.000Z",
@@ -6976,6 +8344,25 @@
           "director" : "Martin McDonagh",
           "rawName" : "Wild Horse Nine",
           "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-17T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60359",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -6995,6 +8382,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose (Open Captioning)",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-17T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60271",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -7690,6 +9096,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
+      "feedRuntimeHint" : 175,
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-17T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60287",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder, Lance Oppenheim",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 175,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-17T20:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60206",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T20:45:00.000Z",
@@ -7702,6 +9146,25 @@
         {
           "director" : "Oscar Hudson",
           "rawName" : "Straight Circle"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-17T20:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60300",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
         }
       ]
     },
@@ -7737,6 +9200,25 @@
         {
           "director" : "Judd Ehrlich",
           "rawName" : "Jane Elliott Against the World"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-17T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59537",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -7784,6 +9266,44 @@
         {
           "director" : "Cristian Mungiu",
           "rawName" : "Fjord"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-17T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60336",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-17T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60360",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -8062,6 +9582,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Paper Tiger",
+      "start" : "2026-12-17T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60314",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -8100,6 +9639,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-17T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60337",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ghassan Salhab",
       "feedRuntimeHint" : 135,
       "rawTitle" : "THE VALLEY \/ AL-WADI",
@@ -8115,6 +9673,25 @@
           "rawName" : "THE VALLEY \/ AL-WADI",
           "runtimeMinutes" : 135,
           "year" : "2014"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-18T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60361",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -8154,6 +9731,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-18T00:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60273",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-18T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59538",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -8168,6 +9783,25 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-18T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60207",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
           "year" : "2026"
         }
       ]
@@ -8329,6 +9963,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-18T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60301",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Lukas Dhont",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Coward",
@@ -8362,6 +10015,63 @@
           "director" : "Denis Villeneuve",
           "rawName" : "Dune: Part Three",
           "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-18T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60338",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-18T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60362",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-18T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60274",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -8568,6 +10278,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-18T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59539",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-18T18:00:00.000Z",
@@ -8710,6 +10439,25 @@
           "rawName" : "Imitation of Life",
           "runtimeMinutes" : 125,
           "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-18T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59540",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -8927,6 +10675,25 @@
       "works" : [
         {
           "rawName" : "NARROW ROOMS: TERENCE DAVIES TRILOGY"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59541",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -9203,6 +10970,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59542",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Satyajit Ray",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Pather Panchali",
@@ -9331,6 +11117,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-19T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59543",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Hong Sangsoo",
       "feedRuntimeHint" : 110,
       "rawTitle" : "The Power of Kangwon Province",
@@ -9449,6 +11254,25 @@
           "director" : "Hong Sangsoo",
           "rawName" : "The Day She Returns",
           "runtimeMinutes" : 84,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59544",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
           "year" : "2026"
         }
       ]
@@ -9688,6 +11512,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59545",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Carl  Theodor Dreyer",
       "feedRuntimeHint" : 116,
       "rawTitle" : "Gertrud",
@@ -9812,6 +11655,25 @@
       "works" : [
         {
           "rawName" : "EC: CHRISTOPHER MACLAINE"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-20T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59546",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -9951,6 +11813,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-21T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59547",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Multiple Dirs",
       "feedRuntimeHint" : 40,
       "rawTitle" : "Empathy and Disaster",
@@ -10079,6 +11960,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-21T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59548",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrei Tarkovsky",
       "feedRuntimeHint" : 149,
       "rawTitle" : "The Sacrifice",
@@ -10181,6 +12081,25 @@
           "rawName" : "Cinema Tehran presents: Cinema Paradiso",
           "runtimeMinutes" : 124,
           "year" : "1988"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-22T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59549",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -10354,6 +12273,25 @@
       "feedDirectorHint" : "Denis Villeneuve",
       "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-22T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59550",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-22T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042579\/",
       "venueID" : "nitehawk",
@@ -10420,6 +12358,25 @@
         {
           "director" : "Jonas Mekas",
           "rawName" : "EC: REMINISCENCES OF A JOURNEY TO LITHUANIA"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-23T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59551",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -10557,6 +12514,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-23T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59552",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Věra  Chytilová",
       "feedRuntimeHint" : 100,
       "rawTitle" : "Panelstory, or How a Housing Development Is Born",
@@ -10629,6 +12605,25 @@
           "rawName" : "Cinema Tehran presents: Persepolis - 35MM",
           "runtimeMinutes" : 96,
           "year" : "2007"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-24T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59553",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -10861,6 +12856,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-24T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59554",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-24T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60208",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-24T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60212",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
       "feedRuntimeHint" : 101,
       "rawTitle" : "Black Narcissus",
@@ -10899,6 +12951,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-24T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60209",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-25T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60213",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-25T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59555",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Todd Haynes",
       "feedRuntimeHint" : 118,
       "rawTitle" : "Carol [35mm]",
@@ -10933,6 +13042,44 @@
           "rawName" : "A Tale of Winter",
           "runtimeMinutes" : 114,
           "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-25T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60214",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-25T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60210",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11013,6 +13160,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-25T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60029",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-25T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60215",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Douglas Sirk",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Imitation of Life",
@@ -11047,6 +13232,44 @@
           "rawName" : "Carol [35mm]",
           "runtimeMinutes" : 118,
           "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-25T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60030",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-25T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60216",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11089,6 +13312,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-25T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60031",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-26T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60217",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tim Burton",
       "feedRuntimeHint" : 126,
       "rawTitle" : "Batman Returns",
@@ -11123,6 +13384,44 @@
           "rawName" : "A Tale of Winter",
           "runtimeMinutes" : 114,
           "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-26T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60218",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-26T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60032",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11203,6 +13502,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-26T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60033",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-26T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60219",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Terrence  Malick",
       "feedRuntimeHint" : 139,
       "rawTitle" : "The Tree of Life",
@@ -11241,6 +13578,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-26T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60034",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Akira Kurosawa",
       "feedRuntimeHint" : 143,
       "rawTitle" : "Ikiru",
@@ -11260,6 +13616,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-26T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60220",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Michael Mann",
       "feedRuntimeHint" : 122,
       "rawTitle" : "Thief",
@@ -11275,6 +13650,44 @@
           "rawName" : "Thief",
           "runtimeMinutes" : 122,
           "year" : "1981"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-26T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60035",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-27T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60221",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11313,6 +13726,44 @@
           "rawName" : "Carol [DCP]",
           "runtimeMinutes" : 118,
           "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-27T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60222",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-27T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60036",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11450,6 +13901,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-27T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60037",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-27T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60223",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ingmar Bergman",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Saraband",
@@ -11488,6 +13977,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-27T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60038",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Thor Klein",
       "feedRuntimeHint" : 103,
       "rawTitle" : "Leonora in the Morning Light + Q&A",
@@ -11503,6 +14011,25 @@
           "rawName" : "Leonora in the Morning Light + Q&A",
           "runtimeMinutes" : 103,
           "year" : "2025"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-27T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60224",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11541,6 +14068,44 @@
           "rawName" : "Under The Skin",
           "runtimeMinutes" : 108,
           "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-27T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60039",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-28T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60225",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11598,6 +14163,44 @@
           "rawName" : "Climax",
           "runtimeMinutes" : 97,
           "year" : "2018"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-28T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60226",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-28T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60040",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11678,6 +14281,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-28T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60041",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-28T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60227",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jean Cocteau",
       "feedRuntimeHint" : 80,
       "rawTitle" : "Testament of Orpheus",
@@ -11716,6 +14357,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-28T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60042",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-28T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60228",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Terrence  Malick",
       "feedRuntimeHint" : 139,
       "rawTitle" : "The Tree of Life",
@@ -11731,6 +14410,44 @@
           "rawName" : "The Tree of Life",
           "runtimeMinutes" : 139,
           "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-28T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60043",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-29T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60229",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11788,6 +14505,44 @@
           "rawName" : "Pather Panchali",
           "runtimeMinutes" : 125,
           "year" : "1955"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-29T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60230",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-29T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60044",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11887,6 +14642,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-29T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60045",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-29T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60231",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Fred M. Wilcox",
       "feedRuntimeHint" : 98,
       "rawTitle" : "Forbidden Planet",
@@ -11906,6 +14699,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-29T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60046",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Paul Thomas Anderson",
       "feedRuntimeHint" : 130,
       "rawTitle" : "Phantom Thread [35mm]",
@@ -11921,6 +14733,25 @@
           "rawName" : "Phantom Thread [35mm]",
           "runtimeMinutes" : 130,
           "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-29T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60232",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11963,6 +14794,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-29T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60047",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Akira Kurosawa",
       "feedRuntimeHint" : 143,
       "rawTitle" : "Ikiru",
@@ -11978,6 +14828,25 @@
           "rawName" : "Ikiru",
           "runtimeMinutes" : 143,
           "year" : "1952"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-30T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60233",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12015,6 +14884,44 @@
           "director" : "Jordan Firstman",
           "rawName" : "Club Kid",
           "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-30T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60234",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-30T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60048",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
           "year" : "2026"
         }
       ]
@@ -12134,6 +15041,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-30T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60049",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-30T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60235",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Stanley Kubrick",
       "feedRuntimeHint" : 159,
       "rawTitle" : "Eyes Wide Shut",
@@ -12172,6 +15117,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-30T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60050",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-30T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60236",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Lee Chang-dong",
       "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
@@ -12186,6 +15169,25 @@
           "director" : "Lee Chang-dong",
           "rawName" : "Possible Love - 35MM",
           "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-30T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60051",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
           "year" : "2026"
         }
       ]
@@ -12206,6 +15208,25 @@
           "rawName" : "Carol [DCP]",
           "runtimeMinutes" : 118,
           "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-31T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60237",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12286,6 +15307,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-31T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60238",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-31T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60052",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Fantasia",
@@ -12320,6 +15379,44 @@
           "rawName" : "The Gold Rush",
           "runtimeMinutes" : 95,
           "year" : "1925"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-31T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60053",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-31T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60239",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12362,6 +15459,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-31T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60054",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60240",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Terence  Young",
       "feedRuntimeHint" : 115,
       "rawTitle" : "From Russia with Love",
@@ -12400,6 +15535,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2026-12-31T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60055",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Bong Joon Ho",
       "feedRuntimeHint" : 126,
       "rawTitle" : "Snowpiercer [35mm]",
@@ -12415,6 +15569,25 @@
           "rawName" : "Snowpiercer [35mm]",
           "runtimeMinutes" : 126,
           "year" : "2013"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-01T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60242",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -15448,6 +18621,18 @@
       "name" : "Spectacle Theater",
       "neighborhood" : "Williamsburg",
       "ticketingURL" : "https:\/\/www.spectacletheater.com"
+    },
+    {
+      "address" : "30 Lafayette Ave, Brooklyn",
+      "bio" : "The four-screen cinema of the Brooklyn Academy of Music in Fort Greene, showing new releases, repertory series and festivals.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:bam",
+      "id" : "bam",
+      "latitude" : 40.686,
+      "longitude" : -73.9775,
+      "name" : "BAM Rose Cinemas",
+      "neighborhood" : "Fort Greene",
+      "ticketingURL" : "https:\/\/www.bam.org\/film"
     }
   ]
 }
