@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-13T00:50:52.830Z",
+  "generatedAt" : "2026-12-13T01:07:49.739Z",
   "organizers" : [
 
   ],
@@ -433,6 +433,18 @@
       ]
     },
     {
+      "rawTitle" : "ANIME NO GOGO",
+      "start" : "2026-12-12T20:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/anime-no-gogo\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "John Wilson",
       "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
@@ -640,6 +652,18 @@
           "runtimeMinutes" : 58,
           "year" : "1980"
         }
+      ]
+    },
+    {
+      "rawTitle" : "HOWLING FOR GOD",
+      "start" : "2026-12-12T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#howling",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -952,6 +976,18 @@
           "runtimeMinutes" : 97,
           "year" : "2026"
         }
+      ]
+    },
+    {
+      "rawTitle" : "SHUTKA BOOK OF RECORDS",
+      "start" : "2026-12-13T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1326,6 +1362,18 @@
       ]
     },
     {
+      "rawTitle" : "GARCIA SHORTS",
+      "start" : "2026-12-13T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.google.com\/url?q=https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Lilly  Wachowski, Lana  Wachowski",
       "feedRuntimeHint" : 129,
       "rawTitle" : "The Matrix Revolutions",
@@ -1437,6 +1485,18 @@
           "runtimeMinutes" : 98,
           "year" : "1974"
         }
+      ]
+    },
+    {
+      "rawTitle" : "MEAT MACHINE",
+      "start" : "2026-12-13T04:55:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2132,6 +2192,18 @@
       ]
     },
     {
+      "rawTitle" : "BLOOD BRUNCH",
+      "start" : "2026-12-13T20:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/blood-brunch-2\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "John Wilson",
       "feedRuntimeHint" : 101,
       "rawTitle" : "The History of Concrete",
@@ -2425,6 +2497,18 @@
           "director" : "Florian Zeller",
           "rawName" : "Bunker"
         }
+      ]
+    },
+    {
+      "rawTitle" : "VILLAGE LIFE, VILLAGE DEATH",
+      "start" : "2026-12-13T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2786,6 +2870,18 @@
           "director" : "Cristian Mungiu",
           "rawName" : "Fjord"
         }
+      ]
+    },
+    {
+      "rawTitle" : "FANTASTIC GAMES",
+      "start" : "2026-12-14T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/psychotic-holidays-two-more-from-passeri\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4049,6 +4145,18 @@
       ]
     },
     {
+      "rawTitle" : "AVEC L&#x27;AMOUR",
+      "start" : "2026-12-15T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
       "start" : "2026-12-15T00:45:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
@@ -4362,6 +4470,18 @@
           "rawName" : "The History of Concrete",
           "runtimeMinutes" : 101
         }
+      ]
+    },
+    {
+      "rawTitle" : "MEAT MACHINE",
+      "start" : "2026-12-15T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -5340,6 +5460,18 @@
       ]
     },
     {
+      "rawTitle" : "MARJOE",
+      "start" : "2026-12-16T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#marjoe",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
       "start" : "2026-12-16T00:45:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
@@ -5672,6 +5804,18 @@
           "runtimeMinutes" : 85,
           "year" : "1992"
         }
+      ]
+    },
+    {
+      "rawTitle" : "PSYCHOVISION",
+      "start" : "2026-12-16T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/psychotic-holidays-two-more-from-passeri\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -6662,6 +6806,18 @@
       ]
     },
     {
+      "rawTitle" : "HOLIDAY TRADITIONS",
+      "start" : "2026-12-17T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Brian Henson",
       "feedRuntimeHint" : 85,
       "rawTitle" : "The Muppet Christmas Carol",
@@ -6992,6 +7148,18 @@
           "runtimeMinutes" : 80,
           "year" : "2026"
         }
+      ]
+    },
+    {
+      "rawTitle" : "GARCIA SHORTS",
+      "start" : "2026-12-17T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.google.com\/url?q=https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -8024,6 +8192,18 @@
       ]
     },
     {
+      "rawTitle" : "MAN OF THE MOUNTAINS",
+      "start" : "2026-12-18T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
       "feedRuntimeHint" : 89,
       "rawTitle" : "Nuisance Bear",
@@ -8357,6 +8537,18 @@
       ]
     },
     {
+      "rawTitle" : "HOWLING FOR GOD",
+      "start" : "2026-12-18T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/divine-creations\/#howling",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Marine Atlan",
       "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
@@ -8576,6 +8768,18 @@
       ]
     },
     {
+      "rawTitle" : "AVEC L&#x27;AMOUR",
+      "start" : "2026-12-18T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Marine Atlan",
       "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
@@ -8724,6 +8928,18 @@
         {
           "rawName" : "NARROW ROOMS: TERENCE DAVIES TRILOGY"
         }
+      ]
+    },
+    {
+      "rawTitle" : "DIGGING",
+      "start" : "2026-12-19T00:30:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/a-glimpse-of-macedonia\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -8887,6 +9103,30 @@
           "runtimeMinutes" : 121,
           "year" : "1977"
         }
+      ]
+    },
+    {
+      "rawTitle" : "VILLAGE LIFE, VILLAGE DEATH",
+      "start" : "2026-12-19T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/szots\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "HENRIETTA AND HER DISMAL DISPLAY OF AFFECTION",
+      "start" : "2026-12-19T04:55:00.000Z",
+      "ticketURL" : "https:\/\/www.spectacletheater.com\/jeffrey-garcia-san-marcos-king-of-filth\/",
+      "venueID" : "spectacle",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -15196,6 +15436,18 @@
       "name" : "Maysles Documentary Center",
       "neighborhood" : "Harlem",
       "ticketingURL" : "https:\/\/www.maysles.org\/calendar"
+    },
+    {
+      "address" : "124 S 3rd St, Brooklyn",
+      "bio" : "A volunteer-run Williamsburg screening space, open seven days a week, showing overlooked works, offbeat gems, contemporary art and live performance. Cash only at the door.",
+      "city" : "New York",
+      "feedPlaceID" : "scrape:spectacle",
+      "id" : "spectacle",
+      "latitude" : 40.71,
+      "longitude" : -73.9627,
+      "name" : "Spectacle Theater",
+      "neighborhood" : "Williamsburg",
+      "ticketingURL" : "https:\/\/www.spectacletheater.com"
     }
   ]
 }
