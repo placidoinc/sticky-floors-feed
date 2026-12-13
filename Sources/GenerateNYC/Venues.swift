@@ -51,5 +51,10 @@ enum Venues {
                   bio: "A volunteer-run Williamsburg screening space, open seven days a week, showing overlooked works, offbeat gems, contemporary art and live performance. Cash only at the door.",
                   ticketingURL: "https://www.spectacletheater.com", organizerID: nil,
                   feedPlaceID: "scrape:spectacle", latitude: 40.7100, longitude: -73.9627),
+        FeedVenue(id: "bam", name: "BAM Rose Cinemas", city: "New York", neighborhood: "Fort Greene",
+                  address: "30 Lafayette Ave, Brooklyn",
+                  bio: "The four-screen cinema of the Brooklyn Academy of Music in Fort Greene, showing new releases, repertory series and festivals.",
+                  ticketingURL: "https://www.bam.org/film", organizerID: nil,
+                  feedPlaceID: "scrape:bam", latitude: 40.6860, longitude: -73.9775),
     ]
 }
