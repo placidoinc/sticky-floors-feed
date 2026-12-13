@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-13T00:22:33.106Z",
+  "generatedAt" : "2026-12-13T00:43:53.699Z",
   "organizers" : [
 
   ],
@@ -81,6 +81,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Richard Curtis",
+      "feedRuntimeHint" : 135,
       "rawTitle" : "Love Actually",
       "start" : "2026-12-12T16:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274378\/",
@@ -89,7 +91,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Richard Curtis",
+          "rawName" : "Love Actually",
+          "runtimeMinutes" : 135,
+          "year" : "2003"
+        }
       ]
     },
     {
@@ -112,6 +119,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Stephen Herek",
+      "feedRuntimeHint" : 103,
       "rawTitle" : "101 Dalmatians",
       "start" : "2026-12-12T16:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274384\/",
@@ -120,10 +129,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Stephen Herek",
+          "rawName" : "101 Dalmatians",
+          "runtimeMinutes" : 103,
+          "year" : "1996"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-12T16:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273824\/",
@@ -132,7 +148,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -148,6 +169,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-12T17:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -156,7 +179,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -279,6 +307,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-12T18:40:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273845\/",
@@ -287,10 +317,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Tony Gilroy",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "Behemoth!",
       "start" : "2026-12-12T18:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273797\/",
@@ -299,10 +336,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tony Gilroy",
+          "rawName" : "Behemoth!",
+          "runtimeMinutes" : 127,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-12T19:20:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273828\/",
@@ -311,7 +355,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -365,6 +414,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-12T20:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -373,7 +424,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -392,18 +448,6 @@
           "rawName" : "The History of Concrete",
           "runtimeMinutes" : 101
         }
-      ]
-    },
-    {
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-12T20:10:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -469,6 +513,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-12T21:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273798\/",
@@ -477,7 +523,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -500,18 +551,8 @@
       ]
     },
     {
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-12T21:35:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-12T21:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273803\/",
@@ -520,7 +561,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -562,6 +608,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-12T21:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -570,7 +617,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -590,18 +640,6 @@
           "runtimeMinutes" : 58,
           "year" : "1980"
         }
-      ]
-    },
-    {
-      "rawTitle" : "Jane Elliott Against the World",
-      "start" : "2026-12-12T22:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -636,6 +674,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-12T22:40:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -644,7 +684,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -660,6 +705,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
       "rawTitle" : "Paper Tiger",
       "soldOut" : true,
       "start" : "2026-12-12T23:00:00.000Z",
@@ -668,10 +715,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-12T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -680,7 +733,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -791,6 +847,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-13T00:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273801\/",
@@ -799,10 +857,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -811,7 +875,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -834,6 +901,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T00:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -842,10 +910,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-13T00:25:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273800\/",
@@ -854,7 +927,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -939,6 +1017,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -947,10 +1026,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-13T01:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -959,10 +1043,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-13T01:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -971,7 +1061,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -1050,6 +1143,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T01:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273802\/",
@@ -1058,7 +1153,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1081,6 +1181,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-13T02:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -1089,10 +1190,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T02:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-12",
@@ -1101,7 +1206,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -1180,6 +1288,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-13T02:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273804\/",
@@ -1188,10 +1298,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-13T03:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273796\/",
@@ -1200,7 +1317,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -1394,6 +1516,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nancy Meyers",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "THE PARENT TRAP",
       "start" : "2026-12-13T16:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-parent-trap-ffjr-2026",
@@ -1402,7 +1526,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nancy Meyers",
+          "rawName" : "THE PARENT TRAP",
+          "runtimeMinutes" : 127,
+          "year" : "1998"
+        }
       ]
     },
     {
@@ -1444,6 +1573,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Richard Curtis",
+      "feedRuntimeHint" : 135,
       "rawTitle" : "Love Actually",
       "start" : "2026-12-13T16:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274389\/",
@@ -1452,10 +1583,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Richard Curtis",
+          "rawName" : "Love Actually",
+          "runtimeMinutes" : 135,
+          "year" : "2003"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Nancy Meyers",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "THE PARENT TRAP",
       "start" : "2026-12-13T16:05:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-parent-trap-ffjr-2026",
@@ -1464,7 +1602,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nancy Meyers",
+          "rawName" : "THE PARENT TRAP",
+          "runtimeMinutes" : 127,
+          "year" : "1998"
+        }
       ]
     },
     {
@@ -1487,6 +1630,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Stephen Herek",
+      "feedRuntimeHint" : 103,
       "rawTitle" : "101 Dalmatians",
       "start" : "2026-12-13T16:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274388\/",
@@ -1495,10 +1640,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Stephen Herek",
+          "rawName" : "101 Dalmatians",
+          "runtimeMinutes" : 103,
+          "year" : "1996"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-13T16:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1507,7 +1658,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -1530,6 +1684,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-13T16:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273920\/",
@@ -1538,10 +1694,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-13T16:40:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1550,7 +1712,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -1573,6 +1738,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T17:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1581,7 +1747,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -1604,6 +1773,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T17:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1612,7 +1782,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -1735,6 +1908,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-13T18:40:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -1743,7 +1918,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -1759,6 +1939,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-13T18:40:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273919\/",
@@ -1767,7 +1949,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1790,6 +1977,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T18:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1798,10 +1986,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Tony Gilroy",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "Behemoth!",
       "start" : "2026-12-13T18:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273921\/",
@@ -1810,7 +2003,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tony Gilroy",
+          "rawName" : "Behemoth!",
+          "runtimeMinutes" : 127,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -1833,6 +2031,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T19:20:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273922\/",
@@ -1841,10 +2041,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T19:20:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1853,7 +2059,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -1888,6 +2097,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-13T19:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1896,7 +2106,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -1975,6 +2188,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-13T20:35:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -1983,7 +2197,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -2018,6 +2235,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T20:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2026,7 +2244,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -2061,6 +2282,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-13T21:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273923\/",
@@ -2069,10 +2292,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-13T21:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -2081,7 +2311,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -2104,6 +2339,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-13T21:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273924\/",
@@ -2112,10 +2349,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-13T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2124,7 +2367,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -2166,6 +2412,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-13T22:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2174,7 +2421,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -2211,6 +2461,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-13T22:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2219,7 +2470,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -2266,6 +2520,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
       "rawTitle" : "Paper Tiger",
       "start" : "2026-12-13T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273926\/",
@@ -2274,7 +2530,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2366,6 +2627,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-14T00:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -2374,7 +2637,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -2397,6 +2665,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-14T00:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273925\/",
@@ -2405,10 +2675,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-14T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2417,7 +2693,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -2440,6 +2719,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-14T00:20:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2448,10 +2728,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-14T00:25:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273927\/",
@@ -2460,7 +2745,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2483,6 +2773,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-14T00:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2491,7 +2782,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -2528,6 +2822,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-14T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
@@ -2536,7 +2831,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -2601,6 +2899,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-14T01:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273928\/",
@@ -2609,7 +2909,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2707,6 +3012,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-14T02:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273929\/",
@@ -2715,7 +3022,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -2738,6 +3050,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "The Devils",
       "start" : "2026-12-14T03:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273930\/",
@@ -2746,7 +3060,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
       ]
     },
     {
@@ -2845,6 +3164,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-14T16:40:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -2853,10 +3173,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-14T17:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -2865,10 +3189,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-14T17:05:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -2877,10 +3205,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-14T17:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -2889,7 +3221,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -2905,6 +3240,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-14T17:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -2913,7 +3250,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -3017,6 +3359,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-14T19:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3025,7 +3368,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -3060,6 +3406,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-14T19:35:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3068,10 +3415,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-14T20:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -3080,10 +3432,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-14T20:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3092,7 +3450,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -3126,6 +3487,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
       "rawTitle" : "Paper Tiger",
       "start" : "2026-12-14T20:25:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273809\/",
@@ -3134,10 +3497,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-14T20:25:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273808\/",
@@ -3146,7 +3516,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3226,6 +3601,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tony Gilroy",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "Behemoth!",
       "start" : "2026-12-14T21:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273807\/",
@@ -3234,7 +3611,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tony Gilroy",
+          "rawName" : "Behemoth!",
+          "runtimeMinutes" : 127,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3269,6 +3651,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-14T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3277,7 +3660,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -3300,6 +3686,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-14T22:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3308,10 +3695,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-14T22:05:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3320,7 +3711,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -3367,6 +3761,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 60,
       "rawTitle" : "THE OYSTER PRINCESS",
       "start" : "2026-12-14T23:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-oyster-princess-silent-lubitsch",
@@ -3375,10 +3771,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "THE OYSTER PRINCESS",
+          "runtimeMinutes" : 60,
+          "year" : "1919"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-14T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274012\/",
@@ -3387,7 +3790,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3429,6 +3837,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-14T23:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3437,7 +3846,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -3460,6 +3872,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-14T23:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273810\/",
@@ -3468,7 +3882,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -3541,6 +3960,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-15T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3549,7 +3969,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -3610,6 +4033,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-15T00:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3618,7 +4042,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -3653,6 +4080,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-15T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3661,10 +4089,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-15T01:10:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -3673,10 +4106,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T01:10:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-14",
@@ -3685,7 +4124,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -3772,6 +4214,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-15T02:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274014\/",
@@ -3780,10 +4224,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Glen Morgan",
+      "feedRuntimeHint" : 90,
       "rawTitle" : "Black Christmas (2006)",
       "start" : "2026-12-15T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24901265\/",
@@ -3792,7 +4243,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Glen Morgan",
+          "rawName" : "Black Christmas (2006)",
+          "runtimeMinutes" : 90,
+          "year" : "2006"
+        }
       ]
     },
     {
@@ -3834,6 +4290,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-15T02:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25273812\/",
@@ -3842,7 +4300,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4016,6 +4479,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T16:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4024,10 +4488,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-15T16:50:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4036,10 +4504,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-15T16:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4048,7 +4520,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -4064,6 +4539,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-15T17:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -4072,7 +4549,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -4088,6 +4570,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-15T17:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4096,7 +4579,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -4169,6 +4655,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-15T19:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4177,10 +4664,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T19:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4189,7 +4680,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -4224,6 +4718,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-15T19:40:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4232,7 +4727,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -4255,6 +4753,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-15T20:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -4263,7 +4763,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -4316,6 +4821,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tony Gilroy",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "Behemoth!",
       "start" : "2026-12-15T20:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274155\/",
@@ -4324,10 +4831,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tony Gilroy",
+          "rawName" : "Behemoth!",
+          "runtimeMinutes" : 127,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-15T20:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274153\/",
@@ -4336,7 +4850,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4409,6 +4928,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-15T21:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274890\/",
@@ -4417,10 +4938,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-15T21:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4429,10 +4956,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4441,7 +4972,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -4483,6 +5017,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-15T22:05:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4491,7 +5026,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -4507,6 +5045,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-15T22:40:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -4515,7 +5055,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -4538,6 +5083,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-15T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4546,7 +5092,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -4569,6 +5118,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-15T23:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274157\/",
@@ -4577,7 +5128,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4612,6 +5168,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-15T23:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274156\/",
@@ -4620,7 +5178,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4688,6 +5251,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-16T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4696,7 +5260,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -4757,6 +5324,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-16T00:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4765,7 +5333,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -4781,6 +5352,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-16T00:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4789,7 +5361,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -4812,6 +5387,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nagisa Ōshima",
       "rawTitle" : "In the Realm of the Senses",
       "start" : "2026-12-16T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-15",
@@ -4820,10 +5396,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nagisa Ōshima",
+          "rawName" : "In the Realm of the Senses"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-16T01:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -4832,7 +5413,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -4880,6 +5466,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-16T01:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274858\/",
@@ -4888,7 +5476,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -4930,6 +5523,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Vondie Curtis Hall",
+      "feedRuntimeHint" : 104,
       "rawTitle" : "Glitter",
       "soldOut" : true,
       "start" : "2026-12-16T02:30:00.000Z",
@@ -4938,7 +5533,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Vondie Curtis Hall",
+          "rawName" : "Glitter",
+          "runtimeMinutes" : 104,
+          "year" : "2001"
+        }
       ]
     },
     {
@@ -5018,6 +5618,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-16T02:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274159\/",
@@ -5026,7 +5628,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5162,6 +5769,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-16T16:40:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5170,10 +5778,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T16:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5182,10 +5794,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-16T16:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5194,10 +5810,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-16T17:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5206,7 +5826,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -5222,6 +5845,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-16T17:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -5230,7 +5855,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -5314,6 +5944,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-16T19:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5322,10 +5953,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T19:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5334,7 +5969,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -5369,6 +6007,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-16T19:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5377,7 +6016,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -5412,6 +6054,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-16T20:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -5420,10 +6064,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-16T20:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5432,7 +6082,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -5473,6 +6126,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Gray",
+      "feedRuntimeHint" : 115,
       "rawTitle" : "Paper Tiger",
       "start" : "2026-12-16T20:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274162\/",
@@ -5481,10 +6136,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "James Gray",
+          "rawName" : "Paper Tiger",
+          "runtimeMinutes" : 115,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-16T20:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274161\/",
@@ -5493,7 +6155,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5528,6 +6195,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tony Gilroy",
+      "feedRuntimeHint" : 127,
       "rawTitle" : "Behemoth!",
       "start" : "2026-12-16T21:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274163\/",
@@ -5536,10 +6205,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Tony Gilroy",
+          "rawName" : "Behemoth!",
+          "runtimeMinutes" : 127,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-16T21:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5548,7 +6223,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -5602,6 +6280,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T21:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5610,7 +6289,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -5652,6 +6334,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-16T22:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5660,7 +6343,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -5695,6 +6381,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-16T22:40:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -5703,10 +6391,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-16T22:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5715,10 +6409,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-16T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5727,10 +6425,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
       "rawTitle" : "Elsinore",
       "start" : "2026-12-16T23:10:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274164\/",
@@ -5739,7 +6442,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5781,6 +6489,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-16T23:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274275\/",
@@ -5789,7 +6499,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -5876,6 +6591,7 @@
       ]
     },
     {
+      "feedRuntimeHint" : 83,
       "rawTitle" : "The Most Wonderful Time shorts program",
       "start" : "2026-12-17T00:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25019954\/",
@@ -5884,10 +6600,15 @@
 
       ],
       "works" : [
-
+        {
+          "rawName" : "The Most Wonderful Time shorts program",
+          "runtimeMinutes" : 83,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5896,7 +6617,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -5957,6 +6681,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-17T00:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -5965,7 +6690,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -5993,6 +6721,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nagisa Ōshima",
       "rawTitle" : "In the Realm of the Senses",
       "start" : "2026-12-17T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-16",
@@ -6001,10 +6730,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nagisa Ōshima",
+          "rawName" : "In the Realm of the Senses"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-17T01:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -6013,7 +6747,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -6029,6 +6768,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T01:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274266\/",
@@ -6037,7 +6778,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6060,6 +6806,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 118,
       "rawTitle" : "Wild Horse Nine",
       "start" : "2026-12-17T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274168\/",
@@ -6068,7 +6816,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 118,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6091,6 +6844,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-17T02:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274165\/",
@@ -6099,7 +6854,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6235,6 +6995,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-17T10:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6243,7 +7004,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -6341,6 +7105,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T16:25:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6349,10 +7114,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-17T16:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6361,10 +7130,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-17T16:40:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6373,7 +7146,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -6389,6 +7165,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-17T17:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -6397,7 +7175,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -6413,6 +7196,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T17:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6421,7 +7205,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -6493,6 +7280,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T18:35:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6501,10 +7289,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-17T18:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6513,7 +7305,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -6548,6 +7343,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-17T19:35:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6556,7 +7352,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -6591,6 +7390,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-17T20:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -6599,10 +7400,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-17T20:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978407\/",
@@ -6611,7 +7419,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6633,6 +7446,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lance Oppenheim, Nathan Fielder",
+      "feedRuntimeHint" : 174,
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-17T20:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274359\/",
@@ -6641,10 +7456,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Lance Oppenheim, Nathan Fielder",
+          "rawName" : "You Can See Everything",
+          "runtimeMinutes" : 174,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-17T20:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274319\/",
@@ -6653,7 +7475,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -6695,6 +7522,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T20:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6703,7 +7531,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -6726,6 +7557,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-17T20:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6734,7 +7566,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
@@ -6769,6 +7604,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
       "rawTitle" : "Fjord",
       "start" : "2026-12-17T21:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6777,7 +7613,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
       ]
     },
     {
@@ -6850,6 +7689,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-17T22:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6858,7 +7698,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
@@ -6893,6 +7736,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-17T22:40:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -6901,7 +7746,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -6924,6 +7774,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Judd Ehrlich",
       "rawTitle" : "Jane Elliott Against the World",
       "start" : "2026-12-17T22:55:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6932,10 +7783,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Judd Ehrlich",
+          "rawName" : "Jane Elliott Against the World"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-17T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978405\/",
@@ -6944,10 +7800,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Oscar Hudson",
       "rawTitle" : "Straight Circle",
       "start" : "2026-12-17T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -6956,7 +7818,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Oscar Hudson",
+          "rawName" : "Straight Circle"
+        }
       ]
     },
     {
@@ -6979,6 +7844,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-17T23:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042437\/",
@@ -6987,7 +7854,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -7079,6 +7951,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-18T00:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274295\/",
@@ -7087,10 +7961,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
       "rawTitle" : "You Can See Everything",
       "start" : "2026-12-18T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -7099,7 +7979,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
       ]
     },
     {
@@ -7203,6 +8086,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Florian Zeller",
       "rawTitle" : "Bunker",
       "start" : "2026-12-18T01:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -7211,10 +8095,14 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Florian Zeller",
+          "rawName" : "Bunker"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Nagisa Ōshima",
       "rawTitle" : "In the Realm of the Senses",
       "start" : "2026-12-18T01:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-17",
@@ -7223,10 +8111,15 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Nagisa Ōshima",
+          "rawName" : "In the Realm of the Senses"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Luchino Visconti",
+      "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
       "start" : "2026-12-18T01:20:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
@@ -7235,7 +8128,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Luchino Visconti",
+          "rawName" : "L'INNOCENTE",
+          "runtimeMinutes" : 129,
+          "year" : "1976"
+        }
       ]
     },
     {
@@ -7270,6 +8168,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-18T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24978404\/",
@@ -7278,10 +8178,17 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "John Polonia, Mark Polonia",
+      "feedRuntimeHint" : 72,
       "rawTitle" : "Feeders 2: Slay Bells",
       "start" : "2026-12-18T02:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/showtimes\/feeders-2-slay-bells-12-17-26-930-pm\/",
@@ -7290,7 +8197,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "John Polonia, Mark Polonia",
+          "rawName" : "Feeders 2: Slay Bells",
+          "runtimeMinutes" : 72,
+          "year" : "1998"
+        }
       ]
     },
     {
@@ -7388,6 +8300,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
       "start" : "2026-12-18T02:45:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25274294\/",
@@ -7396,7 +8310,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -7457,6 +8376,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-18T18:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-18",
@@ -7465,7 +8385,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
       ]
     },
     {
@@ -7545,6 +8468,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-18T20:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-18",
@@ -7553,7 +8477,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
       ]
     },
     {
@@ -7633,6 +8560,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-18T22:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-18",
@@ -7641,7 +8569,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
       ]
     },
     {
@@ -7664,6 +8595,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-18T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042529\/",
@@ -7672,7 +8605,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -7728,6 +8666,7 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-19T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-18",
@@ -7736,7 +8675,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
       ]
     },
     {
@@ -7856,6 +8798,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-19T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042530\/",
@@ -7864,10 +8808,16 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Jacqueline Christy",
       "rawTitle" : "Magic Hour",
       "start" : "2026-12-19T02:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-18",
@@ -7876,7 +8826,10 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
       ]
     },
     {
@@ -7975,6 +8928,7 @@
       ]
     },
     {
+      "feedRuntimeHint" : 120,
       "rawTitle" : "Spoons Toons & Booze Christmas Special",
       "start" : "2026-12-19T16:20:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25049343\/",
@@ -7983,10 +8937,15 @@
 
       ],
       "works" : [
-
+        {
+          "rawName" : "Spoons Toons & Booze Christmas Special",
+          "runtimeMinutes" : 120
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Penny Marshall",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "The Preacher’s Wife",
       "start" : "2026-12-19T16:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24877130\/",
@@ -7995,7 +8954,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Penny Marshall",
+          "rawName" : "The Preacher’s Wife",
+          "runtimeMinutes" : 124,
+          "year" : "1996"
+        }
       ]
     },
     {
@@ -8037,6 +9001,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-19T19:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042611\/",
@@ -8045,7 +9011,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8177,6 +9148,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-19T22:35:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042543\/",
@@ -8185,7 +9158,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8321,6 +9299,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-20T01:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042544\/",
@@ -8329,7 +9309,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8428,6 +9413,7 @@
       ]
     },
     {
+      "feedRuntimeHint" : 120,
       "rawTitle" : "Spoons Toons & Booze Christmas Special",
       "start" : "2026-12-20T16:20:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25049347\/",
@@ -8436,10 +9422,15 @@
 
       ],
       "works" : [
-
+        {
+          "rawName" : "Spoons Toons & Booze Christmas Special",
+          "runtimeMinutes" : 120
+        }
       ]
     },
     {
+      "feedDirectorHint" : "Penny Marshall",
+      "feedRuntimeHint" : 124,
       "rawTitle" : "The Preacher’s Wife",
       "start" : "2026-12-20T16:30:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24877135\/",
@@ -8448,7 +9439,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Penny Marshall",
+          "rawName" : "The Preacher’s Wife",
+          "runtimeMinutes" : 124,
+          "year" : "1996"
+        }
       ]
     },
     {
@@ -8490,6 +9486,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-20T19:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042623\/",
@@ -8498,7 +9496,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8630,6 +9633,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-20T22:35:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042624\/",
@@ -8638,7 +9643,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8753,6 +9763,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-21T01:55:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042628\/",
@@ -8761,7 +9773,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8841,6 +9858,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-21T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042547\/",
@@ -8849,7 +9868,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -8973,6 +9997,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-22T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042549\/",
@@ -8981,7 +10007,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -9080,6 +10111,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-22T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042579\/",
@@ -9088,7 +10121,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -9184,6 +10222,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-23T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042581\/",
@@ -9192,7 +10232,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -9310,6 +10355,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-23T23:00:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042584\/",
@@ -9318,7 +10365,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
@@ -9379,6 +10431,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
       "start" : "2026-12-24T02:15:00.000Z",
       "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042586\/",
@@ -9387,7 +10441,12 @@
 
       ],
       "works" : [
-
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
       ]
     },
     {
