@@ -10,6 +10,11 @@ on:
 permissions:
   contents: write
 
+# One feed push at a time (shared with the NYC job).
+concurrency:
+  group: feed-push
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-24.04
@@ -33,4 +38,5 @@ jobs:
           git config user.email "actions@github.com"
           git add docs/feed.json
           git diff --cached --quiet && echo "No changes." || git commit -m "Nightly feed refresh"
+          git pull --rebase origin main
           git push
