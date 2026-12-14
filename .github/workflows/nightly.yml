@@ -6,6 +6,9 @@ on:
     # screenings of the night have started, before anyone's morning check.
     - cron: "0 9 * * *"
   workflow_dispatch: {}
+  # Dry-run on test branches only: build + generate, never commit.
+  push:
+    branches: ["claude/la-*"]
 
 permissions:
   contents: write
@@ -32,6 +35,7 @@ jobs:
         run: swift run GenerateFeed
 
       - name: Commit and push if the feed changed
+        if: github.ref == 'refs/heads/main'
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "sticky-floors-bot"
