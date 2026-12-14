@@ -24,6 +24,13 @@ enum Text {
                 out = out.replacingOccurrences(of: "&#\(m[0]);", with: String(Character(scalar)))
             }
         }
+        // hex entities such as &#x27; or &#X2019;
+        for m in matches("&#[xX]([0-9a-fA-F]+);", in: out) {
+            if let code = UInt32(m[0], radix: 16), let scalar = Unicode.Scalar(code) {
+                out = out.replacingOccurrences(of: "&#x\(m[0]);", with: String(Character(scalar)))
+                out = out.replacingOccurrences(of: "&#X\(m[0]);", with: String(Character(scalar)))
+            }
+        }
         return out
     }
 
