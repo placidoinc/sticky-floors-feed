@@ -55,3 +55,11 @@ jobs:
           git commit -m "Nightly NYC feed refresh"
           git pull --rebase origin main
           git push
+
+      # Ends the run red (GitHub emails the failure) if a venue looks broken.
+      # The feed above is already published, so healthy venues are unaffected.
+      - name: Fail if a venue looks broken
+        run: |
+          if [ -s venue-warnings.txt ]; then
+            echo "::error::A venue looks broken:"; cat venue-warnings.txt; exit 1
+          fi
