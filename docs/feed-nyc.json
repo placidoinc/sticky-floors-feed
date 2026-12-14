@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-14T00:22:43.857Z",
+  "generatedAt" : "2026-12-14T01:13:38.762Z",
   "organizers" : [
 
   ],
@@ -499,22 +499,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Nathan Fielder",
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-13T20:35:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder",
-          "rawName" : "You Can See Everything"
-        }
-      ]
-    },
-    {
       "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
       "start" : "2026-12-13T20:50:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
@@ -524,22 +508,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Judd Ehrlich",
-      "rawTitle" : "Jane Elliott Against the World",
-      "start" : "2026-12-13T20:50:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Judd Ehrlich",
-          "rawName" : "Jane Elliott Against the World"
-        }
       ]
     },
     {
@@ -631,22 +599,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Oscar Hudson",
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-13T21:45:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Oscar Hudson",
-          "rawName" : "Straight Circle"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -681,22 +633,6 @@
           "rawName" : "Josephine",
           "runtimeMinutes" : 119,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Florian Zeller",
-      "rawTitle" : "Bunker",
-      "start" : "2026-12-13T22:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-13",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Florian Zeller",
-          "rawName" : "Bunker"
         }
       ]
     },
@@ -871,44 +807,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Brian De Palma",
-      "feedRuntimeHint" : 170,
-      "rawTitle" : "Scarface [35mm]",
-      "soldOut" : true,
-      "start" : "2026-12-13T23:30:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Brian De Palma",
-          "rawName" : "Scarface [35mm]",
-          "runtimeMinutes" : 170,
-          "year" : "1983"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "James Gray",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "Paper Tiger",
-      "start" : "2026-12-13T23:45:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60310",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "James Gray",
-          "rawName" : "Paper Tiger",
-          "runtimeMinutes" : 115,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It's a Wonderful Life",
@@ -928,44 +826,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-13T23:50:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60349",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-14T00:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60260",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Luchino Visconti",
       "feedRuntimeHint" : 129,
       "rawTitle" : "L'INNOCENTE",
@@ -981,25 +841,6 @@
           "rawName" : "L'INNOCENTE",
           "runtimeMinutes" : 129,
           "year" : "1976"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Prior",
-      "feedRuntimeHint" : 137,
-      "rawTitle" : "The Empty Man",
-      "soldOut" : true,
-      "start" : "2026-12-14T00:00:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "David Prior",
-          "rawName" : "The Empty Man",
-          "runtimeMinutes" : 137,
-          "year" : "2020"
         }
       ]
     },
@@ -1039,25 +880,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
-      "feedRuntimeHint" : 175,
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-14T00:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60280",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder, Lance Oppenheim",
-          "rawName" : "You Can See Everything",
-          "runtimeMinutes" : 175,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Markus Schleinzer",
       "feedRuntimeHint" : 94,
       "rawTitle" : "Rose",
@@ -1072,25 +894,6 @@
           "director" : "Markus Schleinzer",
           "rawName" : "Rose",
           "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-14T00:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60248",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
           "year" : "2026"
         }
       ]
@@ -16453,7 +16256,7 @@
       ]
     },
     {
-      "rawTitle" : "THE WOMEN’S FILM PRESERVATION FUND OF NYWIFT PRESENTS: TESTING, TESTING: THE FILMS OF SHEILA PAIGE",
+      "rawTitle" : "TESTING, TESTING: THE FILMS OF SHEILA PAIGE",
       "start" : "2027-01-29T00:00:00.000Z",
       "venueID" : "anthology",
       "videoFormats" : [
@@ -16461,7 +16264,7 @@
       ],
       "works" : [
         {
-          "rawName" : "THE WOMEN’S FILM PRESERVATION FUND OF NYWIFT PRESENTS: TESTING, TESTING: THE FILMS OF SHEILA PAIGE"
+          "rawName" : "TESTING, TESTING: THE FILMS OF SHEILA PAIGE"
         }
       ]
     },
