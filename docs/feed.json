@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-16T19:14:31.816Z",
+  "generatedAt" : "2026-12-17T15:32:00.875Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -8,99 +8,23 @@
   ],
   "screenings" : [
     {
-      "feedRuntimeHint" : 157,
-      "rawDescription" : "**Directors**: Phil Lord & Christopher Miller\n\n**Starring**: Ryan Gosling, Sandra Hüller, James Ortiz, Lionel Boyce, Ken Leung, Milana Vayntrub, Priya Kansara\n\n**Screenwriter**: Drew Goddard\n\n**Producers**: Amy Pascal,  Ryan Gosling,  Phil Lord,  Christopher Miller,  Aditya Sood, Rachel O&#8217;Connor,  Andy Weir\n\nVidiots and MGM Amazon Studios invite you to a special screening of ***Project Hail Mary*** followed by a conversation with screenwriter **Drew Goddard**!\n\nScience teacher Ryland Grace finds himself alone and a long way from home when he befriends an unlikely ally. Transcending every barrier between them, the pair discover that even in the vastness of space, connection remains our greatest resource.\n\nDoors will Open at 6:00pm, Screening will start at 7:00pm, with conversation to follow.\n\nPlease note that this screening is first-come-first-served, and your RSVP does not guarantee entry. As we are hoping to accommodate as many people as possible, all free screenings are overbooked to account for no-shows. We recommend an early to on-time arrival, we may not be able to accommodate late entries.",
-      "rawTitle" : "Project Hail Mary",
-      "start" : "2026-12-16T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4968324",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "35mm Film"
-      ],
-      "works" : [
-        {
-          "rawName" : "Project Hail Mary",
-          "runtimeMinutes" : 157,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-16T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4440?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-16T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-15-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marc Forster",
-      "feedRuntimeHint" : 116,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In English, Spanish, Hebrew and Arabic with English subtitles.*\n\nFormer United Nations employee Gerry Lane (Brad Pitt) is called upon to help stop the chaotic pandemic that has gripped populations around the world. Lane fights to keep his family safe, while searching for an answer to the outbreak before it destroys all of civilization.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA\/UK",
-      "rawTitle" : "WORLD WAR Z",
-      "start" : "2026-12-16T06:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/world-war-z-12-15-2026",
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 120,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter 8-year-old Josephine accidentally witnesses a brutal crime in Golden Gate Park, she and the adults in her life must find a path forward in a world that’s suddenly lost its innocence.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sumerian Pictures\n\nCOUNTRY: USA",
+      "rawTitle" : "JOSEPHINE",
+      "start" : "2026-12-17T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/josephine-12-16-2026",
       "venueID" : "losfeliz",
       "videoFormats" : [
-        "35mm"
+        "DCP"
       ],
       "works" : [
         {
-          "director" : "Marc Forster",
-          "rawName" : "WORLD WAR Z",
-          "runtimeMinutes" : 116,
-          "year" : "2013"
+          "director" : "Beth de Araújo",
+          "rawName" : "JOSEPHINE",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
-      ]
-    },
-    {
-      "rawTitle" : "Silent Night Bloody Night\/To All A Goodnight",
-      "start" : "2026-12-16T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4417?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-16T23:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4434?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -124,21 +48,58 @@
       ]
     },
     {
-      "feedDirectorHint" : "Beth de Araújo",
-      "feedRuntimeHint" : 120,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter 8-year-old Josephine accidentally witnesses a brutal crime in Golden Gate Park, she and the adults in her life must find a path forward in a world that’s suddenly lost its innocence.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sumerian Pictures\n\nCOUNTRY: USA",
-      "rawTitle" : "JOSEPHINE",
-      "start" : "2026-12-17T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/josephine-12-16-2026",
-      "venueID" : "losfeliz",
+      "feedDirectorHint" : "Richard Curtis",
+      "feedRuntimeHint" : 135,
+      "rawTitle" : "Love Actually in 4K",
+      "start" : "2026-12-17T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/love-actually-01a19daa-99c7-0676-c2cc-d487107de921",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Richard Curtis",
+          "rawName" : "Love Actually in 4K",
+          "runtimeMinutes" : 135,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Miloš Forman",
+      "feedRuntimeHint" : 160,
+      "rawDescription" : "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+      "rawTitle" : "Amadeus",
+      "start" : "2026-12-17T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472151",
+      "venueID" : "braindead",
       "videoFormats" : [
         "DCP"
       ],
       "works" : [
         {
-          "director" : "Beth de Araújo",
-          "rawName" : "JOSEPHINE",
-          "runtimeMinutes" : 120,
+          "director" : "Miloš Forman",
+          "rawName" : "Amadeus",
+          "runtimeMinutes" : 160,
+          "year" : "1984"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 110,
+      "rawDescription" : "*Presented by the UCLA Film & Television Archive and Farhang Foundation*\n\nIn this powerful documentary, director Raha Shirazi tells of the generational struggle of Iranian women to achieve basic human rights, from the suffrage movement under the Shah in the 1960s to the Women, Life, Freedom Movement sparked by the death of Mahsa Amini in 2022. While a group of high-profile activists speak on camera, including Mahnaz Afkhami, Asieh Amini, Masih Alinejad and Shaparak Shajarizadeh, it’s the anonymous girls and women demonstrating in classrooms, homes, offices and on the streets, as seen in archival news footage and more recent TikTok videos, that are the film’s real focus. As each generation has evolved new strategies to advance the cause, their unwavering commitment to freedom remains an inspiring constant. \n\n*Programmed and note written by Senior Public Programmer Paul Malcolm.*\n\n*Program generously funded by the Farhang Foundation.*\n\nDCP. Director: Raha Shirazi. Screenwriters: Samira Mohyeddin, Raha Shirazi.",
+      "rawTitle" : "A War on Women",
+      "start" : "2026-12-17T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/war-on-women-2026-12-16",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "A War on Women",
+          "runtimeMinutes" : 110,
           "year" : "2026"
         }
       ]
@@ -182,26 +143,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Miloš Forman",
-      "feedRuntimeHint" : 160,
-      "rawDescription" : "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
-      "rawTitle" : "Amadeus",
-      "start" : "2026-12-17T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472151",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Miloš Forman",
-          "rawName" : "Amadeus",
-          "runtimeMinutes" : 160,
-          "year" : "1984"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -213,24 +154,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedRuntimeHint" : 110,
-      "rawDescription" : "*Presented by the UCLA Film & Television Archive and Farhang Foundation*\n\nIn this powerful documentary, director Raha Shirazi tells of the generational struggle of Iranian women to achieve basic human rights, from the suffrage movement under the Shah in the 1960s to the Women, Life, Freedom Movement sparked by the death of Mahsa Amini in 2022. While a group of high-profile activists speak on camera, including Mahnaz Afkhami, Asieh Amini, Masih Alinejad and Shaparak Shajarizadeh, it’s the anonymous girls and women demonstrating in classrooms, homes, offices and on the streets, as seen in archival news footage and more recent TikTok videos, that are the film’s real focus. As each generation has evolved new strategies to advance the cause, their unwavering commitment to freedom remains an inspiring constant. \n\n*Programmed and note written by Senior Public Programmer Paul Malcolm.*\n\n*Program generously funded by the Farhang Foundation.*\n\nDCP. Director: Raha Shirazi. Screenwriters: Samira Mohyeddin, Raha Shirazi.",
-      "rawTitle" : "A War on Women",
-      "start" : "2026-12-17T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/war-on-women-2026-12-16",
-      "venueID" : "hammer",
-      "videoFormats" : [
-        "Digital, Color"
-      ],
-      "works" : [
-        {
-          "rawName" : "A War on Women",
-          "runtimeMinutes" : 110,
-          "year" : "2026"
-        }
       ]
     },
     {
@@ -254,6 +177,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Grigori Kromanov",
+      "feedRuntimeHint" : 84,
+      "rawTitle" : "Dead Mountaineers Hotel (Hukkunud Alpinisti hotell)",
+      "start" : "2026-12-17T04:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dead-mountaineers-hotel-hukkunud-alpinisti-hotell-01a19e35-b7fc-f43c-6729-eaac9c6a4962",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Grigori Kromanov",
+          "rawName" : "Dead Mountaineers Hotel (Hukkunud Alpinisti hotell)",
+          "runtimeMinutes" : 84,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Haruki Kadokawa",
       "feedRuntimeHint" : 106,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Japanese with English subtitles.*\n\nDirected by storied mogul and industry disruptor Haruki Kadokawa, and released two weeks before JURASSIC PARK, REX: A DINOSAUR’S STORY emerges from amber today as an exemplar of a bygone era of Japanese blockbusters. It follows Chie (Yumi Adachi), the young daughter of a palaeontologist who soon befriends an adorable T-Rex. As everyone seeks to exploit the dino-discovery for profit, the pair soon find themselves on the run from shady men in black and profiteers forcing Rex to act and model for endless advertisements and merchandise.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Kani Releasing\n\nCOUNTRY: Japan",
@@ -270,6 +212,25 @@
           "rawName" : "REX: A DINOSAUR’S STORY",
           "runtimeMinutes" : 106,
           "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Karl Freund",
+      "feedRuntimeHint" : 73,
+      "rawTitle" : "The Mummy",
+      "start" : "2026-12-17T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-mummy-01a19dc5-7b45-5234-751e-f82cad01aac2",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Karl Freund",
+          "rawName" : "The Mummy",
+          "runtimeMinutes" : 73,
+          "year" : "1932"
         }
       ]
     },
@@ -308,38 +269,12 @@
       ]
     },
     {
-      "rawDescription" : "Elia Suleiman's audacious, wildly inventive masterpiece blends surreal comedy, love across borders, and irreverent acts of resistance!",
-      "rawTitle" : "Elia Suleiman's DIVINE INTERVENTION (2002) — co-presented by Mizna",
-      "start" : "2026-12-18T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/elia-suleimans-divine-intervention-2002-co-presented-by-mizna-tickets-2004400254117",
-      "venueID" : "prs",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-18T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4442?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawDescription" : "Monthly short film festival. Watch and vote. Audience award to the best short film each month. Annual championship in DECEMBER.",
-      "rawTitle" : "MOVIE SCREENERS CLUB (Thu. 12\/17) 7:30pm",
-      "start" : "2026-12-18T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/movie-screeners-club-thu-1217-730pm-tickets-1654021636239",
-      "venueID" : "gardena",
       "videoFormats" : [
 
       ],
@@ -365,6 +300,33 @@
       ]
     },
     {
+      "rawDescription" : "Elia Suleiman's audacious, wildly inventive masterpiece blends surreal comedy, love across borders, and irreverent acts of resistance!",
+      "rawTitle" : "Elia Suleiman's DIVINE INTERVENTION (2002) — co-presented by Mizna",
+      "start" : "2026-12-18T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/elia-suleimans-divine-intervention-2002-co-presented-by-mizna-tickets-2004400254117",
+      "venueID" : "prs",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "Screamplay in 4K with Rufus Butler Seder",
+      "start" : "2026-12-18T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/screamplay-01a19e36-6cd2-3b94-6502-41226986e8de",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Screamplay in 4K with Rufus Butler Seder"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
@@ -380,6 +342,19 @@
           "rawName" : "The Further Mis-Adventures of Cliff Booth",
           "runtimeMinutes" : 141
         }
+      ]
+    },
+    {
+      "rawDescription" : "Monthly short film festival. Watch and vote. Audience award to the best short film each month. Annual championship in DECEMBER.",
+      "rawTitle" : "MOVIE SCREENERS CLUB (Thu. 12\/17) 7:30pm",
+      "start" : "2026-12-18T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/movie-screeners-club-thu-1217-730pm-tickets-1654021636239",
+      "venueID" : "gardena",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -410,6 +385,18 @@
       ]
     },
     {
+      "rawTitle" : "The White Reindeer",
+      "start" : "2026-12-18T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4401?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedRuntimeHint" : 120,
       "rawDescription" : "Brain Dead Studios presents O.V.A. Night, a surprise screening of obscure anime rarely seen on the big screen.\n\nO.V.A. (Original Video Animation) emerged in Japan during the home video boom of the 1980s. Released directly to home video, OVAs gave animators the freedom to work outside the usual restrictions of television and theatrical releases, opening the door to stranger stories, bigger ideas, and imagery that could never have made it onto TV. The result was some of the most ambitious, violent, experimental, and downright bizarre anime of the era.\n\nMany of these titles have never been properly restored or given a theatrical release, and we think they deserve to be played big, played loud, and seen with a crowd.",
       "rawTitle" : "O.V.A. Night – Vol. IV",
@@ -424,18 +411,6 @@
           "rawName" : "O.V.A. Night – Vol. IV",
           "runtimeMinutes" : 120
         }
-      ]
-    },
-    {
-      "rawTitle" : "The White Reindeer",
-      "start" : "2026-12-18T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4401?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -511,6 +486,25 @@
           "rawName" : "The Shining",
           "runtimeMinutes" : 144,
           "year" : "1980"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Karl Freund",
+      "feedRuntimeHint" : 73,
+      "rawTitle" : "The Mummy",
+      "start" : "2026-12-18T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-mummy-01a19dc5-ea34-df10-4176-d8cf40b623a0",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Karl Freund",
+          "rawName" : "The Mummy",
+          "runtimeMinutes" : 73,
+          "year" : "1932"
         }
       ]
     },
@@ -609,24 +603,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-19T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Ernst Lubitsch",
       "feedRuntimeHint" : 97,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nBy night, Alfred and Klara are pen pals who have never met but who are deeply devoted to each other. By day, Alfred and Klara are co-workers who, just as deeply, dislike each other in THE SHOP AROUND THE CORNER. Jimmy Stewart stars with Margaret Sullivan as Alfred and Klara in this classic romance directed by the great Ernst Lubitsch. This day and night, hate and love relationship cannot continue … but will it be loving or loathing when Alfred and Klara discover the identities of their cherished pen pals?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -643,6 +619,24 @@
           "rawName" : "The Greg Proops Film Club Presents THE SHOP AROUND THE CORNER",
           "runtimeMinutes" : 97,
           "year" : "1940"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-19T03:00:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
         }
       ]
     },
@@ -687,6 +681,39 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-19T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4444?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "The Devils in 4K",
+      "start" : "2026-12-19T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-devils-01a19e3b-33ff-e726-7ce6-394e7c146b51",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils in 4K",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Morton DaCosta",
       "feedRuntimeHint" : 143,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*The beloved American Cinematheque holiday tradition returns!*\n\nRosalind Russell stars as the jet-setting, Park Avenue socialite who suddenly becomes guardian to her young nephew. Free-spirited Auntie Mame takes the boy on irreverent escapades through the bohemian 1920s, the ravages of the Great Depression, the tribulations of her many loves and her plea for social justice.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -707,11 +734,9 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-19T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4444?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "rawTitle" : "A Christmas Carol",
+      "start" : "2026-12-19T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4424?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "venueID" : "vista",
       "videoFormats" : [
 
@@ -733,18 +758,6 @@
         {
           "rawName" : "The Tubi 500"
         }
-      ]
-    },
-    {
-      "rawTitle" : "A Christmas Carol",
-      "start" : "2026-12-19T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4424?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -902,36 +915,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "William Greaves",
-      "feedRuntimeHint" : 41,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**“The First World Festival of Negro Arts,” 1966, Dir. William Greaves, 41 Min, Janus, USA**\n\nHosted by a newly independent Senegal and overseen by its first president, Léopold Sédar Senghor, throughout April 1966, the First World Festival of Negro Arts showcased dance, music, theater, film and literature from dozens of nations in a historic gathering that encompassed over two thousand attendees, including Langston Hughes, Duke Ellington, Wole Soyinka and Aimé Césaire, among other notable artists and dignitaries. Spotlighting performances from Ethiopia, Trinidad, Chad, Nigeria and several other African and American countries, director William Greaves employs poetic voice-over narration to reflect on the festival’s celebration of Pan-African identity as well as the role that creativity can play in fostering global connection. New 4K restoration by IndieCollect.\n\nFORMAT: DCP\n\n**“Wealth of a Nation,” 1964, Dir. William Greaves, 22 Min, Janus, USA**\n\nCommissioned by the United States Information Agency to produce a documentary on freedom of speech, director William Greaves profiled several artists—including avant-garde sculptor Lee Bontecou, free-jazz trumpeter Bill Dixon and futurist architect William Katavolos—to explore how audacious self-expression can move a society toward higher ideals. Even in this short industrial-film format, Greaves draws on virtuoso camera work and lyrical montage to communicate a signature theme: the deeply reciprocal relationship between creative individuals and their communities. New 4K restoration by IndieCollect.\n\nFORMAT: DCP\n\n**“Booker T. Washington: The Life and the Legacy,” 1985, Dir. William Greaves, 32 Min, Janus, USA**\n\nInfusing fiction with elements of documentary, William Greaves’s short biopic of legendary African American activist Booker T. Washington focuses on how his leadership of the Tuskegee Institute—which equally emphasized practical labor skills and classroom learning—influenced educational philosophy and practice throughout the United States. Screenwriter Lou Potter sets the action during the lifetime of Washington (Maurice Woods), but a modern-day narrator (Gil Noble) interviews the historical personages—and frequently challenges their answers. This experimental format highlights the still-contentious nature of Washington’s political stances, especially his accommodationist strategy for Black integration within the racially hostile South.\n\nFORMAT: DCP",
-      "rawTitle" : "William Greaves Documentary Shorts Program",
-      "start" : "2026-12-19T21:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/william-greaves-documentary-shorts-program-12-19-2026",
-      "venueID" : "losfeliz",
+      "feedDirectorHint" : "Anthony Stacchi, Graham Annable",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "The Boxtrolls",
+      "start" : "2026-12-19T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-boxtrolls-01a19d8e-05ab-23b8-e876-62382621a861",
+      "venueID" : "academy",
       "videoFormats" : [
-        "DCP",
-        "DCP",
-        "DCP"
+
       ],
       "works" : [
         {
-          "director" : "William Greaves",
-          "rawName" : "“The First World Festival of Negro Arts,”",
-          "runtimeMinutes" : 41,
-          "year" : "1966"
-        },
-        {
-          "director" : "William Greaves",
-          "rawName" : "“Wealth of a Nation,”",
-          "runtimeMinutes" : 22,
-          "year" : "1964"
-        },
-        {
-          "director" : "William Greaves",
-          "rawName" : "“Booker T. Washington: The Life and the Legacy,”",
-          "runtimeMinutes" : 32,
-          "year" : "1985"
+          "director" : "Anthony Stacchi, Graham Annable",
+          "rawName" : "The Boxtrolls",
+          "runtimeMinutes" : 96,
+          "year" : "2014"
         }
       ]
     },
@@ -976,6 +974,40 @@
       ]
     },
     {
+      "feedDirectorHint" : "William Greaves",
+      "feedRuntimeHint" : 41,
+      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**“The First World Festival of Negro Arts,” 1966, Dir. William Greaves, 41 Min, Janus, USA**\n\nHosted by a newly independent Senegal and overseen by its first president, Léopold Sédar Senghor, throughout April 1966, the First World Festival of Negro Arts showcased dance, music, theater, film and literature from dozens of nations in a historic gathering that encompassed over two thousand attendees, including Langston Hughes, Duke Ellington, Wole Soyinka and Aimé Césaire, among other notable artists and dignitaries. Spotlighting performances from Ethiopia, Trinidad, Chad, Nigeria and several other African and American countries, director William Greaves employs poetic voice-over narration to reflect on the festival’s celebration of Pan-African identity as well as the role that creativity can play in fostering global connection. New 4K restoration by IndieCollect.\n\nFORMAT: DCP\n\n**“Wealth of a Nation,” 1964, Dir. William Greaves, 22 Min, Janus, USA**\n\nCommissioned by the United States Information Agency to produce a documentary on freedom of speech, director William Greaves profiled several artists—including avant-garde sculptor Lee Bontecou, free-jazz trumpeter Bill Dixon and futurist architect William Katavolos—to explore how audacious self-expression can move a society toward higher ideals. Even in this short industrial-film format, Greaves draws on virtuoso camera work and lyrical montage to communicate a signature theme: the deeply reciprocal relationship between creative individuals and their communities. New 4K restoration by IndieCollect.\n\nFORMAT: DCP\n\n**“Booker T. Washington: The Life and the Legacy,” 1985, Dir. William Greaves, 32 Min, Janus, USA**\n\nInfusing fiction with elements of documentary, William Greaves’s short biopic of legendary African American activist Booker T. Washington focuses on how his leadership of the Tuskegee Institute—which equally emphasized practical labor skills and classroom learning—influenced educational philosophy and practice throughout the United States. Screenwriter Lou Potter sets the action during the lifetime of Washington (Maurice Woods), but a modern-day narrator (Gil Noble) interviews the historical personages—and frequently challenges their answers. This experimental format highlights the still-contentious nature of Washington’s political stances, especially his accommodationist strategy for Black integration within the racially hostile South.\n\nFORMAT: DCP",
+      "rawTitle" : "William Greaves Documentary Shorts Program",
+      "start" : "2026-12-19T21:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/william-greaves-documentary-shorts-program-12-19-2026",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP",
+        "DCP",
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "William Greaves",
+          "rawName" : "“The First World Festival of Negro Arts,”",
+          "runtimeMinutes" : 41,
+          "year" : "1966"
+        },
+        {
+          "director" : "William Greaves",
+          "rawName" : "“Wealth of a Nation,”",
+          "runtimeMinutes" : 22,
+          "year" : "1964"
+        },
+        {
+          "director" : "William Greaves",
+          "rawName" : "“Booker T. Washington: The Life and the Legacy,”",
+          "runtimeMinutes" : 32,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Takashi Yamazaki",
       "feedRuntimeHint" : 135,
       "rawDescription" : "**Screenwriter**: Takashi Yamazaki\n\n**Producers**: Minami Ichikawa,  Taichi Ueda\n\nThe King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
@@ -1011,6 +1043,25 @@
           "rawName" : "The Muppet Christmas Carol",
           "runtimeMinutes" : 86,
           "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paula Delsol",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "La Dérive (The Drift) in 4K",
+      "start" : "2026-12-19T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/la-derive-the-drift-01a19e31-c2e6-e0bb-6c57-14284f3ee348",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paula Delsol",
+          "rawName" : "La Dérive (The Drift) in 4K",
+          "runtimeMinutes" : 83,
+          "year" : "1964"
         }
       ]
     },
@@ -1069,26 +1120,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Brian Henson",
-      "feedRuntimeHint" : 85,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nThe Muppets’ rendition of Charles Dickens’ classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge’s eyes — and his heart — to the true meaning of Christmas.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Disney\n\nCOUNTRY: USA",
-      "rawTitle" : "THE MUPPET CHRISTMAS CAROL",
-      "start" : "2026-12-20T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-muppet-christmas-carol-12-19-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Brian Henson",
-          "rawName" : "THE MUPPET CHRISTMAS CAROL",
-          "runtimeMinutes" : 85,
-          "year" : "1992"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 131,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
@@ -1105,6 +1136,26 @@
           "rawName" : "IT'S A WONDERFUL LIFE",
           "runtimeMinutes" : 131,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian Henson",
+      "feedRuntimeHint" : 85,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nThe Muppets’ rendition of Charles Dickens’ classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge’s eyes — and his heart — to the true meaning of Christmas.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Disney\n\nCOUNTRY: USA",
+      "rawTitle" : "THE MUPPET CHRISTMAS CAROL",
+      "start" : "2026-12-20T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-muppet-christmas-carol-12-19-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Brian Henson",
+          "rawName" : "THE MUPPET CHRISTMAS CAROL",
+          "runtimeMinutes" : 85,
+          "year" : "1992"
         }
       ]
     },
@@ -1149,22 +1200,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "François Ozon",
-      "feedRuntimeHint" : 111,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French with English subtitles.*\n\nAcademy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous… One of them is guilty. Which one is it?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: France",
-      "rawTitle" : "8 WOMEN",
+      "feedDirectorHint" : "Jonathan Demme",
+      "feedRuntimeHint" : 104,
+      "rawDescription" : "**Screenwriters**: Barry Strugatz,  Mark R. Burns\n\n**Producers**: Edward Saxon,  Kenneth Utt\n\nMichelle Pfeiffer is at her absolutely most charming in this magnificent mash up of comedy and crime story from the great Jonathan Demme. Angela de Marco is fed up with her gangster husband&#8217;s line of work and wants no part of the crime world. When her husband is killed for having an affair with the mistress of mob boss Tony &#8220;The Tiger&#8221; Russo, Angela and her son depart for New York City to make a fresh start. Unfortunately, Tony has set his sights upon Angela &#8212; and so has an undercover FBI agent looking to use her to bust Tony. With a dynamite cast, iconic 80s fashion, and Demme&#8217;s delightful direction, you will never have more fun with the mafia than in this utter blast on the big screen!\n\n**Picks from the Video Store**\n\nTake home more Jonathan Demme classics and deep cuts tonight from his director&#8217;s section!\n\n*Crazy Mama, Swimming to Cambodia, Something Wild*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Married to the Mob",
       "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/8-women-12-19-2026",
-      "venueID" : "losfeliz",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918303",
+      "venueID" : "vidiots",
       "videoFormats" : [
-        "35mm"
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "François Ozon",
-          "rawName" : "8 WOMEN",
-          "runtimeMinutes" : 111,
-          "year" : "2002"
+          "director" : "Jonathan Demme",
+          "rawName" : "Married to the Mob",
+          "runtimeMinutes" : 104,
+          "year" : "1988"
         }
       ]
     },
@@ -1187,36 +1238,23 @@
       ]
     },
     {
-      "feedDirectorHint" : "Jonathan Demme",
-      "feedRuntimeHint" : 104,
-      "rawDescription" : "**Screenwriters**: Barry Strugatz,  Mark R. Burns\n\n**Producers**: Edward Saxon,  Kenneth Utt\n\nMichelle Pfeiffer is at her absolutely most charming in this magnificent mash up of comedy and crime story from the great Jonathan Demme. Angela de Marco is fed up with her gangster husband&#8217;s line of work and wants no part of the crime world. When her husband is killed for having an affair with the mistress of mob boss Tony &#8220;The Tiger&#8221; Russo, Angela and her son depart for New York City to make a fresh start. Unfortunately, Tony has set his sights upon Angela &#8212; and so has an undercover FBI agent looking to use her to bust Tony. With a dynamite cast, iconic 80s fashion, and Demme&#8217;s delightful direction, you will never have more fun with the mafia than in this utter blast on the big screen!\n\n**Picks from the Video Store**\n\nTake home more Jonathan Demme classics and deep cuts tonight from his director&#8217;s section!\n\n*Crazy Mama, Swimming to Cambodia, Something Wild*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Married to the Mob",
+      "feedDirectorHint" : "François Ozon",
+      "feedRuntimeHint" : 111,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French with English subtitles.*\n\nAcademy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous… One of them is guilty. Which one is it?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: France",
+      "rawTitle" : "8 WOMEN",
       "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918303",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/8-women-12-19-2026",
+      "venueID" : "losfeliz",
       "videoFormats" : [
-        "Digital"
+        "35mm"
       ],
       "works" : [
         {
-          "director" : "Jonathan Demme",
-          "rawName" : "Married to the Mob",
-          "runtimeMinutes" : 104,
-          "year" : "1988"
+          "director" : "François Ozon",
+          "rawName" : "8 WOMEN",
+          "runtimeMinutes" : 111,
+          "year" : "2002"
         }
-      ]
-    },
-    {
-      "rawDescription" : "Guy Maddin’s early masterpiece of mountain melodrama and madness — restored in beautiful 4K!",
-      "rawTitle" : "Guy Maddin's CAREFUL (1992)  — New Restoration of the Alpine Oddity!",
-      "start" : "2026-12-20T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/guy-maddins-careful-1992-new-restoration-of-the-alpine-oddity-tickets-2005498263292",
-      "venueID" : "prs",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -1226,6 +1264,19 @@
       "start" : "2026-12-20T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4455?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
       "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawDescription" : "Guy Maddin’s early masterpiece of mountain melodrama and madness — restored in beautiful 4K!",
+      "rawTitle" : "Guy Maddin's CAREFUL (1992)  — New Restoration of the Alpine Oddity!",
+      "start" : "2026-12-20T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/guy-maddins-careful-1992-new-restoration-of-the-alpine-oddity-tickets-2005498263292",
+      "venueID" : "prs",
       "videoFormats" : [
 
       ],
@@ -1278,6 +1329,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Pradip Krishen",
+      "feedRuntimeHint" : 112,
+      "rawTitle" : "In Which Annie Gives It Those Ones in 4K",
+      "start" : "2026-12-20T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/in-which-annie-gives-it-those-ones-01a19e37-2a33-c044-8ecd-248373249c32",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Pradip Krishen",
+          "rawName" : "In Which Annie Gives It Those Ones in 4K",
+          "runtimeMinutes" : 112,
+          "year" : "1989"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Stanley Kubrick",
       "feedRuntimeHint" : 159,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nStanley Kubrick’s daring last film is a bracing psychosexual journey, a riveting suspense tale and a career milestone for stars Tom Cruise and Nicole Kidman. At a Christmas party hosted by wealthy, unconventional Victor Ziegler, provocative advances and innocent flirtations arouse suspicion as high-society physician Dr. William Harford and his sexy wife, Alice watch each other from a distance. Alone later, this seemingly perfect couple confront their intimate sexual fantasies — which don’t include each other. Caught between reality and illusion, jealousy and obsession, William struggles with his inner urges. Will he act on his erotic fantasies or keep them hidden deep inside? Sometimes a man can see more clearly with his EYES WIDE SHUT.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -1298,18 +1368,6 @@
       ]
     },
     {
-      "rawTitle" : "Ghost Story",
-      "start" : "2026-12-20T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4399?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Edgar Wright",
       "feedRuntimeHint" : 113,
       "rawDescription" : "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most troublesome baggage of all: an army of ex-boyfriends who will stop at nothing to eliminate him from her list of suitors.",
@@ -1327,6 +1385,18 @@
           "runtimeMinutes" : 113,
           "year" : "2010"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Ghost Story",
+      "start" : "2026-12-20T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4399?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1457,22 +1527,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Ingmar Bergman",
-      "feedRuntimeHint" : 109,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter fifteen films that received mostly local acclaim, the 1955 comedy SMILES OF A SUMMER NIGHT at last ushered in an international audience for Ingmar Bergman. In turn-of-the-century Sweden, four men and four women attempt to navigate the laws of attraction. During a weekend in the country, the women collude to force the men’s hands in matters of the heart, exposing their pretensions and insecurities along the way. Chock-full of flirtatious propositions and sharp witticisms delivered by such Swedish screen legends as Gunnar Björnstrand and Harriet Andersson, SMILES OF A SUMMER NIGHT is one of cinema’s great erotic comedies.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: Sweden",
-      "rawTitle" : "Yaniv Raz Presents SMILES OF A SUMMER NIGHT",
+      "feedDirectorHint" : "Takashi Yamazaki",
+      "feedRuntimeHint" : 135,
+      "rawDescription" : "**Screenwriter**: Takashi Yamazaki\n\n**Producers**: Minami Ichikawa,  Taichi Ueda\n\nThe King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
+      "rawTitle" : "Godzilla Minus Zero",
       "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/yaniv-raz-presents-smiles-of-a-summer-night-12-20-2026",
-      "venueID" : "losfeliz",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5043946",
+      "venueID" : "vidiots",
       "videoFormats" : [
-        "35mm"
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "Ingmar Bergman",
-          "rawName" : "Yaniv Raz Presents SMILES OF A SUMMER NIGHT",
-          "runtimeMinutes" : 109,
-          "year" : "1955"
+          "director" : "Takashi Yamazaki",
+          "rawName" : "Godzilla Minus Zero",
+          "runtimeMinutes" : 135,
+          "year" : "2026"
         }
       ]
     },
@@ -1497,22 +1567,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Takashi Yamazaki",
-      "feedRuntimeHint" : 135,
-      "rawDescription" : "**Screenwriter**: Takashi Yamazaki\n\n**Producers**: Minami Ichikawa,  Taichi Ueda\n\nThe King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
-      "rawTitle" : "Godzilla Minus Zero",
+      "feedDirectorHint" : "Ingmar Bergman",
+      "feedRuntimeHint" : 109,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter fifteen films that received mostly local acclaim, the 1955 comedy SMILES OF A SUMMER NIGHT at last ushered in an international audience for Ingmar Bergman. In turn-of-the-century Sweden, four men and four women attempt to navigate the laws of attraction. During a weekend in the country, the women collude to force the men’s hands in matters of the heart, exposing their pretensions and insecurities along the way. Chock-full of flirtatious propositions and sharp witticisms delivered by such Swedish screen legends as Gunnar Björnstrand and Harriet Andersson, SMILES OF A SUMMER NIGHT is one of cinema’s great erotic comedies.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: Sweden",
+      "rawTitle" : "Yaniv Raz Presents SMILES OF A SUMMER NIGHT",
       "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5043946",
-      "venueID" : "vidiots",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/yaniv-raz-presents-smiles-of-a-summer-night-12-20-2026",
+      "venueID" : "losfeliz",
       "videoFormats" : [
-        "Digital"
+        "35mm"
       ],
       "works" : [
         {
-          "director" : "Takashi Yamazaki",
-          "rawName" : "Godzilla Minus Zero",
-          "runtimeMinutes" : 135,
-          "year" : "2026"
+          "director" : "Ingmar Bergman",
+          "rawName" : "Yaniv Raz Presents SMILES OF A SUMMER NIGHT",
+          "runtimeMinutes" : 109,
+          "year" : "1955"
         }
       ]
     },
@@ -1536,6 +1606,39 @@
       ]
     },
     {
+      "feedDirectorHint" : "William Friedkin",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "The Exorcist in 35mm",
+      "start" : "2026-12-20T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-exorcist-01a19e01-90a6-4562-fb34-b79f8dbda80b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "William Friedkin",
+          "rawName" : "The Exorcist in 35mm",
+          "runtimeMinutes" : 122,
+          "year" : "1973"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-20T22:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4454?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 131,
       "rawDescription" : "1947 • Frank Capra’s most beloved film did not become a holiday institution overnight, which makes its long afterlife all the more satisfying. James Stewart gives one of his richest performances, and the supporting cast makes the town of Bedford Falls feel like home. • Show begins with music on the Mighty Wurlitzer and an old fashioned sing-along.",
@@ -1553,20 +1656,6 @@
           "runtimeMinutes" : 131,
           "year" : "1946"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-20T22:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4454?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -1708,17 +1797,23 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "feedDirectorHint" : "Todd Haynes",
+      "feedRuntimeHint" : 118,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nTwo very different women fall in love in 1950s New York in this striking adaptation of Patricia Highsmith’s “The Price of Salt.” As a woman stuck in a loveless marriage and a young department store clerk, Cate Blanchett and Rooney Mara vanish into their respective roles with an intriguing balance of desire and caution.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Lionsgate\n\nCOUNTRY: UK\/USA",
+      "rawTitle" : "CAROL",
       "start" : "2026-12-21T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4456?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/carol-12-20-2026",
+      "venueID" : "losfeliz",
       "videoFormats" : [
-
+        "DCP"
       ],
       "works" : [
-
+        {
+          "director" : "Todd Haynes",
+          "rawName" : "CAROL",
+          "runtimeMinutes" : 118,
+          "year" : "2015"
+        }
       ]
     },
     {
@@ -1740,26 +1835,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Todd Haynes",
-      "feedRuntimeHint" : 118,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nTwo very different women fall in love in 1950s New York in this striking adaptation of Patricia Highsmith’s “The Price of Salt.” As a woman stuck in a loveless marriage and a young department store clerk, Cate Blanchett and Rooney Mara vanish into their respective roles with an intriguing balance of desire and caution.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Lionsgate\n\nCOUNTRY: UK\/USA",
-      "rawTitle" : "CAROL",
-      "start" : "2026-12-21T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/carol-12-20-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Todd Haynes",
-          "rawName" : "CAROL",
-          "runtimeMinutes" : 118,
-          "year" : "2015"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 131,
       "rawDescription" : "1947 • Frank Capra’s most beloved film did not become a holiday institution overnight, which makes its long afterlife all the more satisfying. James Stewart gives one of his richest performances, and the supporting cast makes the town of Bedford Falls feel like home. • Show begins with music on the Mighty Wurlitzer and an old fashioned sing-along.",
@@ -1776,6 +1851,39 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 131,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-21T03:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4456?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Cecil B. DeMille",
+      "feedRuntimeHint" : 124,
+      "rawTitle" : "Roadshow Version of The Sign of the Cross in 4K",
+      "start" : "2026-12-21T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/roadshow-version-of-the-sign-of-the-cross-01a19e37-d85f-477a-5eef-d8d92d860f85",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Cecil B. DeMille",
+          "rawName" : "Roadshow Version of The Sign of the Cross in 4K",
+          "runtimeMinutes" : 124,
+          "year" : "1932"
         }
       ]
     },
@@ -1840,6 +1948,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 159,
+      "rawDescription" : "Very few films are as shrouded in mystery and conspiracy as *Eyes Wide Shut*, Stanley Kubrick’s last film, having died just months before its release. \n\nAn erotic psychological thriller\/mystery starring real-life (at the time) married couple Tom Cruise and Nicole Kidman as Dr. Bill and Alice Harford, married Manhattan yuppies raising a young daughter. After Alice admits to recurring sexual fantasies about a stranger she made eye-contact with on vacation years ago, an emasculated Bill becomes obsessed with having an extramarital sexual encounter. He embarks on an all-night odyssey that leads him to a highly exclusive masked orgy for the super-wealthy, and quickly discovers that he is in over his head. \n\nBizarre. Decadent. Debaucherous. Ritualistic…all bathed in the hazy dreamlike glow of Christmas lights and red velvet.",
+      "rawTitle" : "Eyes Wide Shut",
+      "start" : "2026-12-21T04:00:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472168",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "Eyes Wide Shut",
+          "runtimeMinutes" : 159,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "John A. Russo",
       "feedRuntimeHint" : 83,
       "rawDescription" : "Is *Black Christmas* not getting you there anymore? *Silent Night Deadly Night* not doing the job these days? For those of us who love Christmas horror films, year after year we find ourselves huffing the bag for another fix of cinematic candy co-cane. But the first step is admitting you have a problem, and this year you don’t have to suffer alone! Tis’ the season to be sleazy, and oh boy do we have a stocking stuffer for you! *Santa Claws* is an eerily bleak no-budget slasher that asks the question: what if a Christmas movie involved long scenes of nude modeling? Join writers and filmmakers Sarah Fensom and Chris Shields for a night of yuletide debauchery and christian devotion (okay, maybe just the first one), as they present this holiday horror curiosity from *Night of the Living Dead* co-writer and Pennsylvania independent film legend, John Russo.\n\n## SYNOPSIS:\n\nA young man finds his divorced mother having sex with a man in a Santa Claus hat and shoots them both dead. Years later, now thinking he is Santa Claus, the man develops an obsession with an erotic horror film star named Raven and begins stalking her. (Terror Vision)\n\n**dir. John A. Russo, 1996**\n*United States, digital projection*\n83 min\n\n**SUNDAY, 12\/20 · 7:30 DOORS · 8:00 SCREENING**\n\nHosted by filmmakers and writers Chris Shields & Sarah Fensom.\n\n## $10 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
@@ -1860,22 +1988,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "Stanley Kubrick",
-      "feedRuntimeHint" : 159,
-      "rawDescription" : "Very few films are as shrouded in mystery and conspiracy as *Eyes Wide Shut*, Stanley Kubrick’s last film, having died just months before its release. \n\nAn erotic psychological thriller\/mystery starring real-life (at the time) married couple Tom Cruise and Nicole Kidman as Dr. Bill and Alice Harford, married Manhattan yuppies raising a young daughter. After Alice admits to recurring sexual fantasies about a stranger she made eye-contact with on vacation years ago, an emasculated Bill becomes obsessed with having an extramarital sexual encounter. He embarks on an all-night odyssey that leads him to a highly exclusive masked orgy for the super-wealthy, and quickly discovers that he is in over his head. \n\nBizarre. Decadent. Debaucherous. Ritualistic…all bathed in the hazy dreamlike glow of Christmas lights and red velvet.",
-      "rawTitle" : "Eyes Wide Shut",
-      "start" : "2026-12-21T04:00:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472168",
-      "venueID" : "braindead",
+      "feedDirectorHint" : "Rupert Julian",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "The Phantom of the Opera",
+      "start" : "2026-12-21T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-phantom-of-the-opera-01a19dc6-8a20-6678-c047-80ad446b82c0",
+      "venueID" : "academy",
       "videoFormats" : [
-        "DCP"
+
       ],
       "works" : [
         {
-          "director" : "Stanley Kubrick",
-          "rawName" : "Eyes Wide Shut",
-          "runtimeMinutes" : 159,
-          "year" : "1999"
+          "director" : "Rupert Julian",
+          "rawName" : "The Phantom of the Opera",
+          "runtimeMinutes" : 92,
+          "year" : "1925"
         }
       ]
     },
@@ -1974,6 +2101,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-22T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-21-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Norman Jewison",
       "feedRuntimeHint" : 102,
       "rawDescription" : "**Screenwriter**: John Patrick Shanley\n\n**Producers**: Norman Jewison, Patrick J. Palmer\n\nGet ready to Cher the love! The incomparable Goddess Cher and the one-and-only Nicolas Cage star in this uproarious romantic comedy. No sooner does Italian-American widow Loretta accept a marriage proposal from her doltish boyfriend, Johnny, than she finds herself falling for his younger brother, Ronny. She tries to resist, but Ronny lost his hand in an accident he blames on his brother, and has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls deeper in love, she comes to learn that she&#8217;s not the only one in her family with a secret romance. Make sure you *Snap Out of It* and don&#8217;t miss this iconic romance!\n\n**Picks from the Video Store**\n\nWant more Cher to love? Take home these rarities from the Diva herself!\n\n*Silkwood, The Sonny & Cher Christmas Specials, Burlesque*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
@@ -1994,6 +2139,40 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hayao Miyazaki",
+      "feedRuntimeHint" : 86,
+      "rawDescription" : "All aboard the Cat Bus on which Miyazaki and Studio Ghibli’s reputation rides. From the legendary animation studio behind classics SPIRITED AWAY and PRINCESS MONONOKE comes the tale of two sisters who go on magical adventures with their friendly neighbor — a corpulent forest spirit with a heart of gold. One of the most beloved anime of all time, favored by film lovers of all ages.\n\n*In Japanese with English subtitles. *",
+      "rawTitle" : "My Neighbor Totoro",
+      "start" : "2026-12-22T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472178",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Hayao Miyazaki",
+          "rawName" : "My Neighbor Totoro",
+          "runtimeMinutes" : 86,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "Pelechian Project",
+      "start" : "2026-12-22T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/pelechian-project-01a19e38-77ab-5fc2-ce4f-6bc28b32b666",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Pelechian Project"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -2005,24 +2184,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-22T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-21-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
       ]
     },
     {
@@ -2042,26 +2203,6 @@
           "rawName" : "IT'S A WONDERFUL LIFE",
           "runtimeMinutes" : 131,
           "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Hayao Miyazaki",
-      "feedRuntimeHint" : 86,
-      "rawDescription" : "All aboard the Cat Bus on which Miyazaki and Studio Ghibli’s reputation rides. From the legendary animation studio behind classics SPIRITED AWAY and PRINCESS MONONOKE comes the tale of two sisters who go on magical adventures with their friendly neighbor — a corpulent forest spirit with a heart of gold. One of the most beloved anime of all time, favored by film lovers of all ages.\n\n*In Japanese with English subtitles. *",
-      "rawTitle" : "My Neighbor Totoro",
-      "start" : "2026-12-22T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472178",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Hayao Miyazaki",
-          "rawName" : "My Neighbor Totoro",
-          "runtimeMinutes" : 86,
-          "year" : "1988"
         }
       ]
     },
@@ -2232,20 +2373,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "feedDirectorHint" : "Sean Baker",
+      "feedRuntimeHint" : 87,
+      "rawDescription" : "Nearly a decade before winning 4 Academy Awards for “Anora”, Sean Baker was lighting the Sundance film festival on fire with *Tangerine,* a true micro-budget “indie” famously filmed on an Iphone 5S. It’s Christmas Eve at a Donut Shop in Hollywood, and fresh-out-of-jail Transgender Sex Worker Sin-Dee is meeting up with best friend Alexandra, a fellow working girl, who proceeds to drop a bomb on her: Sin-Dee’s boyfriend and pimp, Chester, is cheating on her. The two set-off to find him, traversing through an electric landscape of seedy motels and Santa Monica Boulevard street scenes that make this a true Los Angeles movie. A punchy, raucous buddy comedy with a massive heart, with an ending shot that will make you want to call your own best friend.",
+      "rawTitle" : "Tangerine",
       "start" : "2026-12-23T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-22-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472198",
+      "venueID" : "braindead",
       "videoFormats" : [
-        "35mm"
+        "DCP"
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
+          "director" : "Sean Baker",
+          "rawName" : "Tangerine",
+          "runtimeMinutes" : 87,
+          "year" : "2015"
         }
       ]
     },
@@ -2270,26 +2413,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Sean Baker",
-      "feedRuntimeHint" : 87,
-      "rawDescription" : "Nearly a decade before winning 4 Academy Awards for “Anora”, Sean Baker was lighting the Sundance film festival on fire with *Tangerine,* a true micro-budget “indie” famously filmed on an Iphone 5S. It’s Christmas Eve at a Donut Shop in Hollywood, and fresh-out-of-jail Transgender Sex Worker Sin-Dee is meeting up with best friend Alexandra, a fellow working girl, who proceeds to drop a bomb on her: Sin-Dee’s boyfriend and pimp, Chester, is cheating on her. The two set-off to find him, traversing through an electric landscape of seedy motels and Santa Monica Boulevard street scenes that make this a true Los Angeles movie. A punchy, raucous buddy comedy with a massive heart, with an ending shot that will make you want to call your own best friend.",
-      "rawTitle" : "Tangerine",
-      "start" : "2026-12-23T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472198",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Sean Baker",
-          "rawName" : "Tangerine",
-          "runtimeMinutes" : 87,
-          "year" : "2015"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -2301,6 +2424,24 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-22-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
       ]
     },
     {
@@ -2333,6 +2474,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rupert Julian",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "The Phantom of the Opera",
+      "start" : "2026-12-23T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-phantom-of-the-opera-01a19dc6-fa53-cd87-8621-6198176d5fab",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rupert Julian",
+          "rawName" : "The Phantom of the Opera",
+          "runtimeMinutes" : 92,
+          "year" : "1925"
+        }
       ]
     },
     {
@@ -2390,26 +2550,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Sean Baker",
-      "feedRuntimeHint" : 88,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nFamously shot on iPhones with prototype anamorphic lenses, this decidedly modern holiday tale bursts off the screen with energy and style, defying expectations at every turn. It’s Christmas Eve in Tinseltown and Sin-Dee (Kitana Kiki Rodriguez) is back on the block. Upon hearing that her pimp boyfriend (James Ransone) hasn’t been faithful during the 28 days she was locked up, the sex worker and her best friend, Alexandra (Mya Taylor), embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing with their own repercussions of infidelity.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Magnolia Pictures\n\nCOUNTRY: USA",
-      "rawTitle" : "TANGERINE",
-      "start" : "2026-12-24T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/tangerine-12-23-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Sean Baker",
-          "rawName" : "TANGERINE",
-          "runtimeMinutes" : 88,
-          "year" : "2015"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Takashi Yamazaki",
       "feedRuntimeHint" : 135,
       "rawDescription" : "**Screenwriter**: Takashi Yamazaki\n\n**Producers**: Minami Ichikawa,  Taichi Ueda\n\nThe King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
@@ -2426,6 +2566,26 @@
           "rawName" : "Godzilla Minus Zero",
           "runtimeMinutes" : 135,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sean Baker",
+      "feedRuntimeHint" : 88,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nFamously shot on iPhones with prototype anamorphic lenses, this decidedly modern holiday tale bursts off the screen with energy and style, defying expectations at every turn. It’s Christmas Eve in Tinseltown and Sin-Dee (Kitana Kiki Rodriguez) is back on the block. Upon hearing that her pimp boyfriend (James Ransone) hasn’t been faithful during the 28 days she was locked up, the sex worker and her best friend, Alexandra (Mya Taylor), embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing with their own repercussions of infidelity.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Magnolia Pictures\n\nCOUNTRY: USA",
+      "rawTitle" : "TANGERINE",
+      "start" : "2026-12-24T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/tangerine-12-23-2026",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Sean Baker",
+          "rawName" : "TANGERINE",
+          "runtimeMinutes" : 88,
+          "year" : "2015"
         }
       ]
     },
@@ -2447,40 +2607,6 @@
           "runtimeMinutes" : 131,
           "year" : "1946"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jon Favreau",
-      "feedRuntimeHint" : 97,
-      "rawDescription" : "When young Buddy falls into Santa&#8217;s gift sack on Christmas Eve, he&#8217;s transported back to the North Pole and raised as a toy-making elf by Santa&#8217;s helpers. But as he grows into adulthood, he can&#8217;t shake the nagging feeling that he doesn&#8217;t belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
-      "rawTitle" : "Elf",
-      "start" : "2026-12-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472199",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Jon Favreau",
-          "rawName" : "Elf",
-          "runtimeMinutes" : 97,
-          "year" : "2003"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4447?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -2518,6 +2644,40 @@
           "rawName" : "Female Trouble on 35mm",
           "runtimeMinutes" : 98,
           "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4447?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jon Favreau",
+      "feedRuntimeHint" : 97,
+      "rawDescription" : "When young Buddy falls into Santa&#8217;s gift sack on Christmas Eve, he&#8217;s transported back to the North Pole and raised as a toy-making elf by Santa&#8217;s helpers. But as he grows into adulthood, he can&#8217;t shake the nagging feeling that he doesn&#8217;t belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+      "rawTitle" : "Elf",
+      "start" : "2026-12-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472199",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Jon Favreau",
+          "rawName" : "Elf",
+          "runtimeMinutes" : 97,
+          "year" : "2003"
         }
       ]
     },
@@ -2601,6 +2761,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Rupert Julian",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "The Phantom of the Opera",
+      "start" : "2026-12-24T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-phantom-of-the-opera-01a19dc7-8b07-7267-4c98-34d50dfb4af1",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rupert Julian",
+          "rawName" : "The Phantom of the Opera",
+          "runtimeMinutes" : 92,
+          "year" : "1925"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -2675,6 +2854,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-25T03:00:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-24-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tim Burton",
       "feedRuntimeHint" : 126,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen a corrupt businessman and the grotesque Penguin plot to take control of Gotham City, only Batman can stop them, while the Catwoman has her own agenda.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -2697,19 +2894,15 @@
     {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-25T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-24-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-25T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4448?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "35mm"
+
       ],
       "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
+
       ]
     },
     {
@@ -2730,20 +2923,6 @@
           "runtimeMinutes" : 97,
           "year" : "2003"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-25T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4448?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -2873,6 +3052,24 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-26T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-25-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Pedro Almodóvar",
       "feedRuntimeHint" : 111,
       "rawDescription" : "**Screenwriter**: Pedro Almodóvar\n\n**Producer**: Agustín Almodóvar\n\nMay your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories. \n\nBitter* Christmas *tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl&#8217;s alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can&#8217;t help but also look at the people who make up his most intimate universe: his partner and his assistant. \n\nWith a color palette that rivals his films from the 1980s, and all the melodrama, humor, meta fiction, and a masterful sweep of interconnected stories and stories within stories, *Bitter Christmas* is a true cinematic gift from one of the greatest to ever do it!",
@@ -2889,24 +3086,6 @@
           "rawName" : "Bitter Christmas",
           "runtimeMinutes" : 111,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-26T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-25-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
         }
       ]
     },
@@ -2945,6 +3124,24 @@
       ]
     },
     {
+      "feedRuntimeHint" : 70,
+      "rawDescription" : "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! *CatVideoFest* is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. *CatVideoFest* is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.\n\nTo support our feline friends, we are highlighting the work of [Tail Town Cat Cafe](https:\/\/www.tailtowncats.com\/), who house adoption-ready cats from [Kitten Rescue of Los Angeles](https:\/\/kittenrescue.org\/) and help to find them amazing families and homes. To support their mission, please visit their website or their wish list by clicking [here](https:\/\/www.amazon.com\/hz\/wishlist\/ls\/1SG1NXK67DON1\/ref=hz_ls_biz_ex) or [here](https:\/\/www.chewy.com\/g\/tail-town-cats_b122796640).\n\n**Picks from the Video Store**\n\nWe&#8217;ve got more non-streaming kitties for your viewing pleasure on glorious physical media!\n\n*Standard of Perfection: Show Cats, Cat Dancers, Cat Soup*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "CatVideoFest 2026",
+      "start" : "2026-12-26T21:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044012",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "rawName" : "CatVideoFest 2026",
+          "runtimeMinutes" : 70,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Altman",
       "feedRuntimeHint" : 105,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nBrewster McCloud lives deep within the cavernous underground of the Houston Astrodome, but his dreams rise much higher. He aims to fly. Not in a plane. But with strapped-on wings he’s designing—encouraged by a mysterious woman who may be his guardian angel.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -2965,20 +3162,21 @@
       ]
     },
     {
-      "feedRuntimeHint" : 70,
-      "rawDescription" : "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! *CatVideoFest* is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. *CatVideoFest* is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.\n\nTo support our feline friends, we are highlighting the work of [Tail Town Cat Cafe](https:\/\/www.tailtowncats.com\/), who house adoption-ready cats from [Kitten Rescue of Los Angeles](https:\/\/kittenrescue.org\/) and help to find them amazing families and homes. To support their mission, please visit their website or their wish list by clicking [here](https:\/\/www.amazon.com\/hz\/wishlist\/ls\/1SG1NXK67DON1\/ref=hz_ls_biz_ex) or [here](https:\/\/www.chewy.com\/g\/tail-town-cats_b122796640).\n\n**Picks from the Video Store**\n\nWe&#8217;ve got more non-streaming kitties for your viewing pleasure on glorious physical media!\n\n*Standard of Perfection: Show Cats, Cat Dancers, Cat Soup*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "CatVideoFest 2026",
-      "start" : "2026-12-26T21:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044012",
-      "venueID" : "vidiots",
+      "feedDirectorHint" : "Joe Dante",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Gremlins 2: The New Batch",
+      "start" : "2026-12-26T22:00:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-26-gremlins-2-family-matinee",
+      "venueID" : "newbev",
       "videoFormats" : [
-        "Digital"
+        "35mm"
       ],
       "works" : [
         {
-          "rawName" : "CatVideoFest 2026",
-          "runtimeMinutes" : 70,
-          "year" : "2026"
+          "director" : "Joe Dante",
+          "rawName" : "Gremlins 2: The New Batch",
+          "runtimeMinutes" : 109,
+          "year" : "1990"
         }
       ]
     },
@@ -3010,21 +3208,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "Joe Dante",
-      "feedRuntimeHint" : 109,
-      "rawTitle" : "Gremlins 2: The New Batch",
+      "feedDirectorHint" : "Enrico Casarosa",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "Luca in 3D",
       "start" : "2026-12-26T22:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-26-gremlins-2-family-matinee",
-      "venueID" : "newbev",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/luca-in-3-d-01a19d98-6b68-53a1-93da-163e3c25e572",
+      "venueID" : "academy",
       "videoFormats" : [
-        "35mm"
+
       ],
       "works" : [
         {
-          "director" : "Joe Dante",
-          "rawName" : "Gremlins 2: The New Batch",
-          "runtimeMinutes" : 109,
-          "year" : "1990"
+          "director" : "Enrico Casarosa",
+          "rawName" : "Luca in 3D",
+          "runtimeMinutes" : 95,
+          "year" : "2021"
         }
       ]
     },
@@ -3145,20 +3343,6 @@
     {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-27T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4461?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-27T03:00:00.000Z",
       "ticketURL" : "https:\/\/thenewbev.com\/program\/december-26-the-further-mis-adventures-of-cliff-booth",
@@ -3171,6 +3355,39 @@
           "director" : "David Fincher",
           "rawName" : "The Further Mis-Adventures of Cliff Booth",
           "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2026-12-27T03:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4461?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 124,
+      "rawTitle" : "Prometheus in 3D",
+      "start" : "2026-12-27T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/prometheus-in-3-d-01a19d9d-90dc-93b3-919c-98404222d980",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Prometheus in 3D",
+          "runtimeMinutes" : 124,
+          "year" : "2012"
         }
       ]
     },
@@ -3373,6 +3590,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Steven Spielberg",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "The Adventures of Tintin in 3D",
+      "start" : "2026-12-27T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-adventures-of-tintin-in-3-d-01a19d99-6a60-40ec-1adc-55cf7e201a02",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Steven Spielberg",
+          "rawName" : "The Adventures of Tintin in 3D",
+          "runtimeMinutes" : 107,
+          "year" : "2011"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -3539,6 +3775,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Matt Reeves",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "Dawn of the Planet of the Apes in 3D",
+      "start" : "2026-12-28T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dawn-of-the-planet-of-the-apes-in-3-d-01a19d9e-96b1-4b6e-e590-f2aea05c0339",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Matt Reeves",
+          "rawName" : "Dawn of the Planet of the Apes in 3D",
+          "runtimeMinutes" : 130,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrew Davis",
       "feedRuntimeHint" : 130,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nNominated for seven Academy Awards, including Best Picture, this 1993 box-office blockbuster is as compelling today as when it first stormed into theaters. Harrison Ford and Tommy Lee Jones race through a breathless manhunt of a movie based on the classic television series of the ’60s. Ford is prison escapee Dr. Richard Kimble, a Chicago surgeon falsely convicted of killing his wife and determined to prove his innocence by leading his pursuers to the one-armed man who actually committed the crime. Jones is Sam Gerard, an unrelenting bloodhound of a U.S. Marshal. They are hunted and hunter, locked in a nonstop chase with one exhilarating speed: all-out.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -3610,6 +3865,25 @@
       "works" : [
         {
           "rawName" : "\"The Critic\" \/ FRANK"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Peter Lord",
+      "feedRuntimeHint" : 89,
+      "rawTitle" : "The Pirates! Band of Misfits in 3D",
+      "start" : "2026-12-28T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-pirates-band-of-misfits-in-3-d-01a19d9a-1135-2b7e-bfb2-fe154e2c2d4f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Peter Lord",
+          "rawName" : "The Pirates! Band of Misfits in 3D",
+          "runtimeMinutes" : 89,
+          "year" : "2012"
         }
       ]
     },
@@ -3695,6 +3969,24 @@
     },
     {
       "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-29T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-28-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 157,
       "rawDescription" : "David Fincher’s fictionalized account of the breathless manhunt for the notorious Zodiac Killer, the elusive serial killer who terrorized the Bay Area in the late 1960s. In the midst of his murder spree, the Zodiac sends his infamous encrypted letters and ciphers to local newspapers. Crime writers scratch their heads, but it’s Robert Graysmith, a political cartoonist at the *San Francisco Chronicle*, who becomes fixated on cracking the case. \n\nSenseless evil in the Summer Of Love. Intensely gripping. An obsessive search for answers can drive you crazy.",
       "rawTitle" : "Zodiac",
@@ -3710,24 +4002,6 @@
           "rawName" : "Zodiac",
           "runtimeMinutes" : 157,
           "year" : "2007"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-28-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
         }
       ]
     },
@@ -3748,6 +4022,25 @@
           "rawName" : "Vidiots Hornyfest – Call Me by Your Name",
           "runtimeMinutes" : 132,
           "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy Del Ruth",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "Phantom of the Rue Morgue in 3D",
+      "start" : "2026-12-29T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/phantom-of-the-rue-morgue-in-3-d-01a19da1-3c91-0c9e-2eb1-75368a2d0a58",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Del Ruth",
+          "rawName" : "Phantom of the Rue Morgue in 3D",
+          "runtimeMinutes" : 83,
+          "year" : "1954"
         }
       ]
     },
@@ -3920,6 +4213,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jean-Pierre Jeunet",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Young and Prodigious T.S. Spivet in 3D",
+      "start" : "2026-12-30T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jean-Pierre Jeunet",
+          "rawName" : "The Young and Prodigious T.S. Spivet in 3D",
+          "runtimeMinutes" : 105,
+          "year" : "2013"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Night has A Thousand Eyes\/Strange Illusion",
       "start" : "2026-12-30T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4427?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -3970,6 +4282,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French and Italian with English subtitles.*\n\nIn the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their upcoming high school graduation amid the ancient ruins of Pompeii. Toni (Colas Quignard), adrift and impulsive; his best friend, James (Mitia Capellier-Audat), popular, alluring and self-possessed; and Suzanne (Suzanne Gerin), an aspiring artist who feels rejected by her peers, contemplate faded frescoes and debate their generation’s aspirations and shortcomings. While their exhausted but motivated teacher Mme. Mercier (Antonia Buresi) attempts to direct their attention to their breathtaking surroundings, the students’ passions and insecurities lead them toward an irreversible fracture.\n\nFORMAT: DCP\n\nDISTRIBUTOR: 1-2 Special\n\nCOUNTRY: France\/Italy",
+      "rawTitle" : "LA GRADIVA",
+      "start" : "2026-12-31T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/la-gradiva-12-30-2026\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "LA GRADIVA",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Pedro Almodóvar",
       "feedRuntimeHint" : 111,
       "rawDescription" : "**Screenwriter**: Pedro Almodóvar\n\n**Producer**: Agustín Almodóvar\n\nMay your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories. \n\nBitter* Christmas *tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl&#8217;s alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can&#8217;t help but also look at the people who make up his most intimate universe: his partner and his assistant. \n\nWith a color palette that rivals his films from the 1980s, and all the melodrama, humor, meta fiction, and a masterful sweep of interconnected stories and stories within stories, *Bitter Christmas* is a true cinematic gift from one of the greatest to ever do it!",
@@ -3990,22 +4322,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 139,
-      "rawDescription" : "Rules #1 and #2 prevent me from saying anything more about this.",
-      "rawTitle" : "Fight Club",
+      "feedDirectorHint" : "Ang Lee",
+      "feedRuntimeHint" : 127,
+      "rawTitle" : "Life of Pi in 3D",
       "start" : "2026-12-31T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472263",
-      "venueID" : "braindead",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/life-of-pi-in-3-d-01a19da1-d810-8c8b-1e0c-0caa488d7d69",
+      "venueID" : "academy",
       "videoFormats" : [
-        "35mm"
+
       ],
       "works" : [
         {
-          "director" : "David Fincher",
-          "rawName" : "Fight Club",
-          "runtimeMinutes" : 139,
-          "year" : "1999"
+          "director" : "Ang Lee",
+          "rawName" : "Life of Pi in 3D",
+          "runtimeMinutes" : 127,
+          "year" : "2012"
         }
       ]
     },
@@ -4024,6 +4355,26 @@
           "director" : "David Fincher",
           "rawName" : "The Further Mis-Adventures of Cliff Booth",
           "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 139,
+      "rawDescription" : "Rules #1 and #2 prevent me from saying anything more about this.",
+      "rawTitle" : "Fight Club",
+      "start" : "2026-12-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472263",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "Fight Club",
+          "runtimeMinutes" : 139,
+          "year" : "1999"
         }
       ]
     },
@@ -4064,6 +4415,25 @@
           "rawName" : "THE APARTMENT",
           "runtimeMinutes" : 125,
           "year" : "1960"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "Inferno in 3D",
+      "start" : "2026-12-31T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "Inferno in 3D",
+          "runtimeMinutes" : 83,
+          "year" : "1953"
         }
       ]
     },
@@ -4233,12 +4603,31 @@
       ]
     },
     {
+      "feedDirectorHint" : "Travis Knight",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Kubo and the Two Strings",
+      "start" : "2027-01-02T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/kubo-and-the-two-strings-01a19d93-1c88-7514-0e9c-9c5fdf34d57b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Travis Knight",
+          "rawName" : "Kubo and the Two Strings",
+          "runtimeMinutes" : 101,
+          "year" : "2016"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank Oz & Jim Henson",
       "feedRuntimeHint" : 93,
       "rawDescription" : "**Screenwriters**: David Odell, Jim Henson\n\n**Producers**: Gary Kurtz, Jim Henson\n\nJim Henson&#8217;s beloved fantasy chock full of adorable, creepy, and fascinating puppets and scenery in an enduring story of the little guy taking on an empire of evil creatures. On another planet in the distant past, a Gelfling embarks on a quest to find the missing shard of a magical crystal and restore order to his world, before the grotesque race of Skeksis find and use the crystal for evil. Also featuring Fizzgig, one of the cutest puppets of all-time! An imaginative adventure that endures the test of time, Jim Henson&#8217;s dark and adorable vision is still a remarkable feat of hand-sculpted and animated puppet artistry!\n\n**Picks from the Video Store**\n\nOur Jim Henson section has all the magical puppetty delights you could dream of!\n\n*Fraggle Rock, The Muppet Show, The Storyteller*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
       "rawTitle" : "The Dark Crystal",
       "start" : "2027-01-02T20:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063535\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063535",
       "venueID" : "vidiots",
       "videoFormats" : [
         "Digital"
@@ -4258,7 +4647,7 @@
       "rawDescription" : "**Screenwriters**: Philip Barry, Donald Ogden Stewart, Waldo Salt\n\n**Producer:** Joseph L. Mankiewicz\n\nThe quintessential screwball comedy of upper-crust love triangles and quadrangles with a remarkably witty script and phenomenally delightful performances from three bonafide Hollywood icons &#8211;  Katharine Hepburn, Cary Grant, and Jimmy Stewart. Hepburn plays a high-society gal torn between three men on the eve of her second wedding. One of the smartest comedies on record, George Cukor&#8217;s heartfelt masterpiece continues to leave you breathless with laughter over 80 years after its release!\n\n**Picks from the Video Store**\n\nYou can never get enough Katharine Hepburn! Take home dozens of treasures from her magnificent career!\n\n*Adam&#8217;s Rib, Suddenly Last Summer, Guess Who&#8217;s Coming to Dinner*",
       "rawTitle" : "The Philadelphia Story",
       "start" : "2027-01-02T23:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063537\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063537",
       "venueID" : "vidiots",
       "videoFormats" : [
         "Digital"
@@ -4289,6 +4678,25 @@
           "rawName" : "Jackie Brown on 35mm",
           "runtimeMinutes" : 154,
           "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Billy Wilder",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "The Apartment in 4K",
+      "start" : "2027-01-03T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-apartment-01a19e0a-520a-24ea-bbda-33f0a57925d9",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Billy Wilder",
+          "rawName" : "The Apartment in 4K",
+          "runtimeMinutes" : 125,
+          "year" : "1960"
         }
       ]
     },
@@ -4333,22 +4741,97 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 152,
-      "rawDescription" : "**Screenwriter**: Jonathan Nolan\n\n**Producers**: Emma Thomas,  Charles Roven\n\nVidiots remembers the legendary **Sir Michael Caine** with a special screening of Christopher Nolan&#8217;s ***The Dark Knight***.\n\nVidiots is sending out the bat signal for Christopher Nolan&#8217;s second Batman film, and you&#8217;d be a fool or a supervillain to miss it! Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker. With a continuation of Nolan&#8217;s dark, gritty realism infused into the comic&#8217;s lore and featuring Heath Ledger&#8217;s uncanny turn as The Joker and the enduring comfort of Michael Caine as Bruce&#8217;s faithful butler Alfred, this is a night in Gotham best watched on the big screen in glorious celluloid!\n\n**Picks from the Video Store**\n\nBring home more comic book adaptations &#8211; from the wild to the wonderful!\n\n*Tank Girl, Ghost World, Sin City*",
-      "rawTitle" : "The Dark Knight on 35mm",
-      "start" : "2027-01-04T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063566\/",
+      "feedDirectorHint" : "Hayao Miyazaki",
+      "feedRuntimeHint" : 103,
+      "rawDescription" : "**Writer\/ Producer**: Hayao Miyazaki\n\nHayao Miyazaki casts his magic spell over this enchanting and beloved animated adventure. Kiki is a young witch who must set out on her own (with her trusted feline companion) to a seaside town to conquer her powers. After taking to the sky on her broom, she becomes the celebrated delivery person in her new home. As her self-doubt mount, her powers wane. Will she believe in herself enough to take her power and take flight again? Hop on your broomstick and join us for this magical movie for witches of all ages!\n\n**Picks from the Video Store**:\n\nCraving more Studio Ghibli? We&#8217;ve got every single one on Blu-Ray and DVD for you to take home tonight!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "Kiki’s Delivery Service (English Dubbed)",
+      "start" : "2027-01-03T20:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063542\/",
       "venueID" : "vidiots",
       "videoFormats" : [
-        "35mm Film"
+        "Digital"
       ],
       "works" : [
         {
-          "director" : "Christopher Nolan",
-          "rawName" : "The Dark Knight on 35mm",
-          "runtimeMinutes" : 152,
-          "year" : "2008"
+          "director" : "Hayao Miyazaki",
+          "rawName" : "Kiki’s Delivery Service (English Dubbed)",
+          "runtimeMinutes" : 103,
+          "year" : "1989"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Edward R. Pressman",
+      "rawTitle" : "Phantom of the Paradise in 35mm",
+      "start" : "2027-01-03T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/phantom-of-the-paradise-01a19e02-955c-c70e-0a90-6ac8ef19109f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Edward R. Pressman",
+          "rawName" : "Phantom of the Paradise in 35mm"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Alfred Hitchcock",
+      "feedRuntimeHint" : 128,
+      "rawDescription" : "**Screenwriters**: Pierre Boileau, Thomas Narcejac, Samuel A. Taylor, Alec Coppel\n\n**Producer**: Alfred Hitchcock\n\nDon&#8217;t look down! Master of suspense Alfred Hitchcock brings us one of the most breathtaking and unsettling films of all time. Set against the Technicolor backdrop of Mid-Century San Francisco, with notes of the haunted nature of its Colonial past, *Vertigo* is a gorgeous nightmare of doppelgangers, madness, mystery, and murder. Jimmy Stewart plays a retired San Francisco detective embroiled in a dangerous obsession with the stunning Kim Novak, who will stop at nothing to prove she isn&#8217;t who she says she is.",
+      "rawTitle" : "Vertigo",
+      "start" : "2027-01-03T23:45:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063547\/",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Alfred Hitchcock",
+          "rawName" : "Vertigo",
+          "runtimeMinutes" : 128,
+          "year" : "1958"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
+      "rawTitle" : "Minotaur",
+      "start" : "2027-01-04T00:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5069755",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Sturges",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "The Magnificent Seven in 4K",
+      "start" : "2027-01-04T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "John Sturges",
+          "rawName" : "The Magnificent Seven in 4K",
+          "runtimeMinutes" : 128,
+          "year" : "1960"
         }
       ]
     },
@@ -4358,7 +4841,7 @@
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Russian with English subtitles.*\n\nA trip to the pastoral countryside reveals a dark, sinister reality for a family from the city. Eschewing easy answers and tackling a wide array of themes, THE BANISHMENT poetically renders the persistent human state of exile from our surroundings.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Intercinema\n\nCOUNTRY: Russia",
       "rawTitle" : "THE BANISHMENT",
       "start" : "2027-01-04T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-banishment-01-03-2027\/",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-banishment-01-03-2027",
       "venueID" : "losfeliz",
       "videoFormats" : [
         "DCP"
@@ -4373,12 +4856,52 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 152,
+      "rawDescription" : "**Screenwriter**: Jonathan Nolan\n\n**Producers**: Emma Thomas,  Charles Roven\n\nVidiots remembers the legendary **Sir Michael Caine** with a special screening of Christopher Nolan&#8217;s ***The Dark Knight***.\n\nVidiots is sending out the bat signal for Christopher Nolan&#8217;s second Batman film, and you&#8217;d be a fool or a supervillain to miss it! Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker. With a continuation of Nolan&#8217;s dark, gritty realism infused into the comic&#8217;s lore and featuring Heath Ledger&#8217;s uncanny turn as The Joker and the enduring comfort of Michael Caine as Bruce&#8217;s faithful butler Alfred, this is a night in Gotham best watched on the big screen in glorious celluloid!\n\n**Picks from the Video Store**\n\nBring home more comic book adaptations &#8211; from the wild to the wonderful!\n\n*Tank Girl, Ghost World, Sin City*",
+      "rawTitle" : "The Dark Knight on 35mm",
+      "start" : "2027-01-04T03:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063566",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "35mm Film"
+      ],
+      "works" : [
+        {
+          "director" : "Christopher Nolan",
+          "rawName" : "The Dark Knight on 35mm",
+          "runtimeMinutes" : 152,
+          "year" : "2008"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
+      "rawTitle" : "Minotaur",
+      "start" : "2027-01-04T03:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5069754",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrey Zvyagintsev",
       "feedRuntimeHint" : 109,
       "rawDescription" : "### **ABOUT THE FILM: **\n\n*In Russian with English subtitles.*\n\nELENA is a gripping, modern twist on the classic noir thriller. Sixty-ish spouses Vladimir and Elena uneasily share his palatial Moscow apartment—he’s a still-virile, wealthy businessman; she’s his dowdy former nurse who has clearly “married up.” Estranged from his own wild-child daughter, Vladimir openly despises his wife’s freeloading son and family. But when a sudden illness and an unexpected reunion threaten the dutiful housewife’s potential inheritance, she must hatch a desperate plan…. Masterfully crafted by award-winning Russian filmmaker Andrey Zvyagintsev and featuring evocative, Hitchcockian music by Philip Glass, ELENA is a subtly stylish exploration of crime, punishment and human nature.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Zeitgeist Films\n\nCOUNTRY: Russia",
       "rawTitle" : "ELENA",
       "start" : "2027-01-04T06:15:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elena-01-03-2027\/",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elena-01-03-2027",
       "venueID" : "losfeliz",
       "videoFormats" : [
         "35mm"
@@ -4413,6 +4936,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Norman Jewison",
+      "feedRuntimeHint" : 187,
+      "rawTitle" : "Fiddler on the Roof in 35mm",
+      "start" : "2027-01-05T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Norman Jewison",
+          "rawName" : "Fiddler on the Roof in 35mm",
+          "runtimeMinutes" : 187,
+          "year" : "1971"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Will Duncan Strikes Out Special Screening",
       "start" : "2027-01-05T03:00:00.000Z",
       "ticketURL" : "https:\/\/dice.fm\/event\/6b19dd10c8cb5c00018bdc2d",
@@ -4427,12 +4969,59 @@
       ]
     },
     {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**MINOTAUR, 2026, Dir. Andrey Zvyagintsev, 142 Mins, MUBI, France\/Latvia**\n\n*In Russian with English subtitles.*\n\nThe latest from Oscar nominated writer-director Andrey Zvyagintsev, Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitry Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence. France’s Official Submission for Best International Feature at the 99th Academy Awards. A MUBI Release.\n\nFORMAT: DCP\n\n**LOVELESS, 2017, Dir. Andrey Zvyagintsev, 127 Mins, MUBI, Russia\/France\/Belgium\/Germany**\n\n*In Russian with English subtitles.*\n\nZhenya and Boris are going through a vicious divorce marked by resentment, frustration and recriminations. Already embarking on new lives, each with a new partner, they are impatient to start again, to turn the page – even if it means threatening to abandon their 12-year-old son Alexey. Until, after witnessing one of their fights, Alexey disappears…\n\nFORMAT: DCP",
+      "rawTitle" : "MINOTAUR \/ LOVELESS",
+      "start" : "2027-01-05T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/minotaur-loveless-01-04-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "DCP",
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "MINOTAUR,",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        },
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "LOVELESS,",
+          "runtimeMinutes" : 127,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
+      "rawTitle" : "Minotaur",
+      "start" : "2027-01-06T03:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094592\/",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Whit Stillman",
       "feedRuntimeHint" : 99,
       "rawDescription" : "**Screenwriter and Producer**: Whit Stillman\n\nVidiots is thrilled to welcome indie filmmaking legend **Whit Stillman** for a special screening of one of the smartest and wittiest films of the 1990s &#8211; ***Metropolitan***!\n\nOne of the wittiest filmmakers to break onto the 1990s indie scene, Whit Stillman made his feature debut with this magnificently worded wintry delight of New York socialites, wannabes, and critics that will leave you laughing, thinking, and even swooning today! It&#8217;s debutante season in the Big Apple and one group of friends is all too eager to discuss it (and Jane Austen, and the demise of the aristocracy)- from the working class new kid, to the eternal cynic (played by incredible character actor Chris Eigeman), to the hopeless romantics pent up from all-girls boarding schools. It&#8217;s an upper crust satire that someone from any tax bracket can enjoy!\n\n**Picks from the Video Store**\n\nTake home more wordy wonders from Whit Stillman on DVD and Blu-Ray tonight!\n\n*The Last Days of Disco, Damsels in Distress, Love and Friendship*",
       "rawTitle" : "Metropolitan on 35mm",
       "start" : "2027-01-08T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5090593\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5090593",
       "venueID" : "vidiots",
       "videoFormats" : [
         "35mm Film"
@@ -4472,7 +5061,7 @@
       "rawDescription" : "**Screenwriter**: E. Max Frye\n\n**Producers**: Jonathan Demme, Kenneth Utt\n\nDitch your uptight day job and join national treasure Melanie Griffith on this delirious crime spree of a dark comedy. Lulu (or is it Audrey) skirts the edges of society. Needing a date for her class reunion she &#8220;kidnaps&#8221; a yuppie (Jeff Daniels) for a weekend of adventure, tossing away his pager and dragging him into an exciting life of cons and petty crime. But the fun quickly takes a dangerous turn when her ex-con husband shows up at her class reunion. Directed by our beloved Jonathan Demme, *Something Wild *sports delightfully quirky performances from Griffith and Daniels, an incendiary performance from Ray Liotta, cameos from John Sayles and John Waters, tons of 80s musical and fashionable flair, and a trunkload of unexpected turns.\n\n**Picks from the Video Store**\n\nBring home all the best of Melanie Griffith on DVD and Blu-Ray!\n\n*Working Girl, Body Double, Cecil B. Demented*",
       "rawTitle" : "Something Wild",
       "start" : "2027-01-10T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063622\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063622",
       "venueID" : "vidiots",
       "videoFormats" : [
         "Digital"
@@ -4512,7 +5101,7 @@
       "rawDescription" : "**Screenwriter**: Sally Benson\n\n**Producers**: Jack Cummings,  George Sidney\n\nWith a special pre-screening performance from Elvis Impersonator-extraordinaire **Dr. Elvis!**\n\nGet your hips ready for shaking when Elvis and Ann-Margret team up for an ultra-groovy ultra-saturated action-packed romantic musical extravaganza! Race car driver and crooner Lucky Jackson (The King of Rock n&#8217; Roll, Elvis Presley) decides to try his luck in Las Vegas just in time for the first Grand Prix. First, he&#8217;s got to make enough money to fix his engine. After a fumble of winnings over an encounter with the most animated woman in Hollywood Ann-Margret, now he&#8217;s got his sights on the Grand Prix and the girl! Shot in the casinos of old Las Vegas, including The Sands and the Tropicana, *Viva Las Vegas* is a vibrant, electrifying rock n&#8217; roll good time with 10 dazzling musical numbers with two of the most famous sets of hips in the history of pop culture! Don&#8217;t miss your chance to experience this exuberant and colorful classic in glorious 35mm celluloid!\n\n**Picks from the Video Store**\n\n*Are you lonesome tonight?* Go home with all the best of the King of Rock n&#8217; Roll!\n\n*Elvis: The &#8217;68 Comeback Special, Clambake, Jailhouse Rock*",
       "rawTitle" : "Viva Las Vegas on 35mm",
       "start" : "2027-01-11T00:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063634\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063634",
       "venueID" : "vidiots",
       "videoFormats" : [
         "35mm Film"
@@ -4523,6 +5112,45 @@
           "rawName" : "Viva Las Vegas on 35mm",
           "runtimeMinutes" : 85,
           "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Friz Freleng",
+      "feedRuntimeHint" : 7,
+      "rawTitle" : "The Pink Panther preceded by The Pink Phink",
+      "start" : "2027-01-11T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-pink-phink-with-the-pink-panther-01a19e0e-ce0f-0462-18b3-6c26639b329e",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Friz Freleng",
+          "rawName" : "The Pink Phink",
+          "runtimeMinutes" : 7,
+          "year" : "1964"
+        },
+        {
+          "director" : "Blake Edwards",
+          "rawName" : "The Pink Panther",
+          "runtimeMinutes" : 113,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "LA Filmforum: Karthik Pandian's Surrendur",
+      "start" : "2027-01-11T03:30:00.000Z",
+      "ticketURL" : "https:\/\/dice.fm\/event\/6b2242f227e2b20001eac052",
+      "venueID" : "2220",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "LA Filmforum: Karthik Pandian's Surrendur"
         }
       ]
     },
@@ -4547,6 +5175,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Wiene",
+      "feedRuntimeHint" : 67,
+      "rawTitle" : "The Cabinet of Dr. Caligari",
+      "start" : "2027-01-11T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-cabinet-of-dr-caligari-01a19dc8-db25-c731-9985-1491553d7738",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Wiene",
+          "rawName" : "The Cabinet of Dr. Caligari",
+          "runtimeMinutes" : 67,
+          "year" : "1920"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Giuseppe Patroni Griffi",
       "feedRuntimeHint" : 102,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nIn what remains the most obscure, bizarre and wildly misunderstood film of her entire career—and perhaps even 1970s Italian cinema—IDENTIKIT (aka THE DRIVER’S SEAT) stars Elizabeth Taylor as a disturbed woman who arrives in Rome to find a fragmented city. From there, Taylor navigates autocratic law, leftist violence and her own increasingly unhinged mission to find the most dangerous liaison of all. Academy Award nominee Ian Bannen (THE OFFENCE), Mona Washbourne (THE COLLECTOR) and Andy Warhol co-star in this hallucinatory neo-noir, which was photographed by three-time Oscar winner Vittorio Storaro (APOCALYPSE NOW, THE LAST EMPEROR).\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Severin Films\n\nCOUNTRY: Italy",
@@ -4567,12 +5214,102 @@
       ]
     },
     {
+      "feedDirectorHint" : "Norman Jewison",
+      "feedRuntimeHint" : 102,
+      "rawTitle" : "The Thomas Crown Affair in 4K",
+      "start" : "2027-01-12T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-thomas-crown-affair-01a19e12-10cd-2e72-ef62-f4320686752e",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Norman Jewison",
+          "rawName" : "The Thomas Crown Affair in 4K",
+          "runtimeMinutes" : 102,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Wiene",
+      "feedRuntimeHint" : 67,
+      "rawTitle" : "The Cabinet of Dr. Caligari",
+      "start" : "2027-01-13T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-cabinet-of-dr-caligari-01a19dc9-7b80-2924-9643-d840edffe857",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Wiene",
+          "rawName" : "The Cabinet of Dr. Caligari",
+          "runtimeMinutes" : 67,
+          "year" : "1920"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Oliver Stone",
+      "feedRuntimeHint" : 119,
+      "rawTitle" : "Natural Born Killers in 35mm",
+      "start" : "2027-01-14T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/natural-born-killers-01a19dab-a731-6e98-b2fe-ddf2136b0b0f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Oliver Stone",
+          "rawName" : "Natural Born Killers in 35mm",
+          "runtimeMinutes" : 119,
+          "year" : "1994"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person",
+      "start" : "2027-01-15T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/an-evening-with-a-wizard-animation-visionary-mike-jittlov-in-person-01a19e34-2b72-b7bd-0d6a-4e615d6acc86",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Wiene",
+      "feedRuntimeHint" : 67,
+      "rawTitle" : "The Cabinet of Dr. Caligari",
+      "start" : "2027-01-15T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-cabinet-of-dr-caligari-01a19dc9-fc74-1a0b-db82-8465c36a117f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Wiene",
+          "rawName" : "The Cabinet of Dr. Caligari",
+          "runtimeMinutes" : 67,
+          "year" : "1920"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Donald Petrie",
       "feedRuntimeHint" : 110,
       "rawDescription" : "**Screenwriters**: Katie Ford,  Caryn Lucas\n\n**Producer**: Sandra Bullock\n\nVidiots remembers the legendary **Sir Michael Caine** with a special screening of the beloved comedy *Miss Congeniality*!\n\nDescribe your favorite date and get ready to take over the pageant world with Sandra Bullock and Michael Caine! When the local FBI office receives a letter from a terrorist known only as &#8216;The Citizen&#8217;, it&#8217;s quickly determined that he&#8217;s planning his next act at the Miss America beauty pageant. Because tough-as-nails Gracie Hart is the only female agent at the office, she&#8217;s chosen to go undercover as the contestant from New Jersey.\n\n**Picks from the Video Store**\n\nFall down a Michael Caine rabbit hole and binge watch his entire career on glorious physical media!\n\n*Sleuth, Hurry Sundown, Noises Off&#8230;*",
       "rawTitle" : "Miss Congeniality",
       "start" : "2027-01-16T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063643\/",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5063643",
       "venueID" : "vidiots",
       "videoFormats" : [
         "Digital"
@@ -4587,6 +5324,140 @@
       ]
     },
     {
+      "feedDirectorHint" : "Val Guest",
+      "feedRuntimeHint" : 78,
+      "rawTitle" : "The Quatermass Xperiment with Quatermass 2",
+      "start" : "2027-01-16T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-quatermass-xperiment-with-quatermass-2-01a19e17-1f05-dcff-d17e-e33fce2e2c1a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Val Guest",
+          "rawName" : "The Quatermass Xperiment (The Creeping Unknown)",
+          "runtimeMinutes" : 78,
+          "year" : "1955"
+        },
+        {
+          "director" : "Val Guest",
+          "rawName" : "Quatermass 2 (Enemy from Space)",
+          "runtimeMinutes" : 85,
+          "year" : "1957"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chris Butler",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Missing Link in 4K Dolby Vision",
+      "start" : "2027-01-16T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/missing-link-01a19d94-7579-c916-d52e-f89b25634341",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Chris Butler",
+          "rawName" : "Missing Link in 4K Dolby Vision",
+          "runtimeMinutes" : 94,
+          "year" : "2019"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "Inside Horror: Crafting Monsters with Kevin Yagher",
+      "start" : "2027-01-16T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/inside-horror-crafting-monsters-with-kevin-yagher-01a1465e-e91e-5950-88f6-bd3390ca0f3d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Inside Horror: Crafting Monsters with Kevin Yagher"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Wise, Jerome Robbins",
+      "feedRuntimeHint" : 151,
+      "rawTitle" : "West Side Story in 70mm",
+      "start" : "2027-01-16T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/west-side-story-01a19f00-0883-e436-73f8-7c187852a5e6",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Wise, Jerome Robbins",
+          "rawName" : "West Side Story in 70mm",
+          "runtimeMinutes" : 151,
+          "year" : "1961"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Leslie Norman",
+      "feedRuntimeHint" : 81,
+      "rawTitle" : "X The Unknown in 4K",
+      "start" : "2027-01-17T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/x-the-unknown-01a19e1a-3c09-9dea-c6a3-2de06fc65fde",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Leslie Norman",
+          "rawName" : "X The Unknown in 4K",
+          "runtimeMinutes" : 81,
+          "year" : "1956"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Richard Donner",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "The Omen with screenwriter David Seltzer and Don Mancini",
+      "start" : "2027-01-17T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-omen-01a19e03-3370-4785-e620-a41f14ebfcb9",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Richard Donner",
+          "rawName" : "The Omen with screenwriter David Seltzer and Don Mancini",
+          "runtimeMinutes" : 111,
+          "year" : "1976"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terence Fisher",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "The Curse of Frankenstein in 4K",
+      "start" : "2027-01-18T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-curse-of-frankenstein-01a19e1b-c8f8-2d2b-72a8-8ede6fe5fb5a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Terence Fisher",
+          "rawName" : "The Curse of Frankenstein in 4K",
+          "runtimeMinutes" : 83,
+          "year" : "1957"
+        }
+      ]
+    },
+    {
       "rawTitle" : "LA Filmforum: *The Flicker* and Friends",
       "start" : "2027-01-18T03:30:00.000Z",
       "ticketURL" : "https:\/\/dice.fm\/event\/6b121c84c28cfd0001439a7d",
@@ -4597,6 +5468,25 @@
       "works" : [
         {
           "rawName" : "LA Filmforum: *The Flicker* and Friends"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Whale",
+      "feedRuntimeHint" : 70,
+      "rawTitle" : "Frankenstein in 4K",
+      "start" : "2027-01-18T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/frankenstein-01a19dca-989c-abe4-e3d5-99a0d9a2aade",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Whale",
+          "rawName" : "Frankenstein in 4K",
+          "runtimeMinutes" : 70,
+          "year" : "1931"
         }
       ]
     },
@@ -4621,6 +5511,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Seth Holt",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "The Nanny",
+      "start" : "2027-01-19T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-nanny-01a19e1c-a05e-d7dd-4b03-2e72b5dbbfe1",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Seth Holt",
+          "rawName" : "The Nanny",
+          "runtimeMinutes" : 93,
+          "year" : "1965"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Whale",
+      "feedRuntimeHint" : 70,
+      "rawTitle" : "Frankenstein in 4K",
+      "start" : "2027-01-20T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/frankenstein-01a19dcb-1e7f-f0fb-bff8-d49cd323157c",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Whale",
+          "rawName" : "Frankenstein in 4K",
+          "runtimeMinutes" : 70,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Herbert Ross",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Pennies from Heaven in 35mm",
+      "start" : "2027-01-21T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/pennies-from-heaven-01a19dad-56bc-3f4b-2db9-3efd1fb39769",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Herbert Ross",
+          "rawName" : "Pennies from Heaven in 35mm",
+          "runtimeMinutes" : 108,
+          "year" : "1981"
+        }
+      ]
+    },
+    {
       "rawDescription" : "Elia Suleiman's sweeping, multigenerational epic blends absurdist comedy, poignant family history, and a century of Palestinian resistance.",
       "rawTitle" : "Elia Suleiman's THE TIME THAT REMAINS (2009) — co-presented by Mizna",
       "start" : "2027-01-22T03:00:00.000Z",
@@ -4631,6 +5578,63 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Gilling",
+      "feedRuntimeHint" : 90,
+      "rawTitle" : "The Plague of the Zombies",
+      "start" : "2027-01-22T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-plague-of-zombies-01a19e1d-48a7-1c7a-891f-038260a17709",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "John Gilling",
+          "rawName" : "The Plague of the Zombies",
+          "runtimeMinutes" : 90,
+          "year" : "1966"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Whale",
+      "feedRuntimeHint" : 70,
+      "rawTitle" : "Frankenstein in 4K",
+      "start" : "2027-01-22T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/frankenstein-01a19dcb-981e-1825-7662-86531e1c9e14",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Whale",
+          "rawName" : "Frankenstein in 4K",
+          "runtimeMinutes" : 70,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
+      "start" : "2027-01-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/quatermass-and-the-pit-five-million-years-to-earth-01a19e1e-0c91-26be-5a26-99eda946eae7",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
+          "runtimeMinutes" : 97,
+          "year" : "1967"
+        }
       ]
     },
     {
@@ -4654,6 +5658,63 @@
           "rawName" : "One Night Stand: Diahann Carroll",
           "runtimeMinutes" : 77,
           "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Henry Selick",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Coraline",
+      "start" : "2027-01-23T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/coraline-01a19d95-19cb-daf2-7e74-71248ba9ca1f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Henry Selick",
+          "rawName" : "Coraline",
+          "runtimeMinutes" : 100,
+          "year" : "2009"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Norman Jewison",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "In the Heat of the Night",
+      "start" : "2027-01-23T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/in-the-heat-of-the-night-01a19e14-2ad6-8ddc-1d3e-0edc3158c8be",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Norman Jewison",
+          "rawName" : "In the Heat of the Night",
+          "runtimeMinutes" : 110,
+          "year" : "1967"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Eli Roth",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "Cabin Fever with Eli Roth",
+      "start" : "2027-01-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/cabin-fever-with-eli-roth-01a19e25-cc7e-84b3-63bc-4276bc8a6a52",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Eli Roth",
+          "rawName" : "Cabin Fever with Eli Roth",
+          "runtimeMinutes" : 93,
+          "year" : "2003"
         }
       ]
     },
@@ -4696,6 +5757,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tobe Hooper",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "Poltergeist in 35mm",
+      "start" : "2027-01-24T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/poltergeist-01a19e04-09cb-4dc3-6168-871b62370923",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Tobe Hooper",
+          "rawName" : "Poltergeist in 35mm",
+          "runtimeMinutes" : 114,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terence Fisher",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "The Devil Rides Out (The Devil’s Bride)",
+      "start" : "2027-01-25T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-devil-rides-out-the-devils-bride-01a19e1e-6355-8021-bdb2-a195d4941f2d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Terence Fisher",
+          "rawName" : "The Devil Rides Out (The Devil’s Bride)",
+          "runtimeMinutes" : 95,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
       "feedRuntimeHint" : 72,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/archive-talks-record-of-a-tenement-gentleman-1947-tickets-2006013762163?aff=oddtdtcreator)**\n\n“In this highly original and richly illustrated work, Daisuke Miyao examines the work of master filmmaker Yasujiro Ozu from fresh perspectives.”—Tom Gunning, author of *The Attractions of the Moving Image: Essays on History, Theory, and the Avant-Garde*\n\nIn his latest book, *Ozu and the Ethics of Indeterminacy*, film scholar Daisuke Miyao reexamines the development of film studies as an academic discipline and formulates provocative paths for its future through insightful rereadings of key films by Japanese master filmmaker Yasujirō Ozu. In the post-WWII 20th century, European and American critics and scholars frequently mobilized Ozu’s work in the often contentious debates that surrounded the emergence of those theoretical frameworks that would form the foundations of the field: auteurism, structuralism, neoformalism. In his new analysis of Ozu films such as *Record of a Tenement Gentleman *(1947), *Floating Weeds* (1959) and the Noriko Trilogy (*Late Spring*, 1949; *Early Summer*, 1951; and *Tokyo Story*, 1953), Miyao describes the openness of Ozu’s style as an “ethics of indeterminacy” through an analysis, he argues, that offers a way beyond auteurism and culturalism toward a more interdisciplinary, “multi-directional dialogue on the study of cinema.” And, as one might expect from the author of *Cinema Is a Cat: A Cat Lover's Introduction to Film Studies*, on-screen felines play a significant role along the way.\n\n*Programmed and notes written by **Senior Public Programmer Paul Malcolm.*\n\nOn a small, ramshackle street in postwar Japan, a widow begrudgingly takes in a taciturn young boy seemingly abandoned by his family. Recurring shots of other young boys killing time around the city suggest a social problem film but co-writer and director Yasujirō Ozu eschews systemic analysis in favor of a slow accumulation of everyday details that well into a deeply affecting portrait of loss, care and personal transformation. \n\nDCP. Director: Yasujirō Ozu. Screenwriters: Tadao Ikeda, Yasujirō Ozu. With: Chōko Iida, Hōhi Aoki, Mitsuko Yoshikawa.",
       "rawTitle" : "Record of a Tenement Gentleman",
@@ -4728,6 +5827,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Frank R. Strayer",
+      "feedRuntimeHint" : 65,
+      "rawTitle" : "The Vampire Bat",
+      "start" : "2027-01-25T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-vampire-bat-01a19dcc-22ec-79b4-3db2-082f2d0db25b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Frank R. Strayer",
+          "rawName" : "The Vampire Bat",
+          "runtimeMinutes" : 65,
+          "year" : "1933"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Irvin Kershner",
       "feedRuntimeHint" : 104,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nFaye Dunaway (CHINATOWN) plays fashion photographer Laura Mars, whose photographs bear a striking and unsettling similarity to actual crime scenes. Her work catches the attention of Detective John Neville (Tommy Lee Jones, MEN IN BLACK), who is suspicious of Mars’ “inspiration.” When models and acquaintances of Laura are murdered, the question of her involvement becomes more serious and disturbing. The screenplay is by horror film mastermind John Carpenter (HALLOWEEN, 1978), with a concept creepy enough to rival the plots of better-known suspense films of the era.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Sony\n\nCOUNTRY: USA",
@@ -4744,6 +5862,44 @@
           "rawName" : "Cinematic Void Presents THE EYES OF LAURA MARS",
           "runtimeMinutes" : 104,
           "year" : "1978"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Frank R. Strayer",
+      "feedRuntimeHint" : 65,
+      "rawTitle" : "The Vampire Bat",
+      "start" : "2027-01-27T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-vampire-bat-01a19dcc-8391-decf-849b-d6b8ddf7078f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Frank R. Strayer",
+          "rawName" : "The Vampire Bat",
+          "runtimeMinutes" : 65,
+          "year" : "1933"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Thelma & Louise in 4K",
+      "start" : "2027-01-28T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Thelma & Louise in 4K",
+          "runtimeMinutes" : 128,
+          "year" : "1991"
         }
       ]
     },
@@ -4773,6 +5929,44 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 91,
+      "rawTitle" : "The Vampire Lovers in 35mm",
+      "start" : "2027-01-29T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-vampire-lovers-01a19e1f-8150-98be-3216-84566982157e",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "The Vampire Lovers in 35mm",
+          "runtimeMinutes" : 91,
+          "year" : "1970"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Frank R. Strayer",
+      "feedRuntimeHint" : 65,
+      "rawTitle" : "The Vampire Bat",
+      "start" : "2027-01-29T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-vampire-bat-01a19dcd-1702-2ef2-300a-283debf566b6",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Frank R. Strayer",
+          "rawName" : "The Vampire Bat",
+          "runtimeMinutes" : 65,
+          "year" : "1933"
+        }
       ]
     },
     {
@@ -4808,6 +6002,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 89,
+      "rawTitle" : "The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)",
+      "start" : "2027-01-30T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-legend-of-the-7-golden-vampires-01a19e20-1912-794b-9141-9160c0003a3d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)",
+          "runtimeMinutes" : 89,
+          "year" : "1974"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -4819,6 +6032,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sam Fell, Chris Butler",
+      "feedRuntimeHint" : 92,
+      "rawTitle" : "ParaNorman",
+      "start" : "2027-01-30T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/para-norman-01a19d8f-204b-84fb-76e9-b92e496c9aa1",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sam Fell, Chris Butler",
+          "rawName" : "ParaNorman",
+          "runtimeMinutes" : 92,
+          "year" : "2012"
+        }
       ]
     },
     {
@@ -4847,6 +6079,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brian Clemens",
+      "feedRuntimeHint" : 91,
+      "rawTitle" : "Captain Kronos: Vampire Hunter in 4K",
+      "start" : "2027-01-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/captain-kronos-vampire-hunter-01a19e20-8f9c-3fdd-c4b2-8780f68fb030",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Brian Clemens",
+          "rawName" : "Captain Kronos: Vampire Hunter in 4K",
+          "runtimeMinutes" : 91,
+          "year" : "1974"
+        }
       ]
     },
     {
@@ -4894,6 +6145,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Rob Reiner",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "Misery in 35mm",
+      "start" : "2027-01-31T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/misery-01a19e04-abf8-ab11-db49-e70b7005f1b0",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rob Reiner",
+          "rawName" : "Misery in 35mm",
+          "runtimeMinutes" : 107,
+          "year" : "1990"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -4908,17 +6178,22 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-02-01T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4478?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "feedDirectorHint" : "John Sturges",
+      "feedRuntimeHint" : 172,
+      "rawTitle" : "The Great Escape in 4K",
+      "start" : "2027-02-01T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-great-escape-01a19f03-35a2-d3b0-5a81-751357f001dd",
+      "venueID" : "academy",
       "videoFormats" : [
 
       ],
       "works" : [
-
+        {
+          "director" : "John Sturges",
+          "rawName" : "The Great Escape in 4K",
+          "runtimeMinutes" : 172,
+          "year" : "1963"
+        }
       ]
     },
     {
@@ -4936,6 +6211,39 @@
           "rawName" : "Burnt Money",
           "runtimeMinutes" : 125,
           "year" : "2000"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-02-01T03:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4478?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rouben Mamoulian",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Dr. Jekyll and Mr. Hyde",
+      "start" : "2027-02-01T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dr-jekyll-and-mr-hyde-01a19dcd-fd4f-501c-5b3a-6c6ae5010888",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rouben Mamoulian",
+          "rawName" : "Dr. Jekyll and Mr. Hyde",
+          "runtimeMinutes" : 98,
+          "year" : "1931"
         }
       ]
     },
@@ -4996,6 +6304,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Rouben Mamoulian",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Dr. Jekyll and Mr. Hyde",
+      "start" : "2027-02-03T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dr-jekyll-and-mr-hyde-01a19dcf-fc1b-5386-ef57-30c9a56ddec9",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rouben Mamoulian",
+          "rawName" : "Dr. Jekyll and Mr. Hyde",
+          "runtimeMinutes" : 98,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5007,6 +6334,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Terry Zwigoff",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Crumb",
+      "start" : "2027-02-04T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/crumb-01a19db2-05c0-08e5-c029-c88616181db7",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Terry Zwigoff",
+          "rawName" : "Crumb",
+          "runtimeMinutes" : 120,
+          "year" : "1995"
+        }
       ]
     },
     {
@@ -5052,6 +6398,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Dee Rees",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "Bessie",
+      "start" : "2027-02-05T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/bessie-01a19e03-31be-d223-04cd-00e7f4100b83",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Dee Rees",
+          "rawName" : "Bessie",
+          "runtimeMinutes" : 115,
+          "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Rouben Mamoulian",
+      "feedRuntimeHint" : 98,
+      "rawTitle" : "Dr. Jekyll and Mr. Hyde",
+      "start" : "2027-02-05T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dr-jekyll-and-mr-hyde-01a19dd0-8c21-2d4f-9a39-d1eb714ffe6d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Rouben Mamoulian",
+          "rawName" : "Dr. Jekyll and Mr. Hyde",
+          "runtimeMinutes" : 98,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5077,6 +6461,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wanuri Kahiu",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "Rafiki",
+      "start" : "2027-02-06T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/rafiki-01a19e04-5026-8ba9-8f42-2e2fd93a9846",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Wanuri Kahiu",
+          "rawName" : "Rafiki",
+          "runtimeMinutes" : 83,
+          "year" : "2018"
+        }
       ]
     },
     {
@@ -5110,6 +6513,39 @@
       ]
     },
     {
+      "feedDirectorHint" : "Anthony Stacchi, Graham Annable",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "The Boxtrolls",
+      "start" : "2027-02-06T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-boxtrolls-01a19d95-e441-f846-1481-ff49ef2613ac",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Anthony Stacchi, Graham Annable",
+          "rawName" : "The Boxtrolls",
+          "runtimeMinutes" : 96,
+          "year" : "2014"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "Veteran + Veteran 2: I, The Executioner with Ryoo Seung-wan and Jung Hae In",
+      "start" : "2027-02-06T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/veteran-veteran-2-i-the-executioner-with-ryoo-seung-wan-and-jung-hae-in-01a1ada0-a2f7-9f07-8944-e65159397a4a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Die Bad"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5135,6 +6571,20 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "Shorts Night #1: In a Sapphic Afrofuture",
+      "start" : "2027-02-07T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/shorts-night-1-in-a-sapphic-afrofuture-01a19e05-0165-88b1-be3e-3e402edb80df",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Shorts Night #1: In a Sapphic Afrofuture"
+        }
       ]
     },
     {
@@ -5170,6 +6620,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jonathan Demme",
+      "feedRuntimeHint" : 118,
+      "rawTitle" : "The Silence of the Lambs in 35mm",
+      "start" : "2027-02-07T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-silence-of-the-lambs-01a19e05-3cd2-cc12-b46f-9806c5e83522",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jonathan Demme",
+          "rawName" : "The Silence of the Lambs in 35mm",
+          "runtimeMinutes" : 118,
+          "year" : "1991"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5202,6 +6671,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "James Whale",
+      "feedRuntimeHint" : 75,
+      "rawTitle" : "Bride of Frankenstein in 4K",
+      "start" : "2027-02-08T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/bride-of-frankenstein-01a19dd1-70e7-81aa-2a51-beb16875b05b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Whale",
+          "rawName" : "Bride of Frankenstein in 4K",
+          "runtimeMinutes" : 75,
+          "year" : "1935"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5227,6 +6715,25 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shatara Michelle Ford",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Dreams in Nightmares",
+      "start" : "2027-02-09T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dreams-in-nightmares-01a19e06-18ae-b426-6677-a432f50563cc",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shatara Michelle Ford",
+          "rawName" : "Dreams in Nightmares",
+          "runtimeMinutes" : 128,
+          "year" : "2024"
+        }
       ]
     },
     {
@@ -5286,6 +6793,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin Brest",
+      "feedRuntimeHint" : 126,
+      "rawTitle" : "Midnight Run in 35mm",
+      "start" : "2027-02-11T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/midnight-run-01a19db2-a282-77cb-9f63-10c8424090ce",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin Brest",
+          "rawName" : "Midnight Run in 35mm",
+          "runtimeMinutes" : 126,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -5311,6 +6837,63 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "feedDirectorHint" : "Cheryl Dunye",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "Stranger Inside",
+      "start" : "2027-02-12T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/stranger-inside-01a19e06-c8a1-c1cf-b147-cc1ed3ec3ad2",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Cheryl Dunye",
+          "rawName" : "Stranger Inside",
+          "runtimeMinutes" : 97,
+          "year" : "2001"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "James Whale",
+      "feedRuntimeHint" : 75,
+      "rawTitle" : "Bride of Frankenstein in 4K",
+      "start" : "2027-02-12T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/bride-of-frankenstein-01a19dd2-678a-7bbf-ccad-84b0cd7d317a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "James Whale",
+          "rawName" : "Bride of Frankenstein in 4K",
+          "runtimeMinutes" : 75,
+          "year" : "1935"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Travis Knight",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "Kubo and the Two Strings",
+      "start" : "2027-02-13T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/kubo-and-the-two-strings-01a19d96-5b77-cd07-18f9-1cb464ef05b5",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Travis Knight",
+          "rawName" : "Kubo and the Two Strings",
+          "runtimeMinutes" : 101,
+          "year" : "2016"
+        }
       ]
     },
     {
@@ -5370,6 +6953,20 @@
       ]
     },
     {
+      "rawTitle" : "Shorts Night #2: On Becoming",
+      "start" : "2027-02-14T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/shorts-night-2-on-becoming-01a19e07-bc95-51a7-26eb-594f3fcfa9bb",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Shorts Night #2: On Becoming"
+        }
+      ]
+    },
+    {
       "rawTitle" : "Satellite Distro Film Fest: Cramps! A Period Piece",
       "start" : "2027-02-14T04:30:00.000Z",
       "ticketURL" : "https:\/\/dice.fm\/event\/6b1607908a80c70001fac292",
@@ -5380,6 +6977,158 @@
       "works" : [
         {
           "rawName" : "Satellite Distro Film Fest: Cramps! A Period Piece"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Francis Ford Coppola",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Bram Stoker’s Dracula in 4K",
+      "start" : "2027-02-14T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/bram-stokers-dracula-01a19e05-d5b9-ef27-8593-93bb42596147",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Francis Ford Coppola",
+          "rawName" : "Bram Stoker’s Dracula in 4K",
+          "runtimeMinutes" : 128,
+          "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Sanduela Asanda",
+      "feedRuntimeHint" : 96,
+      "rawTitle" : "Black Burns Fast",
+      "start" : "2027-02-15T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/black-burns-fast-01a19e08-e5aa-fadb-bc35-6d2161dac15d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Sanduela Asanda",
+          "rawName" : "Black Burns Fast",
+          "runtimeMinutes" : 96,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Florey",
+      "feedRuntimeHint" : 61,
+      "rawTitle" : "Murders in the Rue Morgue",
+      "start" : "2027-02-15T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/murders-in-the-rue-morgue-01a19dd3-15bd-643a-9b60-3e7c97d59b48",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Florey",
+          "rawName" : "Murders in the Rue Morgue",
+          "runtimeMinutes" : 61,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Dee Rees",
+      "feedRuntimeHint" : 86,
+      "rawTitle" : "Pariah",
+      "start" : "2027-02-16T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/pariah-01a19e08-63f9-65b4-513f-2296ed9fe8ef",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Dee Rees",
+          "rawName" : "Pariah",
+          "runtimeMinutes" : 86,
+          "year" : "2011"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Florey",
+      "feedRuntimeHint" : 61,
+      "rawTitle" : "Murders in the Rue Morgue",
+      "start" : "2027-02-17T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/murders-in-the-rue-morgue-01a19dd3-843c-6329-6847-20b3487aa6dd",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Florey",
+          "rawName" : "Murders in the Rue Morgue",
+          "runtimeMinutes" : 61,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ang Lee",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "Brokeback Mountain in 35mm",
+      "start" : "2027-02-18T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/brokeback-mountain-01a19db3-63da-861d-2343-67bb7b84fb2b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ang Lee",
+          "rawName" : "Brokeback Mountain in 35mm",
+          "runtimeMinutes" : 134,
+          "year" : "2005"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "The Pornographers in 4K",
+      "start" : "2027-02-19T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-pornographers-01a19f04-45e7-b9ca-909a-c1403adc1f35",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "The Pornographers in 4K",
+          "runtimeMinutes" : 128,
+          "year" : "1966"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Florey",
+      "feedRuntimeHint" : 61,
+      "rawTitle" : "Murders in the Rue Morgue",
+      "start" : "2027-02-19T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/murders-in-the-rue-morgue-01a19dd4-2c5a-9dec-4c2f-9a8549eaf743",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Florey",
+          "rawName" : "Murders in the Rue Morgue",
+          "runtimeMinutes" : 61,
+          "year" : "1932"
         }
       ]
     },
@@ -5408,6 +7157,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Intentions of Murder in 4K",
+      "start" : "2027-02-20T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/intentions-of-murder-unholy-desire-01a19f05-826e-f22f-79f8-25344fe87256",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "Intentions of Murder in 4K",
+          "runtimeMinutes" : 150,
+          "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Chris Butler",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Missing Link in 4K Dolby Vision",
+      "start" : "2027-02-20T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/missing-link-01a19d96-ec21-82d3-d630-c1a140f02f96",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Chris Butler",
+          "rawName" : "Missing Link in 4K Dolby Vision",
+          "runtimeMinutes" : 94,
+          "year" : "2019"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 123,
+      "rawTitle" : "The Insect Woman in 4K",
+      "start" : "2027-02-20T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-insect-woman-01a19f0a-920d-44ec-889f-14cba7765e7d",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "The Insect Woman in 4K",
+          "runtimeMinutes" : 123,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
       "feedRuntimeHint" : 12,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006015776187?aff=oddtdtcreator)**\n\nChildhood imagination takes flight in this charming lunar adventure. When young Mickey (Mickey McBan) and his dog journey to meet the Man in the Moon, they encounter fantastical landscapes, curious creatures and dreamlike spectacles. Combining ingenious cinematic effects with elaborate painted backdrops, this delightful silent fantasy showcases the boundless inventiveness of early cinema and its ability to make the impossible possible.\n\nDirector: William A. O'Connor. Writer: Neil McGuire. With Mickey McBan, Bynunsky Hyman.\n\n*Preservation funding provided by the Stanford Theatre Foundation. Preserved by the UCLA Film & Television Archive from a 16mm diacetate print and enlarged to 35mm*.* Laboratory services provided by the Stanford Theatre Foundation Film Preservation Center. *\n\n*New restoration!*\n\nReleased in 1922, *Grandma’s Boy* marks an important milestone in Harold Lloyd’s evolution as a feature-film comedian. Directed by Fred C. Newmeyer, this delightful comedy blends Lloyd’s inventive physical humor with a charming, character-driven story. Lloyd plays a timid young man whose confidence is transformed when his grandmother (Anna Townsend) gives him a magic talisman, endowing him with the courage needed to capture a dangerous drifter and win the heart of the girl (Mildred Davis).\n\nDirector: Fred C. Newmeyer. Screenwriters: Thomas J. Crizer, Jean Havez, Hal Roach, Sam Taylor. With: Harold Lloyd, Mildred Davis, Anna Townsend.\n\n*Digitally restored by The Packard Humanities Institute utilizing preservation elements from the UCLA Film & Television Archive and surviving holdings in the Harold Lloyd Collection.*\n\n*Programmed and notes written by Associate Motion Picture Curator Steven K. Hill.*",
       "rawTitle" : "Grandma’s Boy",
@@ -5428,6 +7234,44 @@
           "rawName" : "Grandma’s Boy",
           "runtimeMinutes" : 60,
           "year" : "1922"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryan Coogler",
+      "feedRuntimeHint" : 137,
+      "rawTitle" : "Sinners in 70mm",
+      "start" : "2027-02-21T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/sinners-01a19e06-93e6-8d96-8746-3e1f20c3fd0b",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryan Coogler",
+          "rawName" : "Sinners in 70mm",
+          "runtimeMinutes" : 137,
+          "year" : "2025"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "A Man Vanishes",
+      "start" : "2027-02-22T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/a-man-vanishes-01a19f06-4a08-484a-fad3-117eb8ff0fa1",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "A Man Vanishes",
+          "runtimeMinutes" : 130,
+          "year" : "1967"
         }
       ]
     },
@@ -5456,6 +7300,139 @@
       ]
     },
     {
+      "feedDirectorHint" : "Tod Browning",
+      "feedRuntimeHint" : 74,
+      "rawTitle" : "Dracula in 4K",
+      "start" : "2027-02-22T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dracula-01a19dd5-18b7-50ea-a4c5-ed9626e40b6c",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Tod Browning",
+          "rawName" : "Dracula in 4K",
+          "runtimeMinutes" : 74,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 139,
+      "rawTitle" : "Vengeance Is Mine in 35mm",
+      "start" : "2027-02-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/vengeance-is-mine-01a19f07-31b5-2120-8fb6-4e3b13c0562f",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "Vengeance Is Mine in 35mm",
+          "runtimeMinutes" : 139,
+          "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 117,
+      "rawTitle" : "Blade Runner: The Final Cut in 4K",
+      "start" : "2027-02-25T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/blade-runner-the-final-cut-01a19db4-09d4-853c-c06c-6df0960c07a6",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Blade Runner: The Final Cut in 4K",
+          "runtimeMinutes" : 117,
+          "year" : "1982"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tod Browning",
+      "feedRuntimeHint" : 74,
+      "rawTitle" : "Dracula in 4K",
+      "start" : "2027-02-25T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dracula-01a19dd5-7f3b-d42a-759d-0e2135babad3",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Tod Browning",
+          "rawName" : "Dracula in 4K",
+          "runtimeMinutes" : 74,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 174,
+      "rawTitle" : "Profound Desire of the Gods in 4K",
+      "start" : "2027-02-26T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/profound-desire-of-the-gods-01a19f07-ac1f-eb14-446a-c25b32cdaee1",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "Profound Desire of the Gods in 4K",
+          "runtimeMinutes" : 174,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tod Browning",
+      "feedRuntimeHint" : 74,
+      "rawTitle" : "Dracula in 4K",
+      "start" : "2027-02-26T22:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dracula-01a19dd5-df8f-182e-ef82-f2b400fea2fe",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Tod Browning",
+          "rawName" : "Dracula in 4K",
+          "runtimeMinutes" : 74,
+          "year" : "1931"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Ballad of Narayama",
+      "start" : "2027-02-27T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-ballad-of-narayama-01a19f08-695b-02b3-bfb7-ec714ef15f1c",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "The Ballad of Narayama",
+          "runtimeMinutes" : 130,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
       "feedRuntimeHint" : 82,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/shanghai-express-1932-tickets-2006015823328?aff=oddtdtcreator)**\n\n*New print!*\n\n*Shanghai Express* is a film of high fashion and glamour, beautifully shot by famed cinematographer Lee Garmes, who won an Academy Award for this film. The fourth of seven films directed by Josef von Sternberg and starring Marlene Dietrich, *Shanghai Express* was considered “*Grand Hotel *on wheels.” This shamelessly fun pre-Code film questions who can be considered respectable.\n\nDirector: Josef von Sternberg. Screenwriter: Jules Furthman. With: Marlene Dietrich, Clive Brook, Anna May Wong.\n\n*Preservation funding provided by Universal Pictures. Preserved by the UCLA Film & Television Archive from 35mm safety negative and positive materials, in cooperation with Universal Pictures. Laboratory services by YCM Laboratories. Special thanks to Robert O'Neil, David B. Oakden. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*Programmed and notes written by Theater Manager Lauren Brown.*",
       "rawTitle" : "Shanghai Express",
@@ -5470,6 +7447,77 @@
           "rawName" : "Shanghai Express",
           "runtimeMinutes" : 82,
           "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Henry Selick",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Coraline",
+      "start" : "2027-02-27T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/coraline-01a19f09-b5f0-6995-5d83-812303cb3070",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Henry Selick",
+          "rawName" : "Coraline",
+          "runtimeMinutes" : 100,
+          "year" : "2009"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "Nitrate Kisses",
+      "start" : "2027-02-27T23:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/nitrate-kisses-01a257d8-5bb2-35f0-ea49-c0c4edfedadf",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Nitrate Kisses"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Krasinski",
+      "feedRuntimeHint" : 90,
+      "rawTitle" : "A Quiet Place in DolbyVision",
+      "start" : "2027-02-28T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/a-quiet-place-01a19e07-2040-9abc-ca10-e5dace15a2db",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "John Krasinski",
+          "rawName" : "A Quiet Place in DolbyVision",
+          "runtimeMinutes" : 90,
+          "year" : "2018"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 134,
+      "rawTitle" : "The Eel",
+      "start" : "2027-03-01T02:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-eel-01a19f08-fd75-89ae-de19-7fdcd8ed0ceb",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "The Eel",
+          "runtimeMinutes" : 134,
+          "year" : "1997"
         }
       ]
     },
