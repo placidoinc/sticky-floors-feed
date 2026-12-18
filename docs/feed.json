@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-18T15:31:30.764Z",
+  "generatedAt" : "2026-12-18T17:39:28.266Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -249,25 +249,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Stanley Kubrick",
-      "feedRuntimeHint" : 144,
-      "rawTitle" : "The Shining",
-      "start" : "2026-12-18T22:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-shining-friday-matinee",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Stanley Kubrick",
-          "rawName" : "The Shining",
-          "runtimeMinutes" : 144,
-          "year" : "1980"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Karl Freund",
       "feedRuntimeHint" : 73,
       "rawTitle" : "The Mummy",
@@ -386,24 +367,6 @@
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
       "start" : "2026-12-19T03:00:00.000Z",
       "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-19T03:00:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-18-the-further-mis-adventures-of-cliff-booth-2",
       "venueID" : "newbev",
       "videoFormats" : [
         "35mm"
