@@ -14,6 +14,14 @@ struct GenerateFeed {
         var screenings = try await ZeitgeistsFetch.fetchScreenings()
         print("Kept \(screenings.count) screenings at tracked venues.")
 
+        // A venue can list one showing twice (New Beverly publishes a second
+        // event page, "...-2", for the same film and time). Same venue, same
+        // start and same title is the same showing: keep the first.
+        var seenShowings = Set<String>()
+        let beforeDedupe = screenings.count
+        screenings = screenings.filter { seenShowings.insert("\($0.venueID)|\($0.start)|\($0.rawTitle)").inserted }
+        print("Removed \(beforeDedupe - screenings.count) duplicate showing(s).")
+
         print("Scraping Vista Theatre's own site for gap-fill metadata…")
         let vistaFilms = await VistaScraper.fetchCurrentFilms()
         var vistaByKey: [String: ScrapedFilmMeta] = [:]
