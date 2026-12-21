@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-20T15:26:34.406Z",
+  "generatedAt" : "2026-12-21T19:18:28.687Z",
   "organizers" : [
 
   ],
@@ -62,694 +62,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-20T15:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593852~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brian Henson",
-      "feedRuntimeHint" : 85,
-      "rawTitle" : "The Muppet Christmas Carol",
-      "start" : "2026-12-20T15:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593854~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brian Henson",
-          "rawName" : "The Muppet Christmas Carol",
-          "runtimeMinutes" : 85,
-          "year" : "1992"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-20T15:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593856~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Lee Chang-dong",
-      "feedRuntimeHint" : 164,
-      "rawTitle" : "Possible Love",
-      "start" : "2026-12-20T15:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593855~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Lee Chang-dong",
-          "rawName" : "Possible Love",
-          "runtimeMinutes" : 164,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 13,
-      "rawTitle" : "Let's Keep This Conversation to a Minimum",
-      "start" : "2026-12-20T15:50:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593853~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "Let's Keep This Conversation to a Minimum",
-          "runtimeMinutes" : 13
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Blake Edwards",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "THE PINK PANTHER",
-      "start" : "2026-12-20T16:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/the-pink-panther-ffjr-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Blake Edwards",
-          "rawName" : "THE PINK PANTHER",
-          "runtimeMinutes" : 115,
-          "year" : "1963"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Gary Trousdale, Kirk Wise",
-      "feedRuntimeHint" : 84,
-      "rawTitle" : "Beauty and the Beast",
-      "start" : "2026-12-20T16:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31585",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Gary Trousdale, Kirk Wise",
-          "rawName" : "Beauty and the Beast",
-          "runtimeMinutes" : 84,
-          "year" : "1991"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Karel  Zeman",
-      "feedRuntimeHint" : 84,
-      "rawTitle" : "Journey to the Beginning of Time",
-      "start" : "2026-12-20T16:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31586",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Karel  Zeman",
-          "rawName" : "Journey to the Beginning of Time",
-          "runtimeMinutes" : 84,
-          "year" : "1955"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-20T16:00:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332240\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Spoons Toons & Booze Christmas Special",
-      "soldOut" : true,
-      "start" : "2026-12-20T16:15:00.000Z",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "Spoons Toons & Booze Christmas Special",
-          "runtimeMinutes" : 120
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-20T16:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593019~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Penny Marshall",
-      "feedRuntimeHint" : 124,
-      "rawTitle" : "The Preacher’s Wife",
-      "start" : "2026-12-20T16:30:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/24877135\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Penny Marshall",
-          "rawName" : "The Preacher’s Wife",
-          "runtimeMinutes" : 124,
-          "year" : "1996"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-20T17:15:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-20T17:25:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593857~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
-      "feedRuntimeHint" : 80,
-      "rawTitle" : "Naza",
-      "start" : "2026-12-20T17:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593859~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Yuval Abraham, Rachel Szor",
-          "rawName" : "Naza",
-          "runtimeMinutes" : 80,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-20T17:40:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Oscar Hudson",
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-20T17:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Oscar Hudson",
-          "rawName" : "Straight Circle"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "feedRuntimeHint" : 142,
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-20T18:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60461",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur",
-          "runtimeMinutes" : 142,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-20T18:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60404",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T18:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59545",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Carl  Theodor Dreyer",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Gertrud",
-      "start" : "2026-12-20T18:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31588",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Carl  Theodor Dreyer",
-          "rawName" : "Gertrud",
-          "runtimeMinutes" : 116,
-          "year" : "1964"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Harry O. Hoyt",
-      "feedRuntimeHint" : 110,
-      "rawTitle" : "The Lost World",
-      "start" : "2026-12-20T18:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31587",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Harry O. Hoyt",
-          "rawName" : "The Lost World",
-          "runtimeMinutes" : 110,
-          "year" : "1925"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-20T18:05:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-20T18:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60422",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-20T18:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-20T18:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60443",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-20T18:20:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589483~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Cristian Mungiu",
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-20T18:25:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Cristian Mungiu",
-          "rawName" : "Fjord"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-20T18:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60476",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-20T18:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "FATHERLAND",
-      "start" : "2026-12-20T18:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 118,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-20T18:40:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332238\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 118,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-20T19:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593858~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T19:15:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042623\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T19:30:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042625\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
-      "feedRuntimeHint" : 89,
-      "rawTitle" : "Nuisance Bear",
-      "start" : "2026-12-20T19:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593862~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Gabriela Osio Vanden, Jack Weisman",
-          "rawName" : "Nuisance Bear",
-          "runtimeMinutes" : 89,
-          "year" : "2025"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-20T19:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593860~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-20T19:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593026~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-20T20:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Marjane Satrapi",
       "feedRuntimeHint" : 96,
       "rawTitle" : "Cinema Tehran presents: Persepolis - 35MM",
@@ -765,395 +77,6 @@
           "rawName" : "Cinema Tehran presents: Persepolis - 35MM",
           "runtimeMinutes" : 96,
           "year" : "2007"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "FIST CHURCH",
-      "start" : "2026-12-20T20:00:00.000Z",
-      "venueID" : "spectacle",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nathan Fielder",
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-20T20:10:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder",
-          "rawName" : "You Can See Everything"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Joris Ivens",
-      "feedRuntimeHint" : 80,
-      "rawTitle" : "A Tale of the Wind",
-      "start" : "2026-12-20T20:15:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31589",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Joris Ivens",
-          "rawName" : "A Tale of the Wind",
-          "runtimeMinutes" : 80,
-          "year" : "1988"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
-      "start" : "2026-12-20T20:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Hong Sangsoo",
-      "feedRuntimeHint" : 90,
-      "rawTitle" : "The Day He Arrives",
-      "start" : "2026-12-20T20:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31596",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Hong Sangsoo",
-          "rawName" : "The Day He Arrives",
-          "runtimeMinutes" : 90,
-          "year" : "2012"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-20T20:30:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-20T20:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-20T20:50:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60405",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "EC: CHRISTOPHER MACLAINE",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "venueID" : "anthology",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "EC: CHRISTOPHER MACLAINE"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nathan Fielder, Lance Oppenheim",
-      "feedRuntimeHint" : 175,
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60468",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder, Lance Oppenheim",
-          "rawName" : "You Can See Everything",
-          "runtimeMinutes" : 175,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60444",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-20T21:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-20T21:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589484~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T21:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59546",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "James Gray",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "Paper Tiger",
-      "start" : "2026-12-20T21:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60485",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "James Gray",
-          "rawName" : "Paper Tiger",
-          "runtimeMinutes" : 115,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Judd Ehrlich",
-      "rawTitle" : "Jane Elliott Against the World",
-      "start" : "2026-12-20T21:20:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Judd Ehrlich",
-          "rawName" : "Jane Elliott Against the World"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-20T21:25:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332239\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-20T21:40:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60423",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Beth de Araújo",
-      "feedRuntimeHint" : 119,
-      "rawTitle" : "Josephine",
-      "start" : "2026-12-20T21:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593865~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Beth de Araújo",
-          "rawName" : "Josephine",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Wilson",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "The History of Concrete",
-      "start" : "2026-12-20T21:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593861~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "John Wilson",
-          "rawName" : "The History of Concrete",
-          "runtimeMinutes" : 101
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-20T21:55:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593863~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Terence  Young",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "From Russia with Love",
-      "soldOut" : true,
-      "start" : "2026-12-20T22:00:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Terence  Young",
-          "rawName" : "From Russia with Love",
-          "runtimeMinutes" : 115,
-          "year" : "1963"
         }
       ]
     },
@@ -1177,512 +100,6 @@
       ]
     },
     {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-20T22:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Hong Sangsoo",
-      "feedRuntimeHint" : 84,
-      "rawTitle" : "The Day She Returns",
-      "start" : "2026-12-20T22:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31595",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Hong Sangsoo",
-          "rawName" : "The Day She Returns",
-          "runtimeMinutes" : 84,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-20T22:30:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T22:35:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042624\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Luchino Visconti",
-      "feedRuntimeHint" : 129,
-      "rawTitle" : "L'INNOCENTE",
-      "start" : "2026-12-20T22:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Luchino Visconti",
-          "rawName" : "L'INNOCENTE",
-          "runtimeMinutes" : 129,
-          "year" : "1976"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-20T22:50:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042626\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "MONO NO AWARE XX: REDUX PROGRAM",
-      "start" : "2026-12-20T23:00:00.000Z",
-      "venueID" : "anthology",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "MONO NO AWARE XX: REDUX PROGRAM"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-20T23:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-20T23:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593031~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES",
-      "start" : "2026-12-20T23:30:00.000Z",
-      "venueID" : "anthology",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "CIPRÌ & MARESCO PGM 2: (IN)HUMAN URGES"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nathan Fielder",
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-20T23:30:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder",
-          "rawName" : "You Can See Everything"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-20T23:45:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60477",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Cristian Mungiu",
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-20T23:45:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Cristian Mungiu",
-          "rawName" : "Fjord"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-20T23:50:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60445",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-21T00:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589485~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-21T00:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "SUNDAY WITH GENET: Cinema, Desire, and Revolt",
-      "start" : "2026-12-21T00:00:00.562Z",
-      "venueID" : "maysles",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-21T00:05:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60424",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-21T00:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593864~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-21T00:10:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332241\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose (Open Captioning)",
-      "start" : "2026-12-21T00:15:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593866~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose (Open Captioning)",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Wilson",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "The History of Concrete",
-      "start" : "2026-12-21T00:20:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593868~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "John Wilson",
-          "rawName" : "The History of Concrete",
-          "runtimeMinutes" : 101
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ishiro Honda",
-      "feedRuntimeHint" : 96,
-      "rawTitle" : "Godzilla",
-      "soldOut" : true,
-      "start" : "2026-12-21T00:20:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Ishiro Honda",
-          "rawName" : "Godzilla",
-          "runtimeMinutes" : 96,
-          "year" : "1954"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "feedRuntimeHint" : 142,
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-21T00:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60462",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur",
-          "runtimeMinutes" : 142,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-21T00:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59547",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-21T00:30:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-20",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-21T00:40:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60406",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-21T00:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Multiple Dirs",
-      "feedRuntimeHint" : 40,
-      "rawTitle" : "Empathy and Disaster",
-      "start" : "2026-12-21T00:45:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31594",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Multiple Dirs",
-          "rawName" : "Empathy and Disaster",
-          "runtimeMinutes" : 40,
-          "year" : "1906"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-21T00:50:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Frédéric Da",
       "feedRuntimeHint" : 75,
       "rawTitle" : "Isaiah's Phone + Q&A",
@@ -1698,290 +115,6 @@
           "rawName" : "Isaiah's Phone + Q&A",
           "runtimeMinutes" : 75,
           "year" : "2024"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-21T01:15:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
-      "start" : "2026-12-21T01:30:00.000Z",
-      "venueID" : "anthology",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "CIPRÌ & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "FATHERLAND",
-      "start" : "2026-12-21T01:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-21T01:55:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042628\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "William Friedkin",
-      "feedRuntimeHint" : 121,
-      "rawTitle" : "Sorcerer",
-      "start" : "2026-12-21T02:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31593",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "William Friedkin",
-          "rawName" : "Sorcerer",
-          "runtimeMinutes" : 121,
-          "year" : "1977"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-21T02:10:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25042627\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "James Gray",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "Paper Tiger",
-      "start" : "2026-12-21T02:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60486",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "James Gray",
-          "rawName" : "Paper Tiger",
-          "runtimeMinutes" : 115,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-21T02:15:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593037~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-21T02:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60446",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Merian C.  Cooper, Ernest B.  Schoedsack",
-      "feedRuntimeHint" : 100,
-      "rawTitle" : "King Kong",
-      "soldOut" : true,
-      "start" : "2026-12-21T02:20:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Merian C.  Cooper, Ernest B.  Schoedsack",
-          "rawName" : "King Kong",
-          "runtimeMinutes" : 100,
-          "year" : "1933"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-21T02:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60425",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
-      "feedRuntimeHint" : 89,
-      "rawTitle" : "Nuisance Bear",
-      "start" : "2026-12-21T02:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593869~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Gabriela Osio Vanden, Jack Weisman",
-          "rawName" : "Nuisance Bear",
-          "runtimeMinutes" : 89,
-          "year" : "2025"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-21T02:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593870~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-21T02:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589486~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-21T02:45:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332242\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-21T02:50:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593867~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
         }
       ]
     },
@@ -2435,8 +568,8 @@
       "feedDirectorHint" : "Lee  Chang-dong",
       "feedRuntimeHint" : 139,
       "rawTitle" : "Poetry",
+      "soldOut" : true,
       "start" : "2026-12-21T20:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31765",
       "venueID" : "metrograph",
       "videoFormats" : [
         "4K DCP"
@@ -7082,6 +5215,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-24T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60611",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Denis Villeneuve",
       "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
@@ -7147,6 +5299,25 @@
           "rawName" : "It's a Wonderful Life",
           "runtimeMinutes" : 130,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-24T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60588",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -7469,6 +5640,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-24T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60573",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Eggers",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Werwulf",
@@ -7702,6 +5892,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-25T00:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60612",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "ALL OF A SUDDEN",
       "start" : "2026-12-25T00:45:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
@@ -7790,6 +5999,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-25T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60596",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -8023,6 +6251,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-25T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60613",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-25T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60552",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -8037,6 +6303,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-25T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60597",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -8213,6 +6498,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-25T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60598",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-25T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60553",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -8227,6 +6550,25 @@
           "director" : "Jesse Eisenberg",
           "rawName" : "The Debut",
           "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-25T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60589",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -8308,6 +6650,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-25T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60574",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Eggers",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Werwulf",
@@ -8365,6 +6726,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-26T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60614",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tim Burton",
       "feedRuntimeHint" : 126,
       "rawTitle" : "Batman Returns",
@@ -8387,8 +6767,8 @@
       "feedDirectorHint" : "Éric Rohmer",
       "feedRuntimeHint" : 114,
       "rawTitle" : "A Tale of Winter",
+      "soldOut" : true,
       "start" : "2026-12-26T00:20:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31630",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -8399,6 +6779,25 @@
           "rawName" : "A Tale of Winter",
           "runtimeMinutes" : 114,
           "year" : "1992"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-26T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60554",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -8417,6 +6816,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-26T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60575",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -8631,6 +7049,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-26T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60615",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-26T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60555",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -8645,6 +7101,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-26T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60599",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -8783,6 +7258,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-26T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60600",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-26T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60556",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Akira Kurosawa",
       "feedRuntimeHint" : 143,
       "rawTitle" : "Ikiru",
@@ -8840,6 +7353,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-26T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60590",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -8873,6 +7405,25 @@
           "director" : "Lukas Dhont",
           "rawName" : "Coward",
           "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-26T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60576",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -8935,6 +7486,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-27T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60616",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Todd Haynes",
       "feedRuntimeHint" : 118,
       "rawTitle" : "Carol [DCP]",
@@ -8950,6 +7520,44 @@
           "rawName" : "Carol [DCP]",
           "runtimeMinutes" : 118,
           "year" : "2015"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-27T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60557",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-27T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60577",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -9144,6 +7752,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-27T17:50:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593380~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Joel Coen",
       "feedRuntimeHint" : 111,
       "rawTitle" : "The Hudsucker Proxy",
@@ -9159,6 +7786,44 @@
           "rawName" : "The Hudsucker Proxy",
           "runtimeMinutes" : 111,
           "year" : "1994"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-27T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60617",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-27T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60558",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -9215,6 +7880,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-27T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60601",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -9296,6 +7980,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-27T20:45:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593384~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -9334,6 +8037,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-27T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60602",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Thor Klein",
       "feedRuntimeHint" : 103,
       "rawTitle" : "Leonora in the Morning Light + Q&A",
@@ -9353,6 +8075,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-27T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60559",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -9367,6 +8108,25 @@
           "director" : "Jesse Eisenberg",
           "rawName" : "The Debut",
           "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-27T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60591",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -9429,6 +8189,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward (Open Captioning)",
+      "start" : "2026-12-27T23:40:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593405~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward (Open Captioning)",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-27T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60578",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Eggers",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Werwulf",
@@ -9486,6 +8284,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-28T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60618",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-28T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60560",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
       "feedRuntimeHint" : 101,
       "rawTitle" : "Black Narcissus",
@@ -9520,6 +8356,25 @@
           "rawName" : "Climax",
           "runtimeMinutes" : 97,
           "year" : "2018"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-28T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60579",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -9575,6 +8430,25 @@
         {
           "director" : "Robert Eggers",
           "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-28T02:35:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593392~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
           "runtimeMinutes" : 120,
           "year" : "2026"
         }
@@ -9657,6 +8531,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-28T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60619",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-28T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60561",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -9671,6 +8583,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-28T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60603",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -9790,6 +8721,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-28T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60604",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-28T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60562",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -9828,6 +8797,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-28T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60592",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -9842,6 +8830,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-28T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60580",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -9923,6 +8930,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-29T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60620",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Satyajit Ray",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Pather Panchali",
@@ -9942,6 +8968,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-29T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60563",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -9956,6 +9001,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-29T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60581",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -10094,6 +9158,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-29T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60621",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-29T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60564",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -10108,6 +9210,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-29T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60605",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -10227,6 +9348,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-29T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60606",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-29T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60565",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -10265,6 +9424,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-29T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60593",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Lee Chang-dong",
       "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
@@ -10298,6 +9476,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-29T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60582",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -10379,6 +9576,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-30T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60622",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-30T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60566",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -10393,6 +9628,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-30T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60583",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -10531,6 +9785,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-30T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60623",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-30T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60567",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "John McTiernan",
       "feedRuntimeHint" : 132,
       "rawTitle" : "Die Hard [35mm]",
@@ -10564,6 +9856,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-30T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60607",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -10702,6 +10013,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-30T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60608",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-30T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60568",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -10716,6 +10065,25 @@
           "director" : "Jesse Eisenberg",
           "rawName" : "The Debut",
           "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-30T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60594",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
           "year" : "2026"
         }
       ]
@@ -10754,6 +10122,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-30T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60584",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -10835,6 +10222,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-31T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60624",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-31T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60569",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -10869,6 +10294,25 @@
           "rawName" : "Stalker",
           "runtimeMinutes" : 163,
           "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-31T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60585",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
         }
       ]
     },
@@ -10987,6 +10431,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2026-12-31T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60595",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-31T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60570",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -11001,6 +10483,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-31T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60609",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
           "year" : "2026"
         }
       ]
@@ -11082,6 +10583,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2026-12-31T20:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60610",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-31T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60586",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -11120,6 +10659,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-31T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60571",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -11135,25 +10693,6 @@
           "rawName" : "The Debut",
           "runtimeMinutes" : 105,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Terence  Young",
-      "feedRuntimeHint" : 115,
-      "rawTitle" : "From Russia with Love",
-      "start" : "2026-12-31T21:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31724",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Terence  Young",
-          "rawName" : "From Russia with Love",
-          "runtimeMinutes" : 115,
-          "year" : "1963"
         }
       ]
     },
@@ -11177,6 +10716,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Terence  Young",
+      "feedRuntimeHint" : 115,
+      "rawTitle" : "From Russia with Love",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31724",
+      "venueID" : "metrograph",
+      "videoFormats" : [
+        "4K DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Terence  Young",
+          "rawName" : "From Russia with Love",
+          "runtimeMinutes" : 115,
+          "year" : "1963"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2026-12-31T22:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60625",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2026-12-31T23:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60572",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Mike Leigh",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Tender Loving Care",
@@ -11191,6 +10787,25 @@
           "director" : "Mike Leigh",
           "rawName" : "Tender Loving Care",
           "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2026-12-31T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60587",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
           "year" : "2026"
         }
       ]
@@ -11348,6 +10963,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-01T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60636",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-01T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60726",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Terrence  Malick",
       "feedRuntimeHint" : 139,
       "rawTitle" : "The Tree of Life",
@@ -11382,6 +11035,82 @@
           "rawName" : "The Train",
           "runtimeMinutes" : 133,
           "year" : "1964"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-01T18:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60705",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-01T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60651",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-01T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60663",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-01T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60684",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -11424,6 +11153,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-01T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60706",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-01T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60664",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-01T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60652",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-01T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60727",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-01T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60685",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-01T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60645",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "John Carpenter",
       "feedRuntimeHint" : 91,
       "rawTitle" : "Assault on Precinct 13",
@@ -11462,6 +11305,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-01T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60707",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-01T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60626",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-01T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60665",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-02T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60686",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-02T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60637",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-02T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60728",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Douglas Sirk",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Imitation of Life",
@@ -11477,6 +11434,82 @@
           "rawName" : "Imitation of Life",
           "runtimeMinutes" : 125,
           "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-02T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60708",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-02T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60627",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-02T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60687",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-02T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60666",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11576,6 +11609,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-02T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60638",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-02T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60729",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-02T18:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60709",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-02T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60653",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-02T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60667",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-02T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60688",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Lee Chang-dong",
       "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love - 35MM",
@@ -11629,6 +11776,120 @@
           "rawName" : "Stalker",
           "runtimeMinutes" : 163,
           "year" : "1979"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-02T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60710",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-02T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60668",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-02T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60654",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-02T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60730",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-02T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60689",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-02T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60646",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -11690,6 +11951,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-02T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60711",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-02T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60628",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-02T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60669",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-03T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60690",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-03T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60639",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-03T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60731",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Hype Williams",
       "feedRuntimeHint" : 96,
       "rawTitle" : "Belly - 35MM",
@@ -11743,6 +12118,82 @@
           "rawName" : "Die Hard With A Vengeance",
           "runtimeMinutes" : 128,
           "year" : "1995"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-03T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60712",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-03T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60629",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-03T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60691",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-03T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60670",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -11842,6 +12293,120 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-03T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60640",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-03T18:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60732",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-03T18:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60713",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-03T18:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60655",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-03T18:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60671",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-03T18:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60692",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Éric Rohmer",
       "feedRuntimeHint" : 114,
       "rawTitle" : "A Tale of Winter",
@@ -11931,6 +12496,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-03T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60714",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ousmane Sembène",
       "feedRuntimeHint" : 124,
       "rawTitle" : "Moolaadé",
@@ -11946,6 +12530,101 @@
           "rawName" : "Moolaadé",
           "runtimeMinutes" : 124,
           "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-03T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60672",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-03T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60656",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-03T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60733",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-03T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60693",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-03T21:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60647",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
         }
       ]
     },
@@ -12025,6 +12704,101 @@
       ]
     },
     {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-03T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60715",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-03T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60630",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-03T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60673",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-04T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60694",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-04T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60641",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Martin McDonagh",
       "feedRuntimeHint" : 116,
       "rawTitle" : "Wild Horse Nine",
@@ -12044,6 +12818,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-04T00:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60734",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "EC: ROBERT NELSON",
       "start" : "2027-01-04T00:45:00.000Z",
       "venueID" : "anthology",
@@ -12053,6 +12846,82 @@
       "works" : [
         {
           "rawName" : "EC: ROBERT NELSON"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-04T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60716",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-04T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60631",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-04T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60695",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-04T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60674",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
         }
       ]
     },
@@ -12095,6 +12964,139 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-04T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60735",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-04T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60675",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-04T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60657",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-04T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60717",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-04T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60648",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-04T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60696",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-04T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60676",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Andrew Noren",
       "feedRuntimeHint" : 48,
       "rawTitle" : "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
@@ -12109,6 +13111,82 @@
           "rawName" : "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
           "runtimeMinutes" : 48,
           "year" : "1967"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-04T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60633",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-04T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60718",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-05T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60642",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-05T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60697",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12128,6 +13206,25 @@
           "rawName" : "The Magnificent Ambersons - 35MM",
           "runtimeMinutes" : 88,
           "year" : "1942"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-05T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60736",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
         }
       ]
     },
@@ -12166,6 +13263,196 @@
       ]
     },
     {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-05T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60677",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-05T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60658",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-05T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60698",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-05T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60719",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-05T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60737",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-05T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60678",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-05T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60659",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-05T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60720",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-05T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60649",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-05T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60699",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "rawTitle" : "EC: SIDNEY PETERSON",
       "start" : "2027-01-05T23:30:00.000Z",
       "venueID" : "anthology",
@@ -12175,6 +13462,101 @@
       "works" : [
         {
           "rawName" : "EC: SIDNEY PETERSON"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-05T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60679",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-05T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60634",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-05T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60721",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-06T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60643",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-06T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60700",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12198,6 +13580,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-06T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60738",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Yasujiro Ozu",
       "rawTitle" : "EC: I WAS BORN, BUT…",
       "start" : "2027-01-06T01:30:00.000Z",
@@ -12209,6 +13610,82 @@
         {
           "director" : "Yasujiro Ozu",
           "rawName" : "EC: I WAS BORN, BUT…"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-06T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60680",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-06T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60660",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-06T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60701",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-06T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60722",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
         }
       ]
     },
@@ -12232,6 +13709,139 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-06T21:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60739",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-06T21:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60681",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-06T21:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60661",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-06T21:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60723",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Simon Stone",
+      "feedRuntimeHint" : 111,
+      "rawTitle" : "Elsinore",
+      "start" : "2027-01-06T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60650",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Simon Stone",
+          "rawName" : "Elsinore",
+          "runtimeMinutes" : 111,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-06T21:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60702",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-06T23:40:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60682",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tobe Hooper",
       "feedRuntimeHint" : 83,
       "rawTitle" : "THE TEXAS CHAIN SAW MASSACRE",
@@ -12246,6 +13856,82 @@
           "rawName" : "THE TEXAS CHAIN SAW MASSACRE",
           "runtimeMinutes" : 83,
           "year" : "1974"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jordan Firstman",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "Club Kid",
+      "start" : "2027-01-06T23:45:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60635",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jordan Firstman",
+          "rawName" : "Club Kid",
+          "runtimeMinutes" : 122,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-06T23:50:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60724",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ryusuke Hamaguchi",
+      "feedRuntimeHint" : 197,
+      "rawTitle" : "All of a Sudden",
+      "start" : "2027-01-07T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60644",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ryusuke Hamaguchi",
+          "rawName" : "All of a Sudden",
+          "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-07T00:00:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60703",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
         }
       ]
     },
@@ -12269,6 +13955,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Denis Villeneuve",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Dune: Part Three",
+      "start" : "2027-01-07T00:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60740",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Denis Villeneuve",
+          "rawName" : "Dune: Part Three",
+          "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tobe Hooper",
       "feedRuntimeHint" : 89,
       "rawTitle" : "EGGSHELLS",
@@ -12283,6 +13988,82 @@
           "rawName" : "EGGSHELLS",
           "runtimeMinutes" : 89,
           "year" : "1969"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Eggers",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Werwulf",
+      "start" : "2027-01-07T02:10:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60683",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Eggers",
+          "rawName" : "Werwulf",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Martin McDonagh",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "Wild Horse Nine",
+      "start" : "2027-01-07T02:15:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60662",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Martin McDonagh",
+          "rawName" : "Wild Horse Nine",
+          "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jesse Eisenberg",
+      "feedRuntimeHint" : 105,
+      "rawTitle" : "The Debut",
+      "start" : "2027-01-07T02:20:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60704",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jesse Eisenberg",
+          "rawName" : "The Debut",
+          "runtimeMinutes" : 105,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 108,
+      "rawTitle" : "Tender Loving Care",
+      "start" : "2027-01-07T02:30:00.000Z",
+      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60725",
+      "venueID" : "bam",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "Tender Loving Care",
+          "runtimeMinutes" : 108,
+          "year" : "2026"
         }
       ]
     },
