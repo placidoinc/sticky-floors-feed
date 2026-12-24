@@ -52,6 +52,20 @@ struct GenerateFeed {
         }
         print("Filled \(filled) Vista screening(s) with scraped director/runtime hints.")
 
+        // A source quietly dropping a venue (the Egyptian sat at zero for
+        // eleven days, unnoticed) shows up as that venue's count collapsing.
+        // Flag any venue that falls below 40% of its previous count so the
+        // run ends red and GitHub emails. A genuinely quiet venue can trip
+        // this once; that is the price of not missing a real outage.
+        var nowCounts: [String: Int] = [:]
+        for s in screenings { nowCounts[s.venueID, default: 0] += 1 }
+        for (venue, before) in previousVenueCounts().sorted(by: { $0.key < $1.key }) where before >= 10 {
+            let now = nowCounts[venue, default: 0]
+            if now * 5 < before * 2 {
+                warnings.append("\(venue): \(now) screenings now vs \(before) last run")
+            }
+        }
+
         let isoFormatter = ISO8601DateFormatter()
         isoFormatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
         let feed = Feed(
@@ -76,6 +90,16 @@ struct GenerateFeed {
             try (warnings.joined(separator: "\n") + "\n").write(to: warningFile, atomically: true, encoding: .utf8)
             print("WARNINGS:\n" + warnings.joined(separator: "\n"))
         }
+    }
+
+    /// Per-venue screening counts in the feed currently on disk.
+    static func previousVenueCounts() -> [String: Int] {
+        struct Previous: Decodable { let screenings: [FeedScreening] }
+        guard let data = try? Data(contentsOf: URL(fileURLWithPath: "docs/feed.json")),
+              let previous = try? JSONDecoder().decode(Previous.self, from: data) else { return [:] }
+        var counts: [String: Int] = [:]
+        for s in previous.screenings { counts[s.venueID, default: 0] += 1 }
+        return counts
     }
 
     /// Upcoming screenings of one venue in the feed currently on disk.
