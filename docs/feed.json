@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-24T17:28:45.163Z",
+  "generatedAt" : "2026-12-24T17:33:47.631Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -98,26 +98,6 @@
           "rawName" : "Female Trouble on 35mm",
           "runtimeMinutes" : 98,
           "year" : "1974"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 131,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
-      "rawTitle" : "IT'S A WONDERFUL LIFE",
-      "start" : "2026-12-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-23-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "IT'S A WONDERFUL LIFE",
-          "runtimeMinutes" : 131,
-          "year" : "1946"
         }
       ]
     },
@@ -361,26 +341,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jon Favreau",
-      "feedRuntimeHint" : 97,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nOne Christmas Eve a long time ago, a baby crawled into Santa’s bag of toys… Raised as an elf, Buddy grows into an adult three times larger than the biggest elf–and realizes that he will never truly fit in at the North Pole. This holiday season, Buddy goes looking for his true place in the world–in New York City. Buddy finds his workaholic father–who’s on Santa’s “naughty” list, a new mother and a 10-year-old brother who doesn’t believe in Santa Claus or elves. Here, now, Buddy discovers his destiny–to save Christmas for New York and the world!​\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "ELF",
-      "start" : "2026-12-25T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elf-12-24-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Jon Favreau",
-          "rawName" : "ELF",
-          "runtimeMinutes" : 97,
-          "year" : "2003"
-        }
       ]
     },
     {
@@ -658,33 +618,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Michael Dudok de Wit",
-      "feedRuntimeHint" : 6,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**“The Monk and the Fish”, 1994, Dir. Michael Dudok de Wit, 6 Min, Folimage, France**\n\nA plump and exuberant monk goes fishing, and a playful fish eludes him.\n\nFORMAT: DCP\n\n**PAPER MOON, 1973, Dir. Peter Bogdanovich, 102 Min, Paramount, USA**\n\nDirector Peter Bogdanovich’s Depression-era tale of confidence man Ryan O’Neal and his young daughter (Tatum O’Neal, who won a Best Supporting Actress Oscar) fleecing naive citizens from town to town in the American Midwest is rendered in glistening and appropriately gritty black, gray and white tones by cinematographer Laszlo Kovacs. Co-starring Madeline Kahn and John Hillerman.\n\nFORMAT: DCP",
-      "rawTitle" : "\"The Monk and the Fish\" \/ PAPER MOON",
-      "start" : "2026-12-26T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/paper-moon-12-26-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP",
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Michael Dudok de Wit",
-          "rawName" : "“The Monk and the Fish”,",
-          "runtimeMinutes" : 6,
-          "year" : "1994"
-        },
-        {
-          "director" : "Peter Bogdanovich",
-          "rawName" : "PAPER MOON,",
-          "runtimeMinutes" : 102,
-          "year" : "1973"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "David Fincher",
       "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -848,26 +781,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Paul Thomas Anderson",
-      "feedRuntimeHint" : 95,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nA beleaguered small-business owner gets a harmonium and embarks on a romantic journey with a mysterious woman.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
-      "rawTitle" : "PUNCH-DRUNK LOVE",
-      "start" : "2026-12-27T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/punch-drunk-love-12-26-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Paul Thomas Anderson",
-          "rawName" : "PUNCH-DRUNK LOVE",
-          "runtimeMinutes" : 95,
-          "year" : "2002"
-        }
       ]
     },
     {
@@ -1161,26 +1074,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Robert Zemeckis",
-      "feedRuntimeHint" : 116,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen teenager Marty McFly is blasted to 1955 in the DeLorean time machine created by the eccentric Doc Brown, he finds himself mixed up in a time-shattering chain reaction that could vaporize his future—and leave him trapped in the past.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: USA",
-      "rawTitle" : "BACK TO THE FUTURE",
-      "start" : "2026-12-28T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/back-to-the-future-12-27-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Robert Zemeckis",
-          "rawName" : "BACK TO THE FUTURE",
-          "runtimeMinutes" : 116,
-          "year" : "1985"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Peter Jackson",
       "feedRuntimeHint" : 179,
       "rawDescription" : "**Screenwriters**: Philippa Boyens, Stephen Sinclair from the novels by J.R.R. Tolkien\n\n**Producers**: Fran Walsh,  Barrie M. Osborne, Eric Monette\n\nVidiots is finally bringing you the full day of hobbits, wizards, elves and masterful fantasy you&#8217;ve been asking for with an entire day of Peter Jackson&#8217;s original epic *Lord of the Rings* trilogy! Continue on the magical journey with *The Two Towers!*\n\nFrodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring&#8211;but on separate paths. Their destinies lie at two towers &#8211; Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron&#8217;s fortress at Barad-dur, deep within the dark lands of Mordor.\n\nAnd the magic doesn&#8217;t stop there! Join us for all three (separate tickets required) all day!\n\n[The Fellowship of the Ring](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-fellowship-of-the-ring\/) &#8211; 12:00pm\n\n[The Two Towers](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-two-towers\/) &#8211; 4:00pm\n\n[The Return of the King](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-return-of-the-king\/) &#8211; 7:45pm\n\nJoin us for all three and show the Box Office your tickets for a free prize, special reserved seating, and a chance to win some magical Vidiots merch!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
@@ -1289,26 +1182,6 @@
           "rawName" : "FROM BEYOND",
           "runtimeMinutes" : 86,
           "year" : "1986"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrew Davis",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nNominated for seven Academy Awards, including Best Picture, this 1993 box-office blockbuster is as compelling today as when it first stormed into theaters. Harrison Ford and Tommy Lee Jones race through a breathless manhunt of a movie based on the classic television series of the ’60s. Ford is prison escapee Dr. Richard Kimble, a Chicago surgeon falsely convicted of killing his wife and determined to prove his innocence by leading his pursuers to the one-armed man who actually committed the crime. Jones is Sam Gerard, an unrelenting bloodhound of a U.S. Marshal. They are hunted and hunter, locked in a nonstop chase with one exhilarating speed: all-out.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "THE FUGITIVE",
-      "start" : "2026-12-28T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-fugitive-12-27-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Andrew Davis",
-          "rawName" : "THE FUGITIVE",
-          "runtimeMinutes" : 130,
-          "year" : "1993"
         }
       ]
     },
@@ -2114,26 +1987,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Paul Thomas Anderson",
-      "feedRuntimeHint" : 155,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nDuring disco’s 1970s heyday, 17-year-old busboy Eddie Adams is looking for a break when he is spotted by veteran porn director Jack Horner. Horner rechristens Eddie ‘Dirk Diggler’ and makes him a star of adult cinema. Enjoying his new-found fame and a hedonistic lifestyle to match, Eddie is little prepared for the changes in the porn industry that are to come with the arrival of the 1980s and the rise of video tape.\n\nFORMAT: 70mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
-      "rawTitle" : "BOOGIE NIGHTS in 70mm",
-      "start" : "2027-01-01T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/boogie-nights-in-70mm-12-31-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "70mm"
-      ],
-      "works" : [
-        {
-          "director" : "Paul Thomas Anderson",
-          "rawName" : "BOOGIE NIGHTS in 70mm",
-          "runtimeMinutes" : 155,
-          "year" : "1997"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Jim Jarmusch",
       "feedRuntimeHint" : 89,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In English and Hungarian with English subtitles.*\n\nRootless Hungarian émigré Willie (John Lurie), his pal Eddie (Richard Edson) and visiting sixteen-year-old cousin Eva (Eszter Balint) always manage to make the least of any situation, whether aimlessly traversing the drab interiors and environs of New York City, Cleveland or an anonymous Florida suburb. With its delicate humor and dramatic nonchalance, Jim Jarmusch’s one-of-a-kind minimalist masterpiece STRANGER THAN PARADISE forever transformed the landscape of American independent cinema.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: USA",
@@ -2150,33 +2003,6 @@
           "rawName" : "STRANGER THAN PARADISE",
           "runtimeMinutes" : 89,
           "year" : "1984"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Norman Z. McLeod",
-      "feedRuntimeHint" : 68,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**HORSE FEATHERS, 1932, Dir. Norman Z. McLeod, 68 Mins, Universal, USA**\n\nAs president of Huxley College, the fun-loving Professor Wagstaff attempts to help his son finally graduate after 12 years by arranging to “buy” professional football players for an upcoming game against rival Darwin University. But the plan takes an unexpected twist when a bootlegger and a dogcatcher are mistaken for the athletes and accidentally hired instead.\n\nFORMAT: DCP\n\n**A NIGHT IN CASABLANCA, 1946, Dir. Archie L. Mayo, 85 Mins, AGFA, USA**\n\nWidely considered the best of the Marx Brothers’ later comedies, A NIGHT IN CASABLANCA was even celebrated by ultra-discerning critic Pauline Kael. The Marx trio bring freshly anarchic energy to this post-war spoof of wartime intrigue, prompting Warner Bros (producers of CASABLANCA) to threaten legal action over the title. Groucho responded, “I am sure that the average movie fan could learn in time to distinguish between Ingrid Bergman and Harpo.” Here, Groucho plays the new manager of a hotel in Casablanca, where several previous managers have been murdered while a scheming villain (Marx regular Sig Rumann) plots to steal the hotel’s cache of Nazi treasure. Chico and Harpo are up to their usual antics (including piano and harp interludes, respectively), and they all give Rumann the runaround in the film’s funniest and most perfectly choreographed scene. The brothers made their final film together three years later, but as any fan will tell you, A NIGHT IN CASABLANCA was the last Marx comedy that matters.\n\nFORMAT: DCP",
-      "rawTitle" : "HORSE FEATHERS \/ A NIGHT IN CASABLANCA",
-      "start" : "2027-01-01T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/horse-feathers-a-day-at-the-races-01-01-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP",
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Norman Z. McLeod",
-          "rawName" : "HORSE FEATHERS,",
-          "runtimeMinutes" : 68,
-          "year" : "1932"
-        },
-        {
-          "director" : "Archie L. Mayo",
-          "rawName" : "A NIGHT IN CASABLANCA,",
-          "runtimeMinutes" : 85,
-          "year" : "1946"
         }
       ]
     },
@@ -2237,26 +2063,6 @@
           "rawName" : "RENT",
           "runtimeMinutes" : 135,
           "year" : "2005"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Paul Thomas Anderson",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "### **ABOUT THE FILM: **\n\nRenowned dressmaker Reynolds Woodcock (Daniel Day-Lewis) and his sister (Lesley Manville) are at the center of British fashion in the 1950s, dressing royalty, movie stars and socialites with the distinct style of the House of Woodcock. Women come and go through the confirmed bachelor’s orbit—until he comes across young, strong-willed Alma (Vicky Krieps), who becomes his muse and lover, disrupting his carefully tailored life.\n\nFORMAT: 70mm\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: USA",
-      "rawTitle" : "PHANTOM THREAD in 70mm",
-      "start" : "2027-01-02T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/phantom-thread-in-70mm-01-01-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "70mm"
-      ],
-      "works" : [
-        {
-          "director" : "Paul Thomas Anderson",
-          "rawName" : "PHANTOM THREAD in 70mm",
-          "runtimeMinutes" : 130,
-          "year" : "2017"
         }
       ]
     },
@@ -2544,26 +2350,6 @@
           "rawName" : "Neon Genesis Evangelion: The End of Evangelion",
           "runtimeMinutes" : 87,
           "year" : "1997"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Stanley Kubrick",
-      "feedRuntimeHint" : 149,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nWith 2001: A SPACE ODYSSEY, director Stanley Kubrick redefined the limits of filmmaking in this classic science fiction masterpiece. To begin his voyage into the future, Kubrick visits our prehistoric ape-ancestry past, then leaps millennia into colonized space, and ultimately whisks astronaut Bowman into uncharted realms of space, perhaps even into immortality.\n\nFORMAT: 70mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: UK\/USA",
-      "rawTitle" : "2001: A SPACE ODYSSEY in 70mm",
-      "start" : "2027-01-03T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/2001-a-space-odyssey-in-70mm-01-02-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "70mm"
-      ],
-      "works" : [
-        {
-          "director" : "Stanley Kubrick",
-          "rawName" : "2001: A SPACE ODYSSEY in 70mm",
-          "runtimeMinutes" : 149,
-          "year" : "1968"
         }
       ]
     },
@@ -2919,26 +2705,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Philip Kaufman",
-      "feedRuntimeHint" : 193,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nIn the middle of the 20th Century, America pondered its future—and looked to the skies.\n\nBased on Tom Wolfe’s book, THE RIGHT STUFF is the tale of how that future began, a thrilling epic of intrepid test pilot Chuck Yeager and the seven pioneering astronauts of the Project Mercury space program.Nominated for eight Academy Awards, including “Best Picture,” Philip Kaufman scripts and directs, pushing the envelope with a filmmaking bravado that matches this soaring story of training and heroism; and of sudden fame for which there is no training.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "THE RIGHT STUFF",
-      "start" : "2027-01-04T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-right-stuff-01-03-2027\/",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Philip Kaufman",
-          "rawName" : "THE RIGHT STUFF",
-          "runtimeMinutes" : 193,
-          "year" : "1983"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 152,
       "rawDescription" : "**Screenwriter**: Jonathan Nolan\n\n**Producers**: Emma Thomas,  Charles Roven\n\nVidiots remembers the legendary **Sir Michael Caine** with a special screening of Christopher Nolan&#8217;s ***The Dark Knight***.\n\nVidiots is sending out the bat signal for Christopher Nolan&#8217;s second Batman film, and you&#8217;d be a fool or a supervillain to miss it! Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker. With a continuation of Nolan&#8217;s dark, gritty realism infused into the comic&#8217;s lore and featuring Heath Ledger&#8217;s uncanny turn as The Joker and the enduring comfort of Michael Caine as Bruce&#8217;s faithful butler Alfred, this is a night in Gotham best watched on the big screen in glorious celluloid!\n\n**Picks from the Video Store**\n\nBring home more comic book adaptations &#8211; from the wild to the wonderful!\n\n*Tank Girl, Ghost World, Sin City*",
@@ -3092,33 +2858,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "feedRuntimeHint" : 142,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**MINOTAUR, 2026, Dir. Andrey Zvyagintsev, 142 Mins, MUBI, France\/Latvia**\n\n*In Russian with English subtitles.*\n\nThe latest from Oscar nominated writer-director Andrey Zvyagintsev, Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitry Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence. France’s Official Submission for Best International Feature at the 99th Academy Awards. A MUBI Release.\n\nFORMAT: DCP\n\n**LOVELESS, 2017, Dir. Andrey Zvyagintsev, 127 Mins, MUBI, Russia\/France\/Belgium\/Germany**\n\n*In Russian with English subtitles.*\n\nZhenya and Boris are going through a vicious divorce marked by resentment, frustration and recriminations. Already embarking on new lives, each with a new partner, they are impatient to start again, to turn the page – even if it means threatening to abandon their 12-year-old son Alexey. Until, after witnessing one of their fights, Alexey disappears…\n\nFORMAT: DCP",
-      "rawTitle" : "MINOTAUR \/ LOVELESS",
-      "start" : "2027-01-05T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/minotaur-loveless-01-04-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP",
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "MINOTAUR,",
-          "runtimeMinutes" : 142,
-          "year" : "2026"
-        },
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "LOVELESS,",
-          "runtimeMinutes" : 127,
-          "year" : "2017"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Andrei Zvyagintsev",
       "feedRuntimeHint" : 142,
       "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
@@ -3175,26 +2914,6 @@
           "rawName" : "Blow-Up",
           "runtimeMinutes" : 111,
           "year" : "1966"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 143,
-      "rawDescription" : "### **ABOUT THE EVENT: **\n\nAll guests will receive a free CLIFF BOOTH Lobby Card set! Ten guests in attendance will have the opportunity to win a copy of The Further Mis-Adventures of Cliff Booth Limited Edition Photography Book.\n\n### **ABOUT THE FILM:**\n\nHollywood has left Cliff Booth behind. In 1977 Los Angeles, the sometime stuntman does odd jobs and dangerous favors, but is intrigued when an attractive agent invites him to meet a motormouth TV star who does his own stunts. Maybe he’ll get a real job. Or a date. Or maybe someone will get killed.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Netflix\n\nCOUNTRY: USA",
-      "rawTitle" : "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "start" : "2027-01-06T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-further-mis-adventures-of-cliff-booth-01-05-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "runtimeMinutes" : 143,
-          "year" : "2026"
         }
       ]
     },
@@ -3272,26 +2991,6 @@
           "rawName" : "Monty Python and the Holy Grail",
           "runtimeMinutes" : 91,
           "year" : "1975"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Olivia Wilde",
-      "feedRuntimeHint" : 107,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nJoe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?\n\nFORMAT: DCP\n\nDISTRIBUTOR: A24\n\nCOUNTRY: USA",
-      "rawTitle" : "THE INVITE",
-      "start" : "2027-01-09T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-invite-01-08-2027\/",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Olivia Wilde",
-          "rawName" : "THE INVITE",
-          "runtimeMinutes" : 107,
-          "year" : "2026"
         }
       ]
     },
@@ -3401,26 +3100,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nIn Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.\n\nFORMAT: 70mm\n\nDISTRIBUTOR: Netflix\n\nCOUNTRY: USA\/Canada\/Spain",
-      "rawTitle" : "RAY GUNN in 70mm",
-      "start" : "2027-01-09T19:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/ray-gunn-in-70mm-01-09-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "70mm"
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "RAY GUNN in 70mm",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
       ]
     },
     {
@@ -3729,33 +3408,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "Travis Knight",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**WILDWOOD, 2026, Dir. Travis Knight, 130 Mins, LAIKA, USA**\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness—an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood’s fragile future, she will have to risk everything. From Oscar-nominated and BAFTA-winning LAIKA, WILDWOOD is a sweeping adventure about love, sacrifice and the magic that reveals itself when we dare to look beyond the familiar.\n\nFORMAT: DCP\n\n**THE BLACK STALLION, 1979, Dir. Carroll Ballard, 117 Mins, Park Circus, USA**\n\nTeri Garr and Mickey Rooney star in this heartwarming adventure about a boy who forges a special friendship with a wild stallion after both are shipwrecked on a deserted island.\n\nFORMAT: DCP",
-      "rawTitle" : "WILDWOOD \/ THE BLACK STALLION",
-      "start" : "2027-01-10T20:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/wildwood-the-black-stallion-01-10-2027\/",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "DCP",
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Travis Knight",
-          "rawName" : "WILDWOOD,",
-          "runtimeMinutes" : 130,
-          "year" : "2026"
-        },
-        {
-          "director" : "Carroll Ballard",
-          "rawName" : "THE BLACK STALLION,",
-          "runtimeMinutes" : 117,
-          "year" : "1979"
-        }
       ]
     },
     {
@@ -8544,26 +8196,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Frank Oz",
-      "feedRuntimeHint" : 110,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nThe south of France… Two rival con men — one is suave and sophisticated, the other is a third-rate American hustler — make a wager. The first one who extracts $50,000 from the next woman they meet wins…and the other leaves town.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
-      "rawTitle" : "DIRTY ROTTEN SCOUNDRELS",
-      "start" : "2027-03-06T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/dirty-rotten-scoundrels-03-06-2027",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Frank Oz",
-          "rawName" : "DIRTY ROTTEN SCOUNDRELS",
-          "runtimeMinutes" : 110,
-          "year" : "1988"
-        }
-      ]
-    },
-    {
       "feedRuntimeHint" : 53,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006016418107?aff=oddtdtcreator)**\n\nThe new documentary *Gelato for the Gods* follows Konstantinos Karakatsanis, the passionate chef and proprietor of Django Gelato on the Greek island of Syros, on a quest to recreate the long-lost taste of ambrosia, the mythical food of the ancient Greek gods. The film traces the origins of frozen desserts across ancient Greece, revealing how mythology, history and gastronomy intertwine. More than a story about ice cream, it is a journey into cultural heritage, inviting audiences to rediscover forgotten flavors and the timeless connection between food, history and human civilization.\n\nDCP. Director: Yan Fisher. \n\n*Special thanks to Sharon Gerstel, **director, UCLA Stavros Niarchos Foundation Center for the Study of Hellenic Culture.*\n\n*Programmed and note written by Senior Public Programmer Paul Malcolm.*",
       "rawTitle" : "Gelato for the Gods",
@@ -9816,6 +9448,367 @@
           "director" : "Vera Chytilová",
           "rawName" : "Daisies",
           "runtimeMinutes" : 76
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Destin Daniel Cretton",
+      "feedRuntimeHint" : 152,
+      "rawTitle" : "SPIDER-MAN: BRAND NEW DAY",
+      "start" : "2027-01-07T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/spider-man-brand-new-day-01-06-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Destin Daniel Cretton",
+          "rawName" : "SPIDER-MAN: BRAND NEW DAY",
+          "runtimeMinutes" : 152,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 149,
+      "rawTitle" : "2001: A SPACE ODYSSEY in 70mm",
+      "start" : "2026-12-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/2001-a-space-odyssey-in-70mm-12-30-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "2001: A SPACE ODYSSEY in 70mm",
+          "runtimeMinutes" : 149,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Elia Kazan",
+      "feedRuntimeHint" : 122,
+      "rawTitle" : "A STREETCAR NAMED DESIRE",
+      "start" : "2027-01-03T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/a-streetcar-named-desire-01-03-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Elia Kazan",
+          "rawName" : "A STREETCAR NAMED DESIRE",
+          "runtimeMinutes" : 122,
+          "year" : "1951"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Philip Kaufman",
+      "feedRuntimeHint" : 193,
+      "rawTitle" : "THE RIGHT STUFF",
+      "start" : "2027-01-04T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-right-stuff-01-03-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Philip Kaufman",
+          "rawName" : "THE RIGHT STUFF",
+          "runtimeMinutes" : 193,
+          "year" : "1983"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "WILDWOOD \/ THE BLACK STALLION",
+      "start" : "2027-01-10T20:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/wildwood-the-black-stallion-01-10-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "WILDWOOD \/ THE BLACK STALLION"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Olivia Wilde",
+      "feedRuntimeHint" : 107,
+      "rawTitle" : "THE INVITE",
+      "start" : "2027-01-09T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-invite-01-08-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Olivia Wilde",
+          "rawName" : "THE INVITE",
+          "runtimeMinutes" : 107,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 143,
+      "rawTitle" : "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "start" : "2027-01-06T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-further-mis-adventures-of-cliff-booth-01-05-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "runtimeMinutes" : 143,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Brad Bird",
+      "feedRuntimeHint" : 119,
+      "rawTitle" : "RAY GUNN in 70mm",
+      "start" : "2027-01-09T19:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/ray-gunn-in-70mm-01-09-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Brad Bird",
+          "rawName" : "RAY GUNN in 70mm",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Stanley Kubrick",
+      "feedRuntimeHint" : 149,
+      "rawTitle" : "2001: A SPACE ODYSSEY in 70mm",
+      "start" : "2027-01-03T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/2001-a-space-odyssey-in-70mm-01-02-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Stanley Kubrick",
+          "rawName" : "2001: A SPACE ODYSSEY in 70mm",
+          "runtimeMinutes" : 149,
+          "year" : "1968"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Frank Oz",
+      "feedRuntimeHint" : 110,
+      "rawTitle" : "DIRTY ROTTEN SCOUNDRELS",
+      "start" : "2027-03-06T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/dirty-rotten-scoundrels-03-06-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Frank Oz",
+          "rawName" : "DIRTY ROTTEN SCOUNDRELS",
+          "runtimeMinutes" : 110,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "MINOTAUR \/ LOVELESS",
+      "start" : "2027-01-05T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/minotaur-loveless-01-04-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "MINOTAUR \/ LOVELESS"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "PHANTOM THREAD in 70mm",
+      "start" : "2027-01-02T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/phantom-thread-in-70mm-01-01-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "PHANTOM THREAD in 70mm",
+          "runtimeMinutes" : 130,
+          "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 155,
+      "rawTitle" : "BOOGIE NIGHTS in 70mm",
+      "start" : "2027-01-01T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/boogie-nights-in-70mm-12-31-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "BOOGIE NIGHTS in 70mm",
+          "runtimeMinutes" : 155,
+          "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Paul Thomas Anderson",
+      "feedRuntimeHint" : 95,
+      "rawTitle" : "PUNCH-DRUNK LOVE",
+      "start" : "2026-12-27T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/punch-drunk-love-12-26-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Paul Thomas Anderson",
+          "rawName" : "PUNCH-DRUNK LOVE",
+          "runtimeMinutes" : 95,
+          "year" : "2002"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "“The Monk and the Fish” \/ PAPER MOON",
+      "start" : "2026-12-26T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/paper-moon-12-26-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "“The Monk and the Fish” \/ PAPER MOON"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrew Davis",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "THE FUGITIVE",
+      "start" : "2026-12-28T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-fugitive-12-27-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrew Davis",
+          "rawName" : "THE FUGITIVE",
+          "runtimeMinutes" : 130,
+          "year" : "1993"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Robert Zemeckis",
+      "feedRuntimeHint" : 116,
+      "rawTitle" : "BACK TO THE FUTURE",
+      "start" : "2026-12-28T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/back-to-the-future-12-27-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Robert Zemeckis",
+          "rawName" : "BACK TO THE FUTURE",
+          "runtimeMinutes" : 116,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "HORSE FEATHERS \/ A NIGHT IN CASABLANCA",
+      "start" : "2027-01-01T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/horse-feathers-a-day-at-the-races-01-01-2027\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "HORSE FEATHERS \/ A NIGHT IN CASABLANCA"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jon Favreau",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "ELF",
+      "start" : "2026-12-25T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elf-12-24-2026\/",
+      "venueID" : "aero",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jon Favreau",
+          "rawName" : "ELF",
+          "runtimeMinutes" : 97,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Frank Capra",
+      "feedRuntimeHint" : 131,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
+      "rawTitle" : "IT'S A WONDERFUL LIFE",
+      "start" : "2026-12-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/its-a-wonderful-life-12-23-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Frank Capra",
+          "rawName" : "IT'S A WONDERFUL LIFE",
+          "runtimeMinutes" : 131,
+          "year" : "1946"
         }
       ]
     }
