@@ -37,6 +37,24 @@ struct GenerateFeed {
             screenings += carried
         }
 
+        // American Cinematheque's own site for the venues zeitgeists covers
+        // poorly or not at all. Directors Village has no zeitgeists data; for
+        // the Aero (a single screen) the two sources are merged by start time,
+        // keeping zeitgeists' showings that American Cinematheque lacks.
+        for (locationID, venueID) in [(54, "aero"), (181, "directorsvillage")] {
+            guard let list = await AmericanCinemathequeScraper.fetchScreenings(locationID: locationID, venueID: venueID) else {
+                print("\(venueID): scan of americancinematheque.com FAILED; keeping zeitgeists data.")
+                warnings.append("\(venueID): scan of americancinematheque.com failed")
+                continue
+            }
+            let existing = screenings.filter { $0.venueID == venueID }
+            let known = Set(list.map { $0.start })
+            let extra = existing.filter { !known.contains($0.start) }
+            screenings.removeAll { $0.venueID == venueID }
+            screenings += list + extra
+            print("\(venueID): \(list.count) from americancinematheque.com + \(extra.count) only in zeitgeists.")
+        }
+
         print("Scraping Vista Theatre's own site for gap-fill metadata…")
         let vistaFilms = await VistaScraper.fetchCurrentFilms()
         var vistaByKey: [String: ScrapedFilmMeta] = [:]
