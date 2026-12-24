@@ -19,13 +19,16 @@ enum NetError: Error {
 }
 
 enum Net {
-    static func data(from url: URL) async throws -> (Data, SimpleResponse) {
+    static func data(from url: URL, userAgent: String? = nil) async throws -> (Data, SimpleResponse) {
         let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         defer { try? FileManager.default.removeItem(at: tempURL) }
 
         let process = Process()
         process.executableURL = URL(fileURLWithPath: "/usr/bin/env")
-        process.arguments = ["curl", "-sL", "--max-time", "60", "-o", tempURL.path, "-w", "%{http_code}", url.absoluteString]
+        var arguments = ["curl", "-sL", "--max-time", "60"]
+        if let userAgent { arguments += ["-A", userAgent] }
+        arguments += ["-o", tempURL.path, "-w", "%{http_code}", url.absoluteString]
+        process.arguments = arguments
         let stdoutPipe = Pipe()
         process.standardOutput = stdoutPipe
 

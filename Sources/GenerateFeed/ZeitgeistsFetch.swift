@@ -5,14 +5,14 @@
 
 import Foundation
 
-struct FeedWork: Encodable {
+struct FeedWork: Codable {
     let rawName: String
     let year: String?
     let runtimeMinutes: Int?
     let director: String?
 }
 
-struct FeedScreening: Encodable {
+struct FeedScreening: Codable {
     let rawTitle: String
     let venueID: String
     let start: String // ISO8601
@@ -22,6 +22,8 @@ struct FeedScreening: Encodable {
     var rawDescription: String?
     var videoFormats: [String]
     var works: [FeedWork]
+    /// Optional; only venues whose ticketing data says so (the Egyptian).
+    var soldOut: Bool?
 }
 
 enum ZeitgeistsError: Error {

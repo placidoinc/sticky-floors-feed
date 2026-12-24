@@ -22,6 +22,21 @@ struct GenerateFeed {
         screenings = screenings.filter { seenShowings.insert("\($0.venueID)|\($0.start)|\($0.rawTitle)").inserted }
         print("Removed \(beforeDedupe - screenings.count) duplicate showing(s).")
 
+        // The Egyptian is not in the zeitgeists feed, so read its own site. A
+        // failed scan is not the same as "no shows": on failure keep the
+        // Egyptian's still-upcoming showings from the last published feed and
+        // raise a warning (venue-warnings.txt makes the workflow end red).
+        var warnings: [String] = []
+        if let egyptian = await EgyptianScraper.fetchScreenings() {
+            print("Egyptian Theatre: \(egyptian.count) screenings from its own site.")
+            screenings += egyptian
+        } else {
+            let carried = previousUpcomingScreenings(venueID: "egyptian")
+            print("Egyptian Theatre: scan FAILED, kept \(carried.count) upcoming screenings from the last feed.")
+            warnings.append("egyptian: scan of egyptiantheatre.com failed; kept \(carried.count) screenings from the previous feed")
+            screenings += carried
+        }
+
         print("Scraping Vista Theatre's own site for gap-fill metadata…")
         let vistaFilms = await VistaScraper.fetchCurrentFilms()
         var vistaByKey: [String: ScrapedFilmMeta] = [:]
@@ -53,5 +68,25 @@ struct GenerateFeed {
         let outputURL = URL(fileURLWithPath: "docs/feed.json")
         try data.write(to: outputURL)
         print("Wrote \(data.count) bytes to \(outputURL.path)")
+
+        let warningFile = URL(fileURLWithPath: "venue-warnings.txt")
+        if warnings.isEmpty {
+            try? FileManager.default.removeItem(at: warningFile)
+        } else {
+            try (warnings.joined(separator: "\n") + "\n").write(to: warningFile, atomically: true, encoding: .utf8)
+            print("WARNINGS:\n" + warnings.joined(separator: "\n"))
+        }
+    }
+
+    /// Upcoming screenings of one venue in the feed currently on disk.
+    static func previousUpcomingScreenings(venueID: String) -> [FeedScreening] {
+        struct Previous: Decodable { let screenings: [FeedScreening] }
+        guard let data = try? Data(contentsOf: URL(fileURLWithPath: "docs/feed.json")),
+              let previous = try? JSONDecoder().decode(Previous.self, from: data) else { return [] }
+        let iso = ISO8601DateFormatter()
+        iso.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return previous.screenings.filter {
+            $0.venueID == venueID && (iso.date(from: $0.start) ?? .distantPast) > Date()
+        }
     }
 }
