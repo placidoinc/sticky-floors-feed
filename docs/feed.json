@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-24T17:33:47.631Z",
+  "generatedAt" : "2026-12-25T16:10:55.940Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -8302,44 +8302,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "John McTiernan",
-      "feedRuntimeHint" : 132,
-      "rawTitle" : "Die Hard",
-      "soldOut" : true,
-      "start" : "2026-12-24T22:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2818\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-        "70mm"
-      ],
-      "works" : [
-        {
-          "director" : "John McTiernan",
-          "rawName" : "Die Hard",
-          "runtimeMinutes" : 132
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "soldOut" : true,
-      "start" : "2026-12-25T03:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2759\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Brad Bird",
       "feedRuntimeHint" : 119,
       "rawTitle" : "Ray Gunn",
@@ -9774,25 +9736,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Jon Favreau",
-      "feedRuntimeHint" : 97,
-      "rawTitle" : "ELF",
-      "start" : "2026-12-25T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elf-12-24-2026\/",
-      "venueID" : "aero",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jon Favreau",
-          "rawName" : "ELF",
-          "runtimeMinutes" : 97,
-          "year" : "2003"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 131,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nGeorge Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn’t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Paramount\n\nCOUNTRY: USA",
@@ -9809,6 +9752,26 @@
           "rawName" : "IT'S A WONDERFUL LIFE",
           "runtimeMinutes" : 131,
           "year" : "1946"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jon Favreau",
+      "feedRuntimeHint" : 97,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nOne Christmas Eve a long time ago, a baby crawled into Santa’s bag of toys… Raised as an elf, Buddy grows into an adult three times larger than the biggest elf–and realizes that he will never truly fit in at the North Pole. This holiday season, Buddy goes looking for his true place in the world–in New York City. Buddy finds his workaholic father–who’s on Santa’s “naughty” list, a new mother and a 10-year-old brother who doesn’t believe in Santa Claus or elves. Here, now, Buddy discovers his destiny–to save Christmas for New York and the world!​\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
+      "rawTitle" : "ELF",
+      "start" : "2026-12-25T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/elf-12-24-2026",
+      "venueID" : "aero",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Jon Favreau",
+          "rawName" : "ELF",
+          "runtimeMinutes" : 97,
+          "year" : "2003"
         }
       ]
     }
