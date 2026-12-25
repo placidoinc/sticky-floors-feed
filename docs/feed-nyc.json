@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-24T16:45:54.607Z",
+  "generatedAt" : "2026-12-25T16:44:38.216Z",
   "organizers" : [
 
   ],
@@ -58,1555 +58,6 @@
           "rawName" : "The Tree of Life - 35MM | Shot By...",
           "runtimeMinutes" : 139,
           "year" : "2011"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-24T15:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593927~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brian Henson",
-      "feedRuntimeHint" : 85,
-      "rawTitle" : "The Muppet Christmas Carol",
-      "start" : "2026-12-24T15:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593929~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brian Henson",
-          "rawName" : "The Muppet Christmas Carol",
-          "runtimeMinutes" : 85,
-          "year" : "1992"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-24T15:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593931~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Lee Chang-dong",
-      "feedRuntimeHint" : 164,
-      "rawTitle" : "Possible Love",
-      "start" : "2026-12-24T15:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593930~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Lee Chang-dong",
-          "rawName" : "Possible Love",
-          "runtimeMinutes" : 164,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 13,
-      "rawTitle" : "Let's Keep This Conversation to a Minimum",
-      "start" : "2026-12-24T15:50:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593928~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "Let's Keep This Conversation to a Minimum",
-          "runtimeMinutes" : 13
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Don  Bluth",
-      "feedRuntimeHint" : 69,
-      "rawTitle" : "The Land Before Time",
-      "start" : "2026-12-24T16:15:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Don  Bluth",
-          "rawName" : "The Land Before Time",
-          "runtimeMinutes" : 69,
-          "year" : "1988"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-24T16:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593023~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-24T17:15:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-24T17:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
-      "feedRuntimeHint" : 80,
-      "rawTitle" : "Naza",
-      "start" : "2026-12-24T17:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593934~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Yuval Abraham, Rachel Szor",
-          "rawName" : "Naza",
-          "runtimeMinutes" : 80,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-24T17:40:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-24T17:55:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593932~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-24T17:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "W.S. Van Dyke",
-      "feedRuntimeHint" : 93,
-      "rawTitle" : "The Thin Man",
-      "start" : "2026-12-24T18:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "W.S. Van Dyke",
-          "rawName" : "The Thin Man",
-          "runtimeMinutes" : 93,
-          "year" : "1934"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Charlie Chaplin",
-      "feedRuntimeHint" : 95,
-      "rawTitle" : "The Gold Rush",
-      "start" : "2026-12-24T18:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Charlie Chaplin",
-          "rawName" : "The Gold Rush",
-          "runtimeMinutes" : 95,
-          "year" : "1925"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-24T18:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Judd Ehrlich",
-      "rawTitle" : "Jane Elliott Against the World",
-      "start" : "2026-12-24T18:10:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Judd Ehrlich",
-          "rawName" : "Jane Elliott Against the World"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Oscar Hudson",
-      "rawTitle" : "Straight Circle",
-      "start" : "2026-12-24T18:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Oscar Hudson",
-          "rawName" : "Straight Circle"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-24T18:20:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589490~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "FATHERLAND",
-      "start" : "2026-12-24T18:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-24T18:50:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332311\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-24T19:05:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332338\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-24T19:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593933~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-24T19:15:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332332\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
-      "feedRuntimeHint" : 89,
-      "rawTitle" : "Nuisance Bear",
-      "start" : "2026-12-24T19:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593937~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Gabriela Osio Vanden, Jack Weisman",
-          "rawName" : "Nuisance Bear",
-          "runtimeMinutes" : 89,
-          "year" : "2025"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-24T19:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593935~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-24T19:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-24T19:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593030~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-24T19:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-24T20:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Haruki Kadokawa",
-      "feedRuntimeHint" : 106,
-      "rawTitle" : "Rex: A Dinosaur's Story",
-      "start" : "2026-12-24T20:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Haruki Kadokawa",
-          "rawName" : "Rex: A Dinosaur's Story",
-          "runtimeMinutes" : 106,
-          "year" : "1993"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jean-Luc Godard",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Hail Mary preceded by The Book of Mary",
-      "soldOut" : true,
-      "start" : "2026-12-24T20:00:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Jean-Luc Godard",
-          "rawName" : "Hail Mary preceded by The Book of Mary",
-          "runtimeMinutes" : 108,
-          "year" : "1985"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Cristian Mungiu",
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-24T20:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Cristian Mungiu",
-          "rawName" : "Fjord"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
-      "start" : "2026-12-24T20:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nathan Fielder",
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-24T20:35:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder",
-          "rawName" : "You Can See Everything"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-24T20:50:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-24T21:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60611",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-24T21:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59554",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-24T21:00:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-24T21:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60208",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-24T21:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589495~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Simon Stone",
-      "feedRuntimeHint" : 111,
-      "rawTitle" : "Elsinore",
-      "start" : "2026-12-24T21:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60588",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Simon Stone",
-          "rawName" : "Elsinore",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Tender Loving Care",
-      "start" : "2026-12-24T21:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60493",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "Tender Loving Care",
-          "runtimeMinutes" : 108,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-24T21:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60212",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-24T21:35:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332309\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Beth de Araújo",
-      "feedRuntimeHint" : 119,
-      "rawTitle" : "Josephine",
-      "start" : "2026-12-24T21:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593940~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Beth de Araújo",
-          "rawName" : "Josephine",
-          "runtimeMinutes" : 119,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Wilson",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "The History of Concrete",
-      "start" : "2026-12-24T21:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593936~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "John Wilson",
-          "rawName" : "The History of Concrete",
-          "runtimeMinutes" : 101
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-24T21:55:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593938~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-24T21:55:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-24T22:00:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332341\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-24T22:10:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "Black Narcissus",
-      "start" : "2026-12-24T22:10:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Michael Powell, Emeric Pressburger",
-          "rawName" : "Black Narcissus",
-          "runtimeMinutes" : 101,
-          "year" : "1947"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jaques Demy",
-      "feedRuntimeHint" : 92,
-      "rawTitle" : "The Umbrellas of Cherbourg",
-      "start" : "2026-12-24T22:15:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Jaques Demy",
-          "rawName" : "The Umbrellas of Cherbourg",
-          "runtimeMinutes" : 92,
-          "year" : "1964"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-24T22:15:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332337\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-24T22:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Luchino Visconti",
-      "feedRuntimeHint" : 129,
-      "rawTitle" : "L'INNOCENTE",
-      "start" : "2026-12-24T22:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/linnocente",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Luchino Visconti",
-          "rawName" : "L'INNOCENTE",
-          "runtimeMinutes" : 129,
-          "year" : "1976"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-24T23:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593035~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Nathan Fielder",
-      "rawTitle" : "You Can See Everything",
-      "start" : "2026-12-24T23:15:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Nathan Fielder",
-          "rawName" : "You Can See Everything"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Tender Loving Care",
-      "start" : "2026-12-24T23:40:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60494",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "Tender Loving Care",
-          "runtimeMinutes" : 108,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
-      "rawTitle" : "Minotaur",
-      "start" : "2026-12-24T23:40:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Andrey Zvyagintsev",
-          "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jordan Firstman",
-      "feedRuntimeHint" : 122,
-      "rawTitle" : "Club Kid",
-      "start" : "2026-12-24T23:45:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60573",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jordan Firstman",
-          "rawName" : "Club Kid",
-          "runtimeMinutes" : 122,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-24T23:50:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60209",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Cristian Mungiu",
-      "rawTitle" : "Fjord",
-      "start" : "2026-12-24T23:50:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Cristian Mungiu",
-          "rawName" : "Fjord"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-25T00:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60213",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-25T00:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589500~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-25T00:00:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-24",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-25T00:10:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593939~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-25T00:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/59555",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-25T00:15:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593941~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Todd Haynes",
-      "feedRuntimeHint" : 118,
-      "rawTitle" : "Carol [35mm]",
-      "soldOut" : true,
-      "start" : "2026-12-25T00:15:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Todd Haynes",
-          "rawName" : "Carol [35mm]",
-          "runtimeMinutes" : 118,
-          "year" : "2015"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Wilson",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "The History of Concrete",
-      "start" : "2026-12-25T00:20:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593943~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "John Wilson",
-          "rawName" : "The History of Concrete",
-          "runtimeMinutes" : 101
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Éric Rohmer",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "A Tale of Winter",
-      "soldOut" : true,
-      "start" : "2026-12-25T00:20:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Éric Rohmer",
-          "rawName" : "A Tale of Winter",
-          "runtimeMinutes" : 114,
-          "year" : "1992"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ACCIDENT",
-      "start" : "2026-12-25T00:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-25T00:30:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332303\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-25T00:45:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60612",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "ALL OF A SUDDEN",
-      "start" : "2026-12-25T00:45:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "rawTitle" : "TO HOLD A MOUNTAIN",
-      "start" : "2026-12-25T00:50:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-25T00:50:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332325\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-25T01:05:00.000Z",
-      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25332357\/",
-      "venueID" : "nitehawk",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "FATHERLAND",
-      "start" : "2026-12-25T01:30:00.000Z",
-      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
-      "venueID" : "filmforum",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Tender Loving Care",
-      "start" : "2026-12-25T02:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60495",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "Tender Loving Care",
-          "runtimeMinutes" : 108,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-25T02:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60596",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Marine Atlan",
-      "feedRuntimeHint" : 145,
-      "rawTitle" : "La Gradiva",
-      "start" : "2026-12-25T02:15:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593041~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Marine Atlan",
-          "rawName" : "La Gradiva",
-          "runtimeMinutes" : 145,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-25T02:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60214",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Gabriela Osio Vanden, Jack Weisman",
-      "feedRuntimeHint" : 89,
-      "rawTitle" : "Nuisance Bear",
-      "start" : "2026-12-25T02:25:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593944~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Gabriela Osio Vanden, Jack Weisman",
-          "rawName" : "Nuisance Bear",
-          "runtimeMinutes" : 89,
-          "year" : "2025"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-25T02:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60210",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ken Russell",
-      "feedRuntimeHint" : 114,
-      "rawTitle" : "The Devils",
-      "start" : "2026-12-25T02:35:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593942~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ken Russell",
-          "rawName" : "The Devils",
-          "runtimeMinutes" : 114,
-          "year" : "1971"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Markus Schleinzer",
-      "feedRuntimeHint" : 94,
-      "rawTitle" : "Rose",
-      "start" : "2026-12-25T02:40:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593945~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Markus Schleinzer",
-          "rawName" : "Rose",
-          "runtimeMinutes" : 94,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Frank Capra",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "It's a Wonderful Life",
-      "start" : "2026-12-25T02:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=589505~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-      "venueID" : "ifc",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Frank Capra",
-          "rawName" : "It's a Wonderful Life",
-          "runtimeMinutes" : 130,
-          "year" : "1946"
         }
       ]
     },
@@ -1687,44 +138,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Don  Bluth",
-      "feedRuntimeHint" : 69,
-      "rawTitle" : "The Land Before Time",
-      "start" : "2026-12-25T16:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Don  Bluth",
-          "rawName" : "The Land Before Time",
-          "runtimeMinutes" : 69,
-          "year" : "1988"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brian  Henson",
-      "feedRuntimeHint" : 85,
-      "rawTitle" : "The Muppet Christmas Carol",
-      "soldOut" : true,
-      "start" : "2026-12-25T16:00:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Brian  Henson",
-          "rawName" : "The Muppet Christmas Carol",
-          "runtimeMinutes" : 85,
-          "year" : "1992"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Marine Atlan",
       "feedRuntimeHint" : 145,
       "rawTitle" : "La Gradiva",
@@ -1759,8 +172,8 @@
       "feedDirectorHint" : "Haruki Kadokawa",
       "feedRuntimeHint" : 106,
       "rawTitle" : "Rex: A Dinosaur's Story [Easy Reader Version]",
+      "soldOut" : true,
       "start" : "2026-12-25T17:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31623",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -1853,8 +266,8 @@
       "feedDirectorHint" : "Hayao  Miyazaki",
       "feedRuntimeHint" : 86,
       "rawTitle" : "My Neighbor Totoro",
+      "soldOut" : true,
       "start" : "2026-12-25T17:50:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -2959,8 +1372,8 @@
       "feedDirectorHint" : "Tim Burton",
       "feedRuntimeHint" : 126,
       "rawTitle" : "Batman Returns",
+      "soldOut" : true,
       "start" : "2026-12-26T00:15:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31629",
       "venueID" : "metrograph",
       "videoFormats" : [
         "35mm"
@@ -3343,8 +1756,8 @@
       "feedDirectorHint" : "Michael Mann",
       "feedRuntimeHint" : 122,
       "rawTitle" : "Thief",
+      "soldOut" : true,
       "start" : "2026-12-26T02:45:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31632",
       "venueID" : "metrograph",
       "videoFormats" : [
         "4K DCP"
@@ -6949,8 +5362,8 @@
       "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
       "feedRuntimeHint" : 101,
       "rawTitle" : "Black Narcissus",
+      "soldOut" : true,
       "start" : "2026-12-28T00:40:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31652",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -12489,6 +10902,63 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-31T15:35:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose",
+      "start" : "2026-12-31T15:50:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lee Chang-dong",
+      "feedRuntimeHint" : 164,
+      "rawTitle" : "Possible Love",
+      "start" : "2026-12-31T16:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595098~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lee Chang-dong",
+          "rawName" : "Possible Love",
+          "runtimeMinutes" : 164,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
       "feedRuntimeHint" : 125,
       "rawTitle" : "Fantasia",
@@ -12504,6 +10974,43 @@
           "rawName" : "Fantasia",
           "runtimeMinutes" : 125,
           "year" : "1940"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hirokazu Kore-eda",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Look Back",
+      "start" : "2026-12-31T16:25:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Hirokazu Kore-eda",
+          "rawName" : "Look Back",
+          "runtimeMinutes" : 100
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
+      "rawTitle" : "La Gradiva",
+      "start" : "2026-12-31T16:30:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
         }
       ]
     },
@@ -12546,6 +11053,69 @@
       ]
     },
     {
+      "feedDirectorHint" : "Nathan Fielder",
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-31T17:10:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-31T17:15:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jacqueline Christy",
+      "rawTitle" : "Magic Hour",
+      "start" : "2026-12-31T17:15:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "TROUBLE IN PARADISE",
+      "start" : "2026-12-31T17:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/trouble-in-paradise",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "TROUBLE IN PARADISE",
+          "runtimeMinutes" : 83,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -12565,6 +11135,38 @@
       ]
     },
     {
+      "feedDirectorHint" : "Cristian Mungiu",
+      "rawTitle" : "Fjord",
+      "start" : "2026-12-31T17:20:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Noah Segan",
+      "rawTitle" : "The Only Living Pickpocket in New York",
+      "start" : "2026-12-31T17:30:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Noah Segan",
+          "rawName" : "The Only Living Pickpocket in New York"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Denis Villeneuve",
       "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
@@ -12579,6 +11181,49 @@
           "director" : "Denis Villeneuve",
           "rawName" : "Dune: Part Three",
           "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-31T17:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-31T17:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward (Open Captioning)",
+      "start" : "2026-12-31T17:50:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593407~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward (Open Captioning)",
+          "runtimeMinutes" : 120,
           "year" : "2026"
         }
       ]
@@ -12617,6 +11262,25 @@
           "director" : "Denis Villeneuve",
           "rawName" : "Dune: Part Three",
           "runtimeMinutes" : 150,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose",
+      "start" : "2026-12-31T18:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595100~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
           "year" : "2026"
         }
       ]
@@ -12736,6 +11400,125 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hirokazu Kore-eda",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Look Back",
+      "start" : "2026-12-31T19:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593417~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Hirokazu Kore-eda",
+          "rawName" : "Look Back",
+          "runtimeMinutes" : 100
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-31T19:15:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "TROUBLE IN PARADISE",
+      "start" : "2026-12-31T19:20:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/trouble-in-paradise",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "TROUBLE IN PARADISE",
+          "runtimeMinutes" : 83,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Yuval Abraham, Rachel Szor",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "Naza",
+      "start" : "2026-12-31T19:25:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595102~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Yuval Abraham, Rachel Szor",
+          "rawName" : "Naza",
+          "runtimeMinutes" : 80,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Noah Segan",
+      "rawTitle" : "The Only Living Pickpocket in New York",
+      "start" : "2026-12-31T19:30:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Noah Segan",
+          "rawName" : "The Only Living Pickpocket in New York"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2026-12-31T19:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
+      "rawTitle" : "La Gradiva",
+      "start" : "2026-12-31T19:45:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595101~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -12774,6 +11557,34 @@
       ]
     },
     {
+      "rawTitle" : "ACCIDENT",
+      "start" : "2026-12-31T20:10:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Cristian Mungiu",
+      "rawTitle" : "Fjord",
+      "start" : "2026-12-31T20:10:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Martin McDonagh",
       "feedRuntimeHint" : 116,
       "rawTitle" : "Wild Horse Nine",
@@ -12788,6 +11599,60 @@
           "director" : "Martin McDonagh",
           "rawName" : "Wild Horse Nine",
           "runtimeMinutes" : 116,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose",
+      "start" : "2026-12-31T20:15:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595104~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nathan Fielder",
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-31T20:30:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-31T20:45:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593400~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
           "year" : "2026"
         }
       ]
@@ -12850,6 +11715,18 @@
       ]
     },
     {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2026-12-31T21:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Eggers",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Werwulf",
@@ -12888,6 +11765,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Beth de Araújo",
+      "feedRuntimeHint" : 119,
+      "rawTitle" : "Josephine",
+      "start" : "2026-12-31T21:25:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595106~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Beth de Araújo",
+          "rawName" : "Josephine",
+          "runtimeMinutes" : 119,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jesse Eisenberg",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Debut",
@@ -12903,6 +11799,43 @@
           "rawName" : "The Debut",
           "runtimeMinutes" : 105,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "TROUBLE IN PARADISE",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/trouble-in-paradise",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "TROUBLE IN PARADISE",
+          "runtimeMinutes" : 83,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hirokazu Kore-eda",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Look Back",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593426~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Hirokazu Kore-eda",
+          "rawName" : "Look Back",
+          "runtimeMinutes" : 100
         }
       ]
     },
@@ -12945,6 +11878,50 @@
       ]
     },
     {
+      "feedDirectorHint" : "Noah Segan",
+      "rawTitle" : "The Only Living Pickpocket in New York",
+      "start" : "2026-12-31T21:30:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Noah Segan",
+          "rawName" : "The Only Living Pickpocket in New York"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-31T21:50:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Jacqueline Christy",
+      "rawTitle" : "Magic Hour",
+      "start" : "2026-12-31T22:00:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jacqueline Christy",
+          "rawName" : "Magic Hour"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Robert Eggers",
       "feedRuntimeHint" : 120,
       "rawTitle" : "Werwulf",
@@ -12961,6 +11938,37 @@
           "runtimeMinutes" : 120,
           "year" : "2026"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose",
+      "start" : "2026-12-31T22:30:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595108~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "TO HOLD A MOUNTAIN",
+      "start" : "2026-12-31T22:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/to-hold-a-mountain",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -13002,6 +12010,41 @@
       ]
     },
     {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
+      "rawTitle" : "La Gradiva",
+      "start" : "2026-12-31T23:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595105~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Nathan Fielder",
+      "rawTitle" : "You Can See Everything",
+      "start" : "2026-12-31T23:00:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Nathan Fielder",
+          "rawName" : "You Can See Everything"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Denis Villeneuve",
       "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
@@ -13017,6 +12060,41 @@
           "rawName" : "Dune: Part Three",
           "runtimeMinutes" : 150,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 80,
+      "rawTitle" : "SO THIS IS PARIS",
+      "start" : "2026-12-31T23:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/so-this-is-paris-silent-lubitsch",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "SO THIS IS PARIS",
+          "runtimeMinutes" : 80,
+          "year" : "1926"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Cristian Mungiu",
+      "rawTitle" : "Fjord",
+      "start" : "2026-12-31T23:30:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Cristian Mungiu",
+          "rawName" : "Fjord"
         }
       ]
     },
@@ -13040,6 +12118,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2026-12-31T23:40:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593398~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jordan Firstman",
       "feedRuntimeHint" : 122,
       "rawTitle" : "Club Kid",
@@ -13055,6 +12152,34 @@
           "rawName" : "Club Kid",
           "runtimeMinutes" : 122,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "FATHERLAND",
+      "start" : "2026-12-31T23:45:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/fatherland",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "rawTitle" : "Minotaur",
+      "start" : "2026-12-31T23:45:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Andrey Zvyagintsev",
+          "rawName" : "Minotaur"
         }
       ]
     },
@@ -13116,6 +12241,58 @@
       ]
     },
     {
+      "feedDirectorHint" : "Hirokazu Kore-eda",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Look Back",
+      "start" : "2027-01-01T00:00:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593435~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Hirokazu Kore-eda",
+          "rawName" : "Look Back",
+          "runtimeMinutes" : 100
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Noah Segan",
+      "rawTitle" : "The Only Living Pickpocket in New York",
+      "start" : "2027-01-01T00:00:00.000Z",
+      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
+      "venueID" : "quad",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Noah Segan",
+          "rawName" : "The Only Living Pickpocket in New York"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Wilson",
+      "feedRuntimeHint" : 101,
+      "rawTitle" : "The History of Concrete",
+      "start" : "2027-01-01T00:05:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595110~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "John Wilson",
+          "rawName" : "The History of Concrete",
+          "runtimeMinutes" : 101
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Jonathan  Glazer",
       "feedRuntimeHint" : 108,
       "rawTitle" : "Under The Skin",
@@ -13151,6 +12328,49 @@
           "runtimeMinutes" : 150,
           "year" : "2026"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose",
+      "start" : "2027-01-01T00:35:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595113~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "ALL OF A SUDDEN",
+      "start" : "2027-01-01T00:45:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "rawTitle" : "ACCIDENT",
+      "start" : "2027-01-01T01:00:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/accident-2026",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -13192,6 +12412,113 @@
       ]
     },
     {
+      "feedDirectorHint" : "Ernst Lubitsch",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "TROUBLE IN PARADISE",
+      "start" : "2027-01-01T01:30:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/trouble-in-paradise",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ernst Lubitsch",
+          "rawName" : "TROUBLE IN PARADISE",
+          "runtimeMinutes" : 83,
+          "year" : "1932"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "THE FRIEND'S HOUSE IS HERE",
+      "start" : "2027-01-01T01:40:00.000Z",
+      "ticketURL" : "https:\/\/filmforum.org\/film\/the-friends-house-is-here",
+      "venueID" : "filmforum",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
+      "feedDirectorHint" : "Marine Atlan",
+      "feedRuntimeHint" : 145,
+      "rawTitle" : "La Gradiva",
+      "start" : "2027-01-01T01:55:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595109~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Marine Atlan",
+          "rawName" : "La Gradiva",
+          "runtimeMinutes" : 145,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ken Russell",
+      "feedRuntimeHint" : 114,
+      "rawTitle" : "The Devils",
+      "start" : "2027-01-01T02:15:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595111~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ken Russell",
+          "rawName" : "The Devils",
+          "runtimeMinutes" : 114,
+          "year" : "1971"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Lukas Dhont",
+      "feedRuntimeHint" : 120,
+      "rawTitle" : "Coward",
+      "start" : "2027-01-01T02:20:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595112~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Lukas Dhont",
+          "rawName" : "Coward",
+          "runtimeMinutes" : 120,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Markus Schleinzer",
+      "feedRuntimeHint" : 94,
+      "rawTitle" : "Rose (Open Captioning)",
+      "start" : "2027-01-01T02:25:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=595114~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Markus Schleinzer",
+          "rawName" : "Rose (Open Captioning)",
+          "runtimeMinutes" : 94,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Paul Thomas Anderson",
       "feedRuntimeHint" : 130,
       "rawTitle" : "Phantom Thread [35mm]",
@@ -13207,6 +12534,24 @@
           "rawName" : "Phantom Thread [35mm]",
           "runtimeMinutes" : 130,
           "year" : "2017"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Hirokazu Kore-eda",
+      "feedRuntimeHint" : 100,
+      "rawTitle" : "Look Back",
+      "start" : "2027-01-01T02:40:00.000Z",
+      "ticketURL" : "https:\/\/tickets.ifccenter.com\/websales\/pages\/ticketsearchcriteria.aspx?evtinfo=593444~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "venueID" : "ifc",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Hirokazu Kore-eda",
+          "rawName" : "Look Back",
+          "runtimeMinutes" : 100
         }
       ]
     },
@@ -14411,8 +13756,8 @@
       "feedDirectorHint" : "Andrei Tarkovsky",
       "feedRuntimeHint" : 163,
       "rawTitle" : "Stalker",
+      "soldOut" : true,
       "start" : "2027-01-02T20:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31749",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -20989,6 +20334,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Alfred Hitchcock",
+      "feedRuntimeHint" : 109,
+      "rawTitle" : "Psycho",
+      "start" : "2027-01-17T16:00:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25280784\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Alfred Hitchcock",
+          "rawName" : "Psycho",
+          "runtimeMinutes" : 109,
+          "year" : "1960"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Paul Grimault",
       "feedRuntimeHint" : 87,
       "rawTitle" : "The King And The Mockingbird",
@@ -21023,6 +20387,25 @@
           "rawName" : "Sleeping Beauty",
           "runtimeMinutes" : 75,
           "year" : "1959"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Zhang Yimou",
+      "feedRuntimeHint" : 125,
+      "rawTitle" : "Raise the Red Lantern",
+      "start" : "2027-01-17T16:15:00.000Z",
+      "ticketURL" : "https:\/\/nitehawkcinema.com\/williamsburg\/purchase\/25241662\/",
+      "venueID" : "nitehawk",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Zhang Yimou",
+          "rawName" : "Raise the Red Lantern",
+          "runtimeMinutes" : 125,
+          "year" : "1992"
         }
       ]
     },
