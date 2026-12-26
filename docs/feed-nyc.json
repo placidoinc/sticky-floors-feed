@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-26T15:52:54.187Z",
+  "generatedAt" : "2026-12-26T21:17:08.293Z",
   "organizers" : [
 
   ],
@@ -137,25 +137,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
-      "feedRuntimeHint" : 125,
-      "rawTitle" : "Fantasia",
-      "start" : "2026-12-26T16:00:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31633",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "James Algar, Samuel Armstrong, Ford Beebe Jr.",
-          "rawName" : "Fantasia",
-          "runtimeMinutes" : 125,
-          "year" : "1940"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Frank Capra",
       "feedRuntimeHint" : 130,
       "rawTitle" : "It’s a Wonderful Life",
@@ -213,25 +194,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
-      "feedRuntimeHint" : 101,
-      "rawTitle" : "Black Narcissus",
-      "start" : "2026-12-26T16:30:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31634",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Michael Powell, Emeric Pressburger",
-          "rawName" : "Black Narcissus",
-          "runtimeMinutes" : 101,
-          "year" : "1947"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Denis Villeneuve",
       "feedRuntimeHint" : 150,
       "rawTitle" : "Dune: Part Three",
@@ -247,22 +209,6 @@
           "rawName" : "Dune: Part Three",
           "runtimeMinutes" : 150,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jacqueline Christy",
-      "rawTitle" : "Magic Hour",
-      "start" : "2026-12-26T17:10:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-26",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jacqueline Christy",
-          "rawName" : "Magic Hour"
         }
       ]
     },
@@ -357,60 +303,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Noah Segan",
-      "rawTitle" : "The Only Living Pickpocket in New York",
-      "start" : "2026-12-26T17:50:00.000Z",
-      "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-26",
-      "venueID" : "quad",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Noah Segan",
-          "rawName" : "The Only Living Pickpocket in New York"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ryusuke Hamaguchi",
-      "feedRuntimeHint" : 197,
-      "rawTitle" : "All of a Sudden",
-      "start" : "2026-12-26T18:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60615",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ryusuke Hamaguchi",
-          "rawName" : "All of a Sudden",
-          "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Denis Villeneuve",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Dune: Part Three",
-      "start" : "2026-12-26T18:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60555",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Denis Villeneuve",
-          "rawName" : "Dune: Part Three",
-          "runtimeMinutes" : 150,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Ernst Lubitsch",
       "feedRuntimeHint" : 83,
       "rawTitle" : "TROUBLE IN PARADISE",
@@ -449,45 +341,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Tender Loving Care",
-      "start" : "2026-12-26T18:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60500",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "Tender Loving Care",
-          "runtimeMinutes" : 108,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Martin McDonagh",
-      "feedRuntimeHint" : 116,
-      "rawTitle" : "Wild Horse Nine",
-      "start" : "2026-12-26T18:15:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60599",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Martin McDonagh",
-          "rawName" : "Wild Horse Nine",
-          "runtimeMinutes" : 116,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-26T18:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-26",
@@ -499,44 +353,6 @@
         {
           "director" : "Andrey Zvyagintsev",
           "rawName" : "Minotaur"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-26T18:20:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60033",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Jesse Eisenberg",
-      "feedRuntimeHint" : 105,
-      "rawTitle" : "The Debut",
-      "start" : "2026-12-26T18:30:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60219",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jesse Eisenberg",
-          "rawName" : "The Debut",
-          "runtimeMinutes" : 105,
-          "year" : "2026"
         }
       ]
     },
@@ -556,44 +372,6 @@
           "rawName" : "Werwulf",
           "runtimeMinutes" : 120,
           "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Terrence  Malick",
-      "feedRuntimeHint" : 139,
-      "rawTitle" : "The Tree of Life",
-      "start" : "2026-12-26T18:35:00.000Z",
-      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31635",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "4K DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Terrence  Malick",
-          "rawName" : "The Tree of Life",
-          "runtimeMinutes" : 139,
-          "year" : "2011"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "John Frankenheimer",
-      "feedRuntimeHint" : 133,
-      "rawTitle" : "The Train",
-      "soldOut" : true,
-      "start" : "2026-12-26T18:40:00.000Z",
-      "venueID" : "metrograph",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "John Frankenheimer",
-          "rawName" : "The Train",
-          "runtimeMinutes" : 133,
-          "year" : "1964"
         }
       ]
     },
@@ -822,25 +600,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 108,
-      "rawTitle" : "Tender Loving Care",
-      "start" : "2026-12-26T21:00:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60501",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "Tender Loving Care",
-          "runtimeMinutes" : 108,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "rawTitle" : "ALL OF A SUDDEN",
       "start" : "2026-12-26T21:00:00.000Z",
       "ticketURL" : "https:\/\/filmforum.org\/film\/all-of-a-sudden",
@@ -865,25 +624,6 @@
         {
           "director" : "Jacqueline Christy",
           "rawName" : "Magic Hour"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Robert Eggers",
-      "feedRuntimeHint" : 120,
-      "rawTitle" : "Werwulf",
-      "start" : "2026-12-26T21:10:00.000Z",
-      "ticketURL" : "https:\/\/commerce.bam.org\/booking\/production\/60034",
-      "venueID" : "bam",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Robert Eggers",
-          "rawName" : "Werwulf",
-          "runtimeMinutes" : 120,
-          "year" : "2026"
         }
       ]
     },
@@ -1209,7 +949,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-26T23:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-26",
@@ -1427,8 +1167,8 @@
       "feedDirectorHint" : "Todd Haynes",
       "feedRuntimeHint" : 118,
       "rawTitle" : "Carol [DCP]",
-      "soldOut" : true,
       "start" : "2026-12-27T00:15:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31640",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -1624,7 +1364,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-27T01:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-26",
@@ -2609,7 +2349,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-27T19:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-27",
@@ -3416,7 +3156,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-28T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-27",
@@ -3576,8 +3316,8 @@
       "feedDirectorHint" : "Michael Powell, Emeric Pressburger",
       "feedRuntimeHint" : 101,
       "rawTitle" : "Black Narcissus",
-      "soldOut" : true,
       "start" : "2026-12-28T00:40:00.000Z",
+      "ticketURL" : "https:\/\/t.metrograph.com\/Ticketing\/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31652",
       "venueID" : "metrograph",
       "videoFormats" : [
         "DCP"
@@ -4380,7 +4120,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-28T19:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-28",
@@ -5149,7 +4889,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-29T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-28",
@@ -6132,7 +5872,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-29T19:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-29",
@@ -6920,7 +6660,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-30T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-29",
@@ -7864,7 +7604,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-30T19:30:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-30",
@@ -8651,7 +8391,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-31T00:00:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-30",
@@ -9632,7 +9372,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-31T19:15:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
@@ -10382,7 +10122,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "rawTitle" : "Minotaur",
       "start" : "2026-12-31T23:45:00.000Z",
       "ticketURL" : "http:\/\/www.fandango.com\/quadcinema_aaefp\/theaterpage?date=2026-12-31",
@@ -16577,7 +16317,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrey Zvyagintsev",
+      "feedDirectorHint" : "Andrei Zvyagintsev",
       "feedRuntimeHint" : 135,
       "rawTitle" : "Minotaur",
       "soldOut" : true,
