@@ -70,6 +70,8 @@ struct GenerateFeed {
         }
         print("Filled \(filled) Vista screening(s) with scraped director/runtime hints.")
 
+        DirectorCorrections.apply(to: &screenings)
+
         // A source quietly dropping a venue (the Egyptian sat at zero for
         // eleven days, unnoticed) shows up as that venue's count collapsing.
         // Flag any venue that falls below 40% of its previous count so the

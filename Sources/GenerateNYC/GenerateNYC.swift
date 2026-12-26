@@ -35,6 +35,8 @@ struct GenerateNYC {
         screenings = screenings.filter { seen.insert("\($0.venueID)|\($0.start)|\($0.rawTitle)").inserted }
         screenings.sort { ($0.start, $0.venueID) < ($1.start, $1.venueID) }
 
+        DirectorCorrections.apply(to: &screenings)
+
         // Never publish an empty feed over a good one.
         guard !screenings.isEmpty else {
             print("No screenings from any venue — refusing to write feed-nyc.json")
