@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-26T15:27:33.932Z",
+  "generatedAt" : "2026-12-26T21:15:21.616Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Clyde Geronimi & Hamilton Luske",
+      "feedDirectorHint" : "Clyde Geronimi",
       "feedRuntimeHint" : 75,
       "rawDescription" : "**Screenwriters**: Winston Hibler, Ted Sears, Bill Peet, Erdman Penner, Joe Rinaldi, Milt Banta, Joe Grant, Dick Huemer, William Cottrell, Tom Oreb, John Walbridge\n\n**Producer**: Walt Disney\n\nWe&#8217;ve saved you a place at our Mad Tea Party! Fall down the original rabbit hole with this beloved and imaginative animated classic from the surreal novel by Lewis Carroll. On a golden afternoon, young Alice follows a White Rabbit, who disappears down a nearby rabbit hole. Quickly following him, she tumbles into the burrow &#8211; and enters the merry, topsy-turvy world of Wonderland with Mad Hatters, smoking caterpillars, anthropomorphic flowers and binocular birds, and even a cryptic disappearing cat all culminating in an encounter with the terrifying Queen of Hearts and her army of playing cards. A remarkable surreal fantasy, this all-time classic never loses its whimsy and fantasy!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
       "rawTitle" : "Alice in Wonderland",
@@ -2000,7 +2000,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Charles Chaplin",
+      "feedDirectorHint" : "Charlie Chaplin",
       "feedRuntimeHint" : 53,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nCharlie Chaplin was already an international star when he decided to break out of the short-film format and make his first full-length feature. THE KID doesn’t merely show Chaplin at a turning point, when he proved that he was a serious film director—it remains an expressive masterwork of silent cinema. In it, he stars as his lovable Tramp character, this time raising an orphan (a remarkable young Jackie Coogan) he has rescued from the streets. Chaplin and Coogan make a miraculous pair in this nimble marriage of sentiment and slapstick, a film that is, as its opening title card states, “a picture with a smile—and perhaps, a tear.”\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Janus Films\n\nCOUNTRY: USA",
       "rawTitle" : "THE KID",
@@ -4283,7 +4283,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Robert Wise, Jerome Robbins",
+      "feedDirectorHint" : "Jerome Robbins",
       "feedRuntimeHint" : 151,
       "rawTitle" : "West Side Story in 70mm",
       "start" : "2027-01-16T22:30:00.000Z",
@@ -8407,7 +8407,7 @@
       ]
     },
     {
-      "feedDirectorHint" : "Gary Trousdale, Kirk Wise",
+      "feedDirectorHint" : "Gary Trousdale",
       "feedRuntimeHint" : 92,
       "rawTitle" : "Beauty and the Beast",
       "soldOut" : true,
