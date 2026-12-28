@@ -72,6 +72,15 @@ struct GenerateFeed {
 
         DirectorCorrections.apply(to: &screenings)
 
+        // Same movie + theater + ticket number on two dates: keep only the
+        // dates the ticket page lists (see TicketDateCheck.swift). Never throws.
+        let selfTest = TicketDateCheck.selfTest()
+        print("TICKET-CHECK selftest: \(selfTest.passed) passed, \(selfTest.failures.count) failed")
+        for failure in selfTest.failures {
+            warnings.append("ticket-date check self-test failed: \(failure)")
+        }
+        for line in await TicketDateCheck.apply(&screenings) { print(line) }
+
         // A source quietly dropping a venue (the Egyptian sat at zero for
         // eleven days, unnoticed) shows up as that venue's count collapsing.
         // Flag any venue that falls below 40% of its previous count so the
