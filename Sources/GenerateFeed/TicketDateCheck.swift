@@ -151,7 +151,11 @@ enum TicketDateCheck {
 
         // Probe: up to 3 ticket pages per venue, every night, log only.
         for venue in probeVenues {
-            let samples = screenings.filter { $0.venueID == venue && ticketID($0.ticketURL) != nil }.prefix(3)
+            // Upcoming showings only: a ticket page for a showing that has already
+            // happened looks different and would make the probe look broken.
+            let samples = screenings.filter {
+                $0.venueID == venue && ticketID($0.ticketURL) != nil && (iso.date(from: $0.start) ?? .distantPast) > Date().addingTimeInterval(3600)
+            }.prefix(3)
             if samples.isEmpty { log.append("TICKET-CHECK probe \(venue): no ticket link to probe"); continue }
             for s in samples {
                 let result = await fetchHTMLWithReason(s.ticketURL)
