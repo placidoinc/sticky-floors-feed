@@ -92,7 +92,8 @@ enum TicketDateCheck {
         }
         text = text.replacingOccurrences(of: #"\s+"#, with: " ", options: .regularExpression)
         if let r = text.range(of: "date", options: .caseInsensitive) {
-            return String(text[text.index(r.lowerBound, offsetBy: -20, limitedBy: text.startIndex) ?? text.startIndex...].prefix(110))
+            let start = text.index(r.lowerBound, offsetBy: -20, limitedBy: text.startIndex) ?? text.startIndex
+            return String(text[start...].prefix(110))
         }
         return "no 'date' text; starts: " + String(text.prefix(90))
     }
