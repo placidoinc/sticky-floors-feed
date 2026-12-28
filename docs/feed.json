@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-28T17:35:21.462Z",
+  "generatedAt" : "2026-12-28T19:39:28.800Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -7879,7 +7879,6 @@
     {
       "feedRuntimeHint" : 158,
       "rawTitle" : "Frankenstein: The Reborn Cut",
-      "soldOut" : true,
       "start" : "2027-01-01T02:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2817\/seats",
       "venueID" : "egyptian",
