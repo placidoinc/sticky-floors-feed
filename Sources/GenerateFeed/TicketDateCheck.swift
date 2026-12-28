@@ -69,10 +69,32 @@ enum TicketDateCheck {
     }
 
     private static func fetchHTML(_ urlString: String?) async -> String? {
-        guard let urlString, let url = URL(string: urlString),
-              let (data, response) = try? await Net.data(from: url, userAgent: userAgent),
-              200..<300 ~= response.statusCode else { return nil }
-        return String(decoding: data, as: UTF8.self)
+        await fetchHTMLWithReason(urlString).html
+    }
+
+    /// The page text, or nil plus a short reason (HTTP status / network error).
+    private static func fetchHTMLWithReason(_ urlString: String?) async -> (html: String?, reason: String) {
+        guard let urlString, let url = URL(string: urlString) else { return (nil, "no URL") }
+        do {
+            let (data, response) = try await Net.data(from: url, userAgent: userAgent)
+            guard 200..<300 ~= response.statusCode else { return (nil, "HTTP \(response.statusCode)") }
+            return (String(decoding: data, as: UTF8.self), "ok")
+        } catch {
+            return (nil, "network error \(error)")
+        }
+    }
+
+    /// First ~110 characters of readable text around the first mention of "date", for the probe log.
+    private static func snippet(_ html: String) -> String {
+        var text = html
+        for pattern in ["(?s)<script[^>]*>.*?</script>", "(?s)<style[^>]*>.*?</style>", "<[^>]+>"] {
+            text = text.replacingOccurrences(of: pattern, with: " ", options: [.regularExpression, .caseInsensitive])
+        }
+        text = text.replacingOccurrences(of: #"\s+"#, with: " ", options: .regularExpression)
+        if let r = text.range(of: "date", options: .caseInsensitive) {
+            return String(text[text.index(r.lowerBound, offsetBy: -20, limitedBy: text.startIndex) ?? text.startIndex...].prefix(110))
+        }
+        return "no 'date' text; starts: " + String(text.prefix(90))
     }
 
     /// Removes stale entries in place; returns log lines. Never throws.
@@ -126,20 +148,21 @@ enum TicketDateCheck {
             log.append("TICKET-CHECK \(label): page dates \(pageDates.map { $0.description }); dropped \(droppedStarts), kept \(keptStarts)")
         }
 
-        // Probe: one ticket page per venue, every night, log only.
+        // Probe: up to 3 ticket pages per venue, every night, log only.
         for venue in probeVenues {
-            guard let s = screenings.first(where: { $0.venueID == venue && ticketID($0.ticketURL) != nil }) else {
-                log.append("TICKET-CHECK probe \(venue): no ticket link to probe")
-                continue
-            }
-            if let html = await fetchHTML(s.ticketURL) {
-                if let dates = parsePageDates(html) {
-                    log.append("TICKET-CHECK probe \(venue): page readable, dates \(dates.map { $0.description })")
-                } else {
-                    log.append("TICKET-CHECK probe \(venue): page fetched but no readable \"Date & Time\"")
+            let samples = screenings.filter { $0.venueID == venue && ticketID($0.ticketURL) != nil }.prefix(3)
+            if samples.isEmpty { log.append("TICKET-CHECK probe \(venue): no ticket link to probe"); continue }
+            for s in samples {
+                let result = await fetchHTMLWithReason(s.ticketURL)
+                guard let html = result.html else {
+                    log.append("TICKET-CHECK probe \(venue) \(ticketID(s.ticketURL) ?? "?"): page could not be fetched (\(result.reason))")
+                    continue
                 }
-            } else {
-                log.append("TICKET-CHECK probe \(venue): page could not be fetched")
+                if let dates = parsePageDates(html) {
+                    log.append("TICKET-CHECK probe \(venue) \(ticketID(s.ticketURL) ?? "?"): readable, dates \(dates.map { $0.description })")
+                } else {
+                    log.append("TICKET-CHECK probe \(venue) \(ticketID(s.ticketURL) ?? "?"): no readable \"Date & Time\"; text: \(snippet(html))")
+                }
             }
         }
 
