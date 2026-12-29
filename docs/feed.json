@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-28T19:39:28.800Z",
+  "generatedAt" : "2026-12-29T16:54:44.427Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -66,6 +66,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-28T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4462?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -191,6 +193,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-28T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4513?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -322,6 +326,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-29T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4516?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -404,6 +410,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-29T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4514?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -532,6 +540,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-30T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4517?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -615,6 +625,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-30T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4515?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -724,6 +736,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-31T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4518?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -873,6 +887,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2026-12-31T22:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4519?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -925,6 +941,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-01T02:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4520?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -995,6 +1013,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-01T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4521?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1067,6 +1087,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-02T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4524?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1119,6 +1141,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jack Hill",
+      "feedRuntimeHint" : 91,
       "rawTitle" : "Coffy",
       "start" : "2027-01-02T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4493?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1131,6 +1155,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "A. Edward Sutherland",
+      "feedRuntimeHint" : 69,
       "rawTitle" : "The Flying Deuces",
       "start" : "2027-01-02T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4495?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1222,6 +1248,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-02T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4522?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1387,6 +1415,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-03T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4525?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1518,6 +1548,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jack Hill",
+      "feedRuntimeHint" : 91,
       "rawTitle" : "Coffy",
       "start" : "2027-01-03T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4494?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1530,6 +1562,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "A. Edward Sutherland",
+      "feedRuntimeHint" : 69,
       "rawTitle" : "The Flying Deuces",
       "start" : "2027-01-03T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4496?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1622,6 +1656,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-03T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4523?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -1752,6 +1788,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
       "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
       "start" : "2027-01-04T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4526?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -2322,6 +2360,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "René Laloux",
+      "feedRuntimeHint" : 72,
       "rawTitle" : "Fantastic Planet",
       "start" : "2027-01-09T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4497?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -2334,6 +2374,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Alan Parker",
+      "feedRuntimeHint" : 93,
       "rawTitle" : "Bugsy Malone",
       "start" : "2027-01-09T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4499?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -2626,6 +2668,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "René Laloux",
+      "feedRuntimeHint" : 72,
       "rawTitle" : "Fantastic Planet",
       "start" : "2027-01-10T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4498?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -2638,6 +2682,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Alan Parker",
+      "feedRuntimeHint" : 93,
       "rawTitle" : "Bugsy Malone",
       "start" : "2027-01-10T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4500?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -3466,6 +3512,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Terry Jones",
+      "feedRuntimeHint" : 107,
       "rawTitle" : "Monty Python's The Meaning of Life",
       "start" : "2027-01-16T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4501?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -3478,6 +3526,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "George Cukor",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "Gaslight",
       "start" : "2027-01-16T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4503?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -3796,6 +3846,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Terry Jones",
+      "feedRuntimeHint" : 107,
       "rawTitle" : "Monty Python's The Meaning of Life",
       "start" : "2027-01-17T07:59:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4502?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -3808,6 +3860,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "George Cukor",
+      "feedRuntimeHint" : 114,
       "rawTitle" : "Gaslight",
       "start" : "2027-01-17T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4504?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -4557,6 +4611,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jonathan Demme",
+      "feedRuntimeHint" : 113,
       "rawTitle" : "Something Wild",
       "start" : "2027-01-23T07:45:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4505?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -4569,6 +4625,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Budd Boetticher",
+      "feedRuntimeHint" : 73,
       "rawTitle" : "Ride Lonesome",
       "start" : "2027-01-23T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4507?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -4876,6 +4934,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jonathan Demme",
+      "feedRuntimeHint" : 113,
       "rawTitle" : "Something Wild",
       "start" : "2027-01-24T07:45:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4506?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -4888,6 +4948,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Budd Boetticher",
+      "feedRuntimeHint" : 73,
       "rawTitle" : "Ride Lonesome",
       "start" : "2027-01-24T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4508?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5375,6 +5437,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-28T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4463?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5407,6 +5471,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-29T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4464?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5497,6 +5563,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-29T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4465?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5548,6 +5616,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-30T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4470?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5618,6 +5688,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-30T07:15:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4509?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5630,6 +5702,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Merian C. Cooper, Ernest B. Schoedsack",
+      "feedRuntimeHint" : 100,
       "rawTitle" : "King Kong",
       "start" : "2027-01-30T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4511?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5721,6 +5795,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-30T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4475?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5813,6 +5889,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-31T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4477?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5948,6 +6026,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-31T07:15:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4510?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5960,6 +6040,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Merian C. Cooper, Ernest B. Schoedsack",
+      "feedRuntimeHint" : 100,
       "rawTitle" : "King Kong",
       "start" : "2027-01-31T18:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4512?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -5992,6 +6074,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-01-31T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4476?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6140,6 +6224,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-01T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4478?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6191,6 +6277,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-01T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4466?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6203,6 +6291,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-02T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4471?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6215,6 +6305,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-02T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4467?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6227,6 +6319,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-03T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4472?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6258,6 +6352,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-03T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4468?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6270,6 +6366,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-04T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4473?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6301,6 +6399,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-04T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4469?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6332,6 +6432,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-05T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4474?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6383,6 +6485,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-05T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4479?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6395,6 +6499,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-06T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4486?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6489,6 +6595,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-06T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4484?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6501,6 +6609,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-07T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4491?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6545,6 +6655,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-07T22:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4485?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6576,6 +6688,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-08T03:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4492?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6625,6 +6739,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-08T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4480?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6637,6 +6753,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-09T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4487?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6668,6 +6786,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-09T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4481?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6680,6 +6800,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-10T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4488?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6692,6 +6814,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-10T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4482?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6723,6 +6847,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-11T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4489?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6735,6 +6861,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-11T23:00:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4483?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -6747,6 +6875,8 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-12T03:30:00.000Z",
       "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4490?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
@@ -7630,76 +7760,6 @@
       "feedDirectorHint" : "Javier Ambrossi, Javier Calvo",
       "feedRuntimeHint" : 160,
       "rawTitle" : "La Bola Negra",
-      "start" : "2026-12-28T20:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2836\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Javier Ambrossi, Javier Calvo",
-          "rawName" : "La Bola Negra",
-          "runtimeMinutes" : 160
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 129,
-      "rawTitle" : "The Game",
-      "start" : "2026-12-28T23:45:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2786\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Game",
-          "runtimeMinutes" : 129
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "Seven",
-      "start" : "2026-12-29T03:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2787\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "rawName" : "Seven",
-          "runtimeMinutes" : 130
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 140,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-29T06:05:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2838\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 140
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Javier Ambrossi, Javier Calvo",
-      "feedRuntimeHint" : 160,
-      "rawTitle" : "La Bola Negra",
       "start" : "2026-12-29T19:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2834\/seats",
       "venueID" : "egyptian",
@@ -7879,6 +7939,7 @@
     {
       "feedRuntimeHint" : 158,
       "rawTitle" : "Frankenstein: The Reborn Cut",
+      "soldOut" : true,
       "start" : "2027-01-01T02:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2817\/seats",
       "venueID" : "egyptian",
