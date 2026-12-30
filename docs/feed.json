@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-29T16:54:44.427Z",
+  "generatedAt" : "2026-12-30T16:44:47.166Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -7,460 +7,6 @@
     }
   ],
   "screenings" : [
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 121,
-      "rawDescription" : "In 2003, Harvard undergrad and computer programmer Mark Zuckerberg begins work on a new concept that eventually turns into the global social network known as Facebook. Six years later, Mark is one of the youngest billionaires ever, but his unprecedented success leads to both personal and legal complications when he ends up on the receiving end of two lawsuits, one involving his former friend.",
-      "rawTitle" : "The Social Network",
-      "start" : "2026-12-28T01:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472246",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Social Network",
-          "runtimeMinutes" : 121,
-          "year" : "2010"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-28T02:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-27-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Stuart Gordon",
-      "feedRuntimeHint" : 86,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nA doctor invents a machine that stimulates a sensory gland in the brain that allows the user to view an extra dimension. Unfortunately, when he sees the monstrous inhabitants of this realm, they can see him too and are rather eager to introduce him to their world: one that goes beyond the flesh.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
-      "rawTitle" : "FROM BEYOND",
-      "start" : "2026-12-28T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/from-beyond-12-27-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Stuart Gordon",
-          "rawName" : "FROM BEYOND",
-          "runtimeMinutes" : 86,
-          "year" : "1986"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-28T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4462?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Hossein Keshavarz & Maryam Ataei",
-      "feedRuntimeHint" : 97,
-      "rawDescription" : "**Screenwriters\/Producers**: Hossein Keshavarz,  Maryam Ataei\n\nIn Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, filmmakers Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
-      "rawTitle" : "The Friend’s House is Here",
-      "start" : "2026-12-28T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044049",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Hossein Keshavarz & Maryam Ataei",
-          "rawName" : "The Friend’s House is Here",
-          "runtimeMinutes" : 97,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Matt Reeves",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "Dawn of the Planet of the Apes in 3D",
-      "start" : "2026-12-28T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/dawn-of-the-planet-of-the-apes-in-3-d-01a19d9e-96b1-4b6e-e590-f2aea05c0339",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Matt Reeves",
-          "rawName" : "Dawn of the Planet of the Apes in 3D",
-          "runtimeMinutes" : 130,
-          "year" : "2014"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Peter Jackson",
-      "feedRuntimeHint" : 201,
-      "rawDescription" : "**Screenwriters**: Philippa Boyens, Fran Walsh from the novels by J.R.R. Tolkien\n\n**Producers**: Fran Walsh,  Barrie M. Osborne\n\nVidiots is finally bringing you the full day of hobbits, wizards, elves and masterful fantasy you&#8217;ve been asking for with an entire day of Peter Jackson&#8217;s original epic *Lord of the Rings* trilogy!\n\nAs armies mass for a final battle that will decide the fate of the world&#8211;and powerful, ancient forces of Light and Dark compete to determine the outcome&#8211;one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​\n\nJoin us for all three (separate tickets required) all day!\n\n[The Fellowship of the Ring](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-fellowship-of-the-ring\/) &#8211; 12:00pm\n\n[The Two Towers](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-two-towers\/) &#8211; 4:00pm\n\n[The Return of the King](https:\/\/vidiotsfoundation.org\/movies\/the-lord-of-the-rings-the-return-of-the-king\/) &#8211; 7:45pm\n\nJoin us for all three and show the Box Office your tickets for a free prize, special reserved seating, and a chance to win some magical Vidiots merch!\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "The Lord of the Rings: The Return of the King",
-      "start" : "2026-12-28T03:45:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4918349",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Peter Jackson",
-          "rawName" : "The Lord of the Rings: The Return of the King",
-          "runtimeMinutes" : 201,
-          "year" : "2003"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Wong Kar-wai",
-      "feedRuntimeHint" : 103,
-      "rawDescription" : "Love is sweet, but for one pineapple-loving officer, it’s turned as sour as the expired fruit he’s vowed to eat for a month or, at least, until his ex-girlfriend returns, whichever comes first. Thus begins the twin-tale of two jilted Hong Kong cops, who cross paths with two very different women. Cop 223 (Takeshi Kaneshiro, star of FALLEN ANGELS) falls for a drug-smuggling femme fatale (Brigitte Lin) in a blonde wig. Meanwhile Cop 663 (Tony Leung Chiu-wai) becomes the object of affection for a Mamas and the Papas-loving pixie (Cantopop superstar Faye Wang in her film debut) when he visits a late-night take-out stand. A charming and thoroughly enjoyable work from the master stylist, this film made an icon out of Wong Kar Wai and his young stars, becoming an instant classic of ‘90s cinema upon its release.\n\nIn Cantonese with English subtitles.",
-      "rawTitle" : "Chungking Express",
-      "start" : "2026-12-28T04:15:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472250",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Wong Kar-wai",
-          "rawName" : "Chungking Express",
-          "runtimeMinutes" : 103,
-          "year" : "1994"
-        }
-      ]
-    },
-    {
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n**“The Critic,” 1963, Dir. Ernest Pintoff, 4 Mins, Sony, USA**\n\nMel Brooks is an old man watching abstract animations. He doesn’t understand them, so he heckles with strange commentary, to the annoyance of those around him.\n\nFORMAT: DCP\n\n**FRANK, 2014, Dir. Lenny Abrahamson, 95 Mins, Magnolia Pictures, Ireland\/UK**\n\n*In English, French and German with English subtitles.*\n\nMichael Fassbender stars as Frank, a genius rock musician who performs wearing a giant fake head that he never removes. Things get rocky between his protective bandmate Clara (Maggie Gyllenhaal) and newcomer Jon (Domhnall Gleeson), who is convinced they’re meant for stardom. The band lands their biggest gig, but are they ready? And is the world?\n\nFORMAT: DCP",
-      "rawTitle" : "\"The Critic\" \/ FRANK",
-      "start" : "2026-12-28T06:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/frank-12-27-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "\"The Critic\" \/ FRANK"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Peter Lord",
-      "feedRuntimeHint" : 89,
-      "rawTitle" : "The Pirates! Band of Misfits in 3D",
-      "start" : "2026-12-28T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/the-pirates-band-of-misfits-in-3-d-01a19d9a-1135-2b7e-bfb2-fe154e2c2d4f",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Peter Lord",
-          "rawName" : "The Pirates! Band of Misfits in 3D",
-          "runtimeMinutes" : 89,
-          "year" : "2012"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-28T23:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4513?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Pedro Almodóvar",
-      "feedRuntimeHint" : 111,
-      "rawDescription" : "**Screenwriter**: Pedro Almodóvar\n\n**Producer**: Agustín Almodóvar\n\nMay your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories. \n\nBitter* Christmas *tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl&#8217;s alter ego, who, like him, resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can&#8217;t help but also look at the people who make up his most intimate universe: his partner and his assistant. \n\nWith a color palette that rivals his films from the 1980s, and all the melodrama, humor, meta fiction, and a masterful sweep of interconnected stories and stories within stories, *Bitter Christmas* is a true cinematic gift from one of the greatest to ever do it!",
-      "rawTitle" : "Bitter Christmas",
-      "start" : "2026-12-28T23:45:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044093",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Pedro Almodóvar",
-          "rawName" : "Bitter Christmas",
-          "runtimeMinutes" : 111,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrew Adamson",
-      "feedRuntimeHint" : 143,
-      "rawDescription" : "**Screenwriters: **Ann Peacock, Andrew Adamson, and Christopher Markus\n\n**Producers: **Mark Johnson and Philip Steuer\n\nFollow Vidiots through the wardrobe for this fantastical and lush adaptation of the beloved C.S. Lewis novel!\n\nWhen siblings Susan, Peter, Edmund, and Lucy are forced to evacuate their home in London during the Blitz, they end up in the country home of a family friend. During a game of hide-and-seek, they stumble upon a mysterious wardrobe that transports them all to the land of Narnia where they encounter incredible creatures and become embroiled in the longstanding battle between The White Queen and the noble Lion, Aslan. With a stacked cast featuring Tilda Swinton, James McAvoy, Jim Broadbent, and (the voice of) Liam Neeson, *The Chronicles of Narnia: The Lion, the Witch and the Wardrobe *is full of whimsy, heart, and visual splendor.",
-      "rawTitle" : "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-      "start" : "2026-12-29T00:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933226",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Andrew Adamson",
-          "rawName" : "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-          "runtimeMinutes" : 143,
-          "year" : "2005"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Enrique Zambrano, Joselito Rodríguez",
-      "feedRuntimeHint" : 74,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Spanish with English subtitles.*\n\nAgent Joaquin recalls his latest mission while lying wounded in an ambulance: Joaquin has infiltrated into a band of smugglers. When the villains learn the truth about him, they kidnap Jouqin’s fiancee. Santo comes to her rescue and fights the band.\n\nFORMAT: DCP\n\nCOUNTRY: Cuba\/Mexico",
-      "rawTitle" : "Cinematic Void Presents SANTO CONTRA HOMBRES INFERNALES",
-      "start" : "2026-12-29T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Enrique Zambrano, Joselito Rodríguez",
-          "rawName" : "Cinematic Void Presents SANTO CONTRA HOMBRES INFERNALES",
-          "runtimeMinutes" : 74,
-          "year" : "1961"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Hossein Keshavarz & Maryam Ataei",
-      "feedRuntimeHint" : 97,
-      "rawDescription" : "**Screenwriters\/Producers**: Hossein Keshavarz,  Maryam Ataei\n\nIn Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, filmmakers Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
-      "rawTitle" : "The Friend’s House is Here",
-      "start" : "2026-12-29T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044092",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Hossein Keshavarz & Maryam Ataei",
-          "rawName" : "The Friend’s House is Here",
-          "runtimeMinutes" : 97,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Luca Guadagnino",
-      "feedRuntimeHint" : 132,
-      "rawDescription" : "**Screenwriters**: James Ivory,  Luca Guadagnino,  Walter Fasano from the novel by André Aciman\n\n**Producers**: Peter Spears,  Luca Guadagnino,  Emilie Georges,  Rodrigo Teixeira, Marco Morabito\n\nThe temperature may be dropping outside, but it’s heating up here at Vidiots because our annual **Hornyfest** is back and thirstier than ever!\n\nJoin Vidiots somewhere in Northern Italy for the final installment of Luca Guadagnino’s Desire Trilogy, ***Call Me By Your Name***. This languidly sensuous and achingly romantic portrait of forbidden first love follows 17-year-old American, Elio Perlman (Timothée Chalamet in an outstanding breakout performance) during a lazy summer at his parents’ Italian villa. His life is interrupted by the arrival of Oliver, a 24-year-old graduate student working with Elio’s father whose good looks and easy charm pique Elio’s curiosity. A quiet tension between the two slowly builds into something far more passionate as Elio tries to make sense of his feelings before time runs out. Based on the best-selling novel by Andre Aciman and with a screenplay from the legendary James Ivory, ***Call Me By Your Name ***is a poignant, often profound coming-of-age romance. Bring your peaches and watch it with us on the big screen!\n\n**Picks from the Video Store**\n\nTake home all the Luca you can watch on glorious physical media!\n\n*I Am Love, Challengers, Queer*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Vidiots Hornyfest – Call Me by Your Name",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933227",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Luca Guadagnino",
-          "rawName" : "Vidiots Hornyfest – Call Me by Your Name",
-          "runtimeMinutes" : 132,
-          "year" : "2017"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Roy Del Ruth",
-      "feedRuntimeHint" : 83,
-      "rawTitle" : "Phantom of the Rue Morgue in 3D",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/phantom-of-the-rue-morgue-in-3-d-01a19da1-3c91-0c9e-2eb1-75368a2d0a58",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Roy Del Ruth",
-          "rawName" : "Phantom of the Rue Morgue in 3D",
-          "runtimeMinutes" : 83,
-          "year" : "1954"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4516?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 157,
-      "rawDescription" : "David Fincher’s fictionalized account of the breathless manhunt for the notorious Zodiac Killer, the elusive serial killer who terrorized the Bay Area in the late 1960s. In the midst of his murder spree, the Zodiac sends his infamous encrypted letters and ciphers to local newspapers. Crime writers scratch their heads, but it’s Robert Graysmith, a political cartoonist at the *San Francisco Chronicle*, who becomes fixated on cracking the case. \n\nSenseless evil in the Summer Of Love. Intensely gripping. An obsessive search for answers can drive you crazy.",
-      "rawTitle" : "Zodiac",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472260",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "Zodiac",
-          "runtimeMinutes" : 157,
-          "year" : "2007"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-28-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Sergio Martino",
-      "feedRuntimeHint" : 103,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAfter creating some of the best gialli of the ‘70s, director Sergio Martino (ALL THE COLORS OF THE DARK) entered the cannibal cycle with this “blood and guts gorefest” (Trailers From Hell) that “still packs a punch” (Rock! Shock! Pop!) and is presented in UHD for the first time ever: When a British scientist disappears in the jungles of New Guinea, his wife (Ursula Andress) hires an American anthropologist (Stacy Keach) to lead her deep into a green inferno of graphic violence, steamy nudity and several of the most notorious scenes in the entire genre. Claudio Cassinelli (THE GREAT ALLIGATOR) co-stars in what Daily Grindhouse hails as “ROMANCING THE STONE for deviants,” now scanned in 4K from the original camera negative.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Severin Films\n\nCOUNTRY: Italy",
-      "rawTitle" : "SLAVE OF THE CANNIBAL GOD",
-      "start" : "2026-12-29T06:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/slave-of-the-cannibal-god-12-28-2026",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Sergio Martino",
-          "rawName" : "SLAVE OF THE CANNIBAL GOD",
-          "runtimeMinutes" : 103,
-          "year" : "1978"
-        }
-      ]
-    },
-    {
-      "rawTitle" : "The Gold Rush",
-      "start" : "2026-12-29T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4422?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2026-12-29T23:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4514?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
-      "feedDirectorHint" : "Lewis Milestone",
-      "feedRuntimeHint" : 127,
-      "rawDescription" : "**Screenwriters**: Harry Brown,  Charles Lederer\n\n**Producer**: Lewis Milestone\n\nGet ready to steal all of Las Vegas with the original Rat Pack in this genre-defining hep cat heist movie! Danny Ocean (Frank Sinatra) calls on some of his World War II buddies &#8212; including Jimmy Foster (Peter Lawford), Sam Harmon (Dean Martin) and Josh Howard (Sammy Davis Jr.) &#8212; to pull off an elaborate New Year&#8217;s Eve heist at five casinos in Las Vegas. However, the crew&#8217;s aspirations for the perfect robbery are stalled when Duke Santos (Cesar Romero), a former gangster, tries to thwart Ocean&#8217;s plans to disappear with the money. The gang must think fast to salvage the heist and get away with the loot. Directed by Academy-award winner Lewis Milestone (*All Quiet on the Western Front*), this playful, stylish, and oh-so-sophisticated classic caper offers a surprisingly nuanced exploration of camaraderie, regret, and the darker realities hidden beneath the flashy Las Vegas glamour. \n\n**Picks from the Video Store**\n\nGet groovy with Sammy Davis Jr. tonight &#8211; the tap-dancing child star turned Rat Pack cool cat!\n\n*Wild in the Streets, Hullabaloo, Sweet Charity*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "Ocean’s Eleven (1960)",
-      "start" : "2026-12-30T00:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/4933256",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Lewis Milestone",
-          "rawName" : "Ocean’s Eleven (1960)",
-          "runtimeMinutes" : 127,
-          "year" : "1960"
-        }
-      ]
-    },
-    {
-      "feedRuntimeHint" : 70,
-      "rawDescription" : "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! *CatVideoFest* is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. *CatVideoFest* is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.\n\nTo support our feline friends, we are highlighting the work of [Tail Town Cat Cafe](https:\/\/www.tailtowncats.com\/), who house adoption-ready cats from [Kitten Rescue of Los Angeles](https:\/\/kittenrescue.org\/) and help to find them amazing families and homes. To support their mission, please visit their website or their wish list by clicking [here](https:\/\/www.amazon.com\/hz\/wishlist\/ls\/1SG1NXK67DON1\/ref=hz_ls_biz_ex) or [here](https:\/\/www.chewy.com\/g\/tail-town-cats_b122796640).\n\n**Picks from the Video Store**\n\nWe&#8217;ve got more non-streaming kitties for your viewing pleasure on glorious physical media!\n\n*Standard of Perfection: Show Cats, Cat Dancers, Cat Soup*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "CatVideoFest 2026",
-      "start" : "2026-12-30T00:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5044095",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "rawName" : "CatVideoFest 2026",
-          "runtimeMinutes" : 70,
-          "year" : "2026"
-        }
-      ]
-    },
     {
       "feedDirectorHint" : "Martin Brest",
       "feedRuntimeHint" : 122,
@@ -594,6 +140,18 @@
       ]
     },
     {
+      "rawTitle" : "Night has A Thousand Eyes\/Strange Illusion",
+      "start" : "2026-12-30T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4427?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Jean-Pierre Jeunet",
       "feedRuntimeHint" : 105,
       "rawTitle" : "The Young and Prodigious T.S. Spivet in 3D",
@@ -610,18 +168,6 @@
           "runtimeMinutes" : 105,
           "year" : "2013"
         }
-      ]
-    },
-    {
-      "rawTitle" : "Night has A Thousand Eyes\/Strange Illusion",
-      "start" : "2026-12-30T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4427?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -717,6 +263,44 @@
       ]
     },
     {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
+      "start" : "2026-12-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-30-the-further-mis-adventures-of-cliff-booth",
+      "venueID" : "newbev",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "The Further Mis-Adventures of Cliff Booth",
+          "runtimeMinutes" : 141
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 139,
+      "rawDescription" : "Rules #1 and #2 prevent me from saying anything more about this.",
+      "rawTitle" : "Fight Club",
+      "start" : "2026-12-31T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472263",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "David Fincher",
+          "rawName" : "Fight Club",
+          "runtimeMinutes" : 139,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Ang Lee",
       "feedRuntimeHint" : 127,
       "rawTitle" : "Life of Pi in 3D",
@@ -747,44 +331,6 @@
       ],
       "works" : [
 
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 139,
-      "rawDescription" : "Rules #1 and #2 prevent me from saying anything more about this.",
-      "rawTitle" : "Fight Club",
-      "start" : "2026-12-31T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1472263",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "Fight Club",
-          "runtimeMinutes" : 139,
-          "year" : "1999"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth",
-      "start" : "2026-12-31T03:30:00.000Z",
-      "ticketURL" : "https:\/\/thenewbev.com\/program\/december-30-the-further-mis-adventures-of-cliff-booth",
-      "venueID" : "newbev",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "David Fincher",
-          "rawName" : "The Further Mis-Adventures of Cliff Booth",
-          "runtimeMinutes" : 141
-        }
       ]
     },
     {
@@ -848,6 +394,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 83,
+      "rawTitle" : "Inferno in 3D",
+      "start" : "2026-12-31T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "Inferno in 3D",
+          "runtimeMinutes" : 83,
+          "year" : "1953"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Billy Wilder",
       "feedRuntimeHint" : 110,
       "rawDescription" : "**Screenwriters**: Charles Brackett, Billy Wilder, D.M. Marshman Jr.\n\n**Producer**: Charles Brackett\n\n*I&#8217;m ready for my close-up Mr. DeMille*. One of Hollywood&#8217;s most enduring classics, Billy Wilder&#8217;s *Sunset Boulevard *stars William Holden as Joe Gillis, a down-on-his-luck screenwriter who thinks he can squeeze an aging and forgotten silent star (the glorious Gloria Swanson as Norma Desmond), but learns he&#8217;s getting much more than he bargained for. Wryly funny, with memorable performances and endlessly quotable dialogue, there&#8217;s a reason this film is widely regarded as the best movie about Hollywood ever made. Don your turban and cigarette holder and spend your New Year&#8217;s Eve with Vidiots and Norma Desmond!\n\n**Picks from the Video Store**\n\nTake home more New Year&#8217;s Eve favorites on DVD and Blu-Ray tonight or whenever you need that NYE buzz!\n\n*Metropolitan, The Hudsucker Proxy, New Year&#8217;s Evil, End of Days*\n\n**Accessibility Options**: Amplified Audio, please see the box office for devices.",
@@ -864,25 +429,6 @@
           "rawName" : "Sunset Boulevard",
           "runtimeMinutes" : 110,
           "year" : "1950"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Roy Ward Baker",
-      "feedRuntimeHint" : 83,
-      "rawTitle" : "Inferno in 3D",
-      "start" : "2026-12-31T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/inferno-in-3-d-01a19da3-37a2-ba6b-9e1f-0b0bd459e06a",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Roy Ward Baker",
-          "rawName" : "Inferno in 3D",
-          "runtimeMinutes" : 83,
-          "year" : "1953"
         }
       ]
     },
@@ -1228,6 +774,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "John Huston",
+      "feedRuntimeHint" : 96,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nFAT CITY is a powerful and gripping story about personal wins and losses in the raw, rugged world of mateur boxing. Directed by legendary, Oscar-winning filmmaker John Huston (1948 Best Director and Best Screenplay, THE TREASURE OF SIERRA MADRE), the film stars the incredible talents of Stacy Keach (AMERICAN HISTORY X, TV’s “The New Mike Hammer”), Jeff Bridges (JAGGED EDGE), Candy Clark (AT CLOSE RANGE, AMERICAN GRAFFITI) and Susan Tyrrell (CRY-BABY, POWDER, in her 1972 Best Supporting Actress Oscar-nominated performance.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sony Repertory\n\nCOUNTRY: USA",
+      "rawTitle" : "FAT CITY",
+      "start" : "2027-01-02T21:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/fat-city-01-02-2027\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "John Huston",
+          "rawName" : "FAT CITY",
+          "runtimeMinutes" : 96,
+          "year" : "1972"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Stephen Hillenburg",
       "feedRuntimeHint" : 87,
       "rawDescription" : "There&#8217;s trouble brewing in Bikini Bottom. Someone has stolen King Neptune&#8217;s crown, and it looks like Mr. Krab, SpongeBob&#8217;s boss, is the culprit. Though he&#8217;s just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab&#8217;s life.",
@@ -1248,20 +814,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2027-01-02T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4522?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "George Cukor",
       "feedRuntimeHint" : 113,
       "rawDescription" : "**Screenwriters**: Philip Barry, Donald Ogden Stewart, Waldo Salt\n\n**Producer:** Joseph L. Mankiewicz\n\nThe quintessential screwball comedy of upper-crust love triangles and quadrangles with a remarkably witty script and phenomenally delightful performances from three bonafide Hollywood icons &#8211;  Katharine Hepburn, Cary Grant, and Jimmy Stewart. Hepburn plays a high-society gal torn between three men on the eve of her second wedding. One of the smartest comedies on record, George Cukor&#8217;s heartfelt masterpiece continues to leave you breathless with laughter over 80 years after its release!\n\n**Picks from the Video Store**\n\nYou can never get enough Katharine Hepburn! Take home dozens of treasures from her magnificent career!\n\n*Adam&#8217;s Rib, Suddenly Last Summer, Guess Who&#8217;s Coming to Dinner*",
@@ -1279,6 +831,20 @@
           "runtimeMinutes" : 113,
           "year" : "1940"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2027-01-02T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4522?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1382,19 +948,6 @@
       ]
     },
     {
-      "rawDescription" : "The LA premiere of a gorgeous new 4K restoration of Karel Kachyňa's wildly imaginative 1976 Czech New Wave vision of the classic fairytale!",
-      "rawTitle" : "THE LITTLE MERMAID (MALÁ MOŘSKÁ VÍLA) — LA Premiere of New 4K Restoration!",
-      "start" : "2027-01-03T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/the-little-mermaid-mala-morska-vila-la-premiere-of-new-4k-restoration-tickets-2007053158024",
-      "venueID" : "prs",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Jack Auen, kevin walker",
       "feedRuntimeHint" : 100,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nWhile writing a monograph on historical theories of memory, Béatrice (Anne-Laure Sellier), a respected academic, becomes beguiled by the allegedly true story of the Chronovisor—an occult device said to reproduce visuals from any point in history on a TV screen. Her obsession with the mysterious machine drags her from her Upper East Side apartment through the depths of New York City’s hidden libraries, to the edge of a breakthrough.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Grasshopper Film\n\nCOUNTRY: USA",
@@ -1412,6 +965,19 @@
           "runtimeMinutes" : 100,
           "year" : "2026"
         }
+      ]
+    },
+    {
+      "rawDescription" : "The LA premiere of a gorgeous new 4K restoration of Karel Kachyňa's wildly imaginative 1976 Czech New Wave vision of the classic fairytale!",
+      "rawTitle" : "THE LITTLE MERMAID (MALÁ MOŘSKÁ VÍLA) — LA Premiere of New 4K Restoration!",
+      "start" : "2027-01-03T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/the-little-mermaid-mala-morska-vila-la-premiere-of-new-4k-restoration-tickets-2007053158024",
+      "venueID" : "prs",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1445,6 +1011,18 @@
           "runtimeMinutes" : 125,
           "year" : "1960"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Pulp Fiction (16mm)",
+      "start" : "2027-01-03T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4527?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1656,20 +1234,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "David Fincher",
-      "feedRuntimeHint" : 141,
-      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
-      "start" : "2027-01-03T22:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4523?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Brian De Palma",
       "feedRuntimeHint" : 92,
       "rawTitle" : "Phantom of the Paradise in 35mm",
@@ -1686,6 +1250,20 @@
           "runtimeMinutes" : 92,
           "year" : "1974"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "David Fincher",
+      "feedRuntimeHint" : 141,
+      "rawTitle" : "The Further Mis-Adventures of Cliff Booth 35mm",
+      "start" : "2027-01-03T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4523?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -1709,26 +1287,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Aleshea Harris",
-      "feedRuntimeHint" : 100,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nIn IS GOD IS, two sisters embark on an epic quest for revenge, confronting a charged family history that will push them to extraordinary lengths. The film is Aleshea Harris’ directorial debut and is based on Harris’ adaptation of her award-winning play of the same name.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Amazon MGM Studios\n\nCOUNTRY: USA",
-      "rawTitle" : "IS GOD IS",
-      "start" : "2027-01-04T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/is-god-is-01-03-2027",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Aleshea Harris",
-          "rawName" : "IS GOD IS",
-          "runtimeMinutes" : 100,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Andrei Zvyagintsev",
       "feedRuntimeHint" : 142,
       "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
@@ -1744,6 +1302,26 @@
           "director" : "Andrei Zvyagintsev",
           "rawName" : "Minotaur",
           "runtimeMinutes" : 142,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Aleshea Harris",
+      "feedRuntimeHint" : 100,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nIn IS GOD IS, two sisters embark on an epic quest for revenge, confronting a charged family history that will push them to extraordinary lengths. The film is Aleshea Harris’ directorial debut and is based on Harris’ adaptation of her award-winning play of the same name.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Amazon MGM Studios\n\nCOUNTRY: USA",
+      "rawTitle" : "IS GOD IS",
+      "start" : "2027-01-04T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/is-god-is-01-03-2027",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Aleshea Harris",
+          "rawName" : "IS GOD IS",
+          "runtimeMinutes" : 100,
           "year" : "2026"
         }
       ]
@@ -2020,26 +1598,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Andrei Zvyagintsev",
-      "feedRuntimeHint" : 142,
-      "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
-      "rawTitle" : "Minotaur",
-      "start" : "2027-01-06T03:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094592",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Andrei Zvyagintsev",
-          "rawName" : "Minotaur",
-          "runtimeMinutes" : 142,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Pegah Ahangarani",
       "feedRuntimeHint" : 101,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In Persian with English subtitles.*\n\nThrough five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sony Picture Classics\n\nCOUNTRY: Czech Republic\/Spain",
@@ -2055,6 +1613,26 @@
           "director" : "Pegah Ahangarani",
           "rawName" : "REHEARSALS FOR A REVOLUTION",
           "runtimeMinutes" : 101,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Andrei Zvyagintsev",
+      "feedRuntimeHint" : 142,
+      "rawDescription" : "**Screenwriters**: Andrey Zvyagintsev,  Simon Lyashenko\n\n**Producers**: Elisha Karmitz,  Nathanaël Karmitz,  Marco Perego\n\nIntrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (*Loveless, Leviathan*), Cannes Grand Prix winner *Minotaur* is a twist-laden parable for our times. \n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence.\n\n**France’s Best International Feature Film entry to the 99th Academy Awards® and a nominee for three The Gothams Awards® including Best Director.**",
+      "rawTitle" : "Minotaur",
+      "start" : "2027-01-06T03:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094592",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Andrei Zvyagintsev",
+          "rawName" : "Minotaur",
+          "runtimeMinutes" : 142,
           "year" : "2026"
         }
       ]
@@ -2179,6 +1757,18 @@
       ]
     },
     {
+      "rawTitle" : "The Lodger\/Hangover Square",
+      "start" : "2027-01-08T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4535?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedRuntimeHint" : 120,
       "rawDescription" : "Brain Dead Studios presents O.V.A. Night, a surprise screening of obscure anime rarely seen on the big screen.\n\nO.V.A. (Original Video Animation) emerged in Japan during the home video boom of the 1980s. Released directly to home video, OVAs gave animators the freedom to work outside the usual restrictions of television and theatrical releases, opening the door to stranger stories, bigger ideas, and imagery that could never have made it onto TV. The result was some of the most ambitious, violent, experimental, and downright bizarre anime of the era.\n\nMany of these titles have never been properly restored or given a theatrical release, and we think they deserve to be played big, played loud, and seen with a crowd.",
       "rawTitle" : "O.V.A. Night – Vol. V",
@@ -2193,18 +1783,6 @@
           "rawName" : "O.V.A. Night – Vol. V",
           "runtimeMinutes" : 120
         }
-      ]
-    },
-    {
-      "rawTitle" : "The Lodger\/Hangover Square",
-      "start" : "2027-01-08T04:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4535?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -2223,6 +1801,26 @@
           "director" : "Jack Auen, kevin walker",
           "rawName" : "CHRONOVISOR",
           "runtimeMinutes" : 100,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Mike Leigh",
+      "feedRuntimeHint" : 107,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nAs the demands of work and family begin to converge, a social worker and those closest to her discover the strength found in compassion, community and one another. Mike Leigh’s TENDER LOVING CARE, featuring a Golden Globe nominated performance by Kate O’Flynn, is a richly observed portrait of resilience, humor and the enduring power of human connection.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Bleecker Street Media\n\nCOUNTRY: UK",
+      "rawTitle" : "TENDER LOVING CARE",
+      "start" : "2027-01-09T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/tender-loving-care-01-08-2027",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Mike Leigh",
+          "rawName" : "TENDER LOVING CARE",
+          "runtimeMinutes" : 107,
           "year" : "2026"
         }
       ]
@@ -2263,26 +1861,6 @@
           "director" : "Ryūsuke Hamaguchi",
           "rawName" : "All of a Sudden",
           "runtimeMinutes" : 197,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Mike Leigh",
-      "feedRuntimeHint" : 107,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAs the demands of work and family begin to converge, a social worker and those closest to her discover the strength found in compassion, community and one another. Mike Leigh’s TENDER LOVING CARE, featuring a Golden Globe nominated performance by Kate O’Flynn, is a richly observed portrait of resilience, humor and the enduring power of human connection.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Bleecker Street Media\n\nCOUNTRY: UK",
-      "rawTitle" : "TENDER LOVING CARE",
-      "start" : "2027-01-09T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/tender-loving-care-01-08-2027",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Mike Leigh",
-          "rawName" : "TENDER LOVING CARE",
-          "runtimeMinutes" : 107,
           "year" : "2026"
         }
       ]
@@ -2448,26 +2026,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Tim Burton",
-      "feedRuntimeHint" : 127,
-      "rawDescription" : "The mostly true story of the legendary &#8220;worst director of all time&#8221;, who, with the help of his strange friends, filmed countless B-movies without ever becoming famous or successful.",
-      "rawTitle" : "Ed Wood",
-      "start" : "2027-01-09T23:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1515668",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Tim Burton",
-          "rawName" : "Ed Wood",
-          "runtimeMinutes" : 127,
-          "year" : "1994"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Noah Segan",
       "feedRuntimeHint" : 88,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nHarry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Sony Pictures Classics\n\nCOUNTRY: USA",
@@ -2484,6 +2042,26 @@
           "rawName" : "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "runtimeMinutes" : 88,
           "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Tim Burton",
+      "feedRuntimeHint" : 127,
+      "rawDescription" : "The mostly true story of the legendary &#8220;worst director of all time&#8221;, who, with the help of his strange friends, filmed countless B-movies without ever becoming famous or successful.",
+      "rawTitle" : "Ed Wood",
+      "start" : "2027-01-09T23:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1515668",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Tim Burton",
+          "rawName" : "Ed Wood",
+          "runtimeMinutes" : 127,
+          "year" : "1994"
         }
       ]
     },
@@ -2555,19 +2133,6 @@
       ]
     },
     {
-      "rawDescription" : "A one-of-a-kind career spanning collage of David Bowie’s golden years, captured on rare film and video ephemera!",
-      "rawTitle" : "EXP TV presents THE DAVID BOWIE MIX TAPE - An Evening of Rare Film & Video!",
-      "start" : "2027-01-10T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366",
-      "venueID" : "prs",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Jonathan Demme",
       "feedRuntimeHint" : 114,
       "rawDescription" : "**Screenwriter**: E. Max Frye\n\n**Producers**: Jonathan Demme, Kenneth Utt\n\nDitch your uptight day job and join national treasure Melanie Griffith on this delirious crime spree of a dark comedy. Lulu (or is it Audrey) skirts the edges of society. Needing a date for her class reunion she &#8220;kidnaps&#8221; a yuppie (Jeff Daniels) for a weekend of adventure, tossing away his pager and dragging him into an exciting life of cons and petty crime. But the fun quickly takes a dangerous turn when her ex-con husband shows up at her class reunion. Directed by our beloved Jonathan Demme, *Something Wild *sports delightfully quirky performances from Griffith and Daniels, an incendiary performance from Ray Liotta, cameos from John Sayles and John Waters, tons of 80s musical and fashionable flair, and a trunkload of unexpected turns.\n\n**Picks from the Video Store**\n\nBring home all the best of Melanie Griffith on DVD and Blu-Ray!\n\n*Working Girl, Body Double, Cecil B. Demented*",
@@ -2585,6 +2150,19 @@
           "runtimeMinutes" : 114,
           "year" : "1986"
         }
+      ]
+    },
+    {
+      "rawDescription" : "A one-of-a-kind career spanning collage of David Bowie’s golden years, captured on rare film and video ephemera!",
+      "rawTitle" : "EXP TV presents THE DAVID BOWIE MIX TAPE - An Evening of Rare Film & Video!",
+      "start" : "2027-01-10T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366",
+      "venueID" : "prs",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -2928,26 +2506,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Aidan Cronin",
-      "feedRuntimeHint" : 123,
-      "rawDescription" : "## Los Angeles premiere! Followed by a Q&A with director Aidan Cronin in person, in conversation with writer Sarah Fensom.\n\nComing off a sold-out 4 night run at NY's Spectacle Theater, THE BIRDS TELL ME ALL THERE IS TO KNOW is the debut feature from filmmaker Aidan Cronin.\n\nShot in upstate NY on the super low-grade consumer Video8 format, TBTMATITK is a meditative drama centered around the brief meeting between Paul, a widowed painter with dementia and Sam, a young woman reconciling with the death of her father. The heightened ambient sonic landscape of birds, crickets, and rivers and hypnotic visual texture of the Video8 format makes for a moving, meditative exploration of modern anxieties in the context of our natural world.\n\n**dir. Aidan Cronin, 2026**\n*United States, digital projection*\n123 min\n\n**SUNDAY, 1\/10 · 7:30 DOORS · 8:00 SCREENING**\n\nFollowed by an in-person Q&A led by writer Sarah Fensom.\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
-      "rawTitle" : "The Birds Tell Me All There Is To Know (2026) dir. Aidan Cronin in person!",
-      "start" : "2027-01-11T04:00:00.000Z",
-      "ticketURL" : "https:\/\/www.whammyanalog.com\/events\/the-birds-tell-me-all-there-is-to-know-2026-dir-aidan-cronin-in-person",
-      "venueID" : "whammy",
-      "videoFormats" : [
-        "digital projection"
-      ],
-      "works" : [
-        {
-          "director" : "Aidan Cronin",
-          "rawName" : "The Birds Tell Me All There Is To Know",
-          "runtimeMinutes" : 123,
-          "year" : "2026"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "René Laloux",
       "feedRuntimeHint" : 83,
       "rawDescription" : "On the planet Gandahar where peace reigns and poverty is unknown, this utopian lifestyle is upset by reports of people at the outlying frontiers being turned to stone. Sylvain is sent to investigate this mysterious threat.",
@@ -2964,6 +2522,26 @@
           "rawName" : "Gandahar",
           "runtimeMinutes" : 83,
           "year" : "1987"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Aidan Cronin",
+      "feedRuntimeHint" : 123,
+      "rawDescription" : "## Los Angeles premiere! Followed by a Q&A with director Aidan Cronin in person, in conversation with writer Sarah Fensom.\n\nComing off a sold-out 4 night run at NY's Spectacle Theater, THE BIRDS TELL ME ALL THERE IS TO KNOW is the debut feature from filmmaker Aidan Cronin.\n\nShot in upstate NY on the super low-grade consumer Video8 format, TBTMATITK is a meditative drama centered around the brief meeting between Paul, a widowed painter with dementia and Sam, a young woman reconciling with the death of her father. The heightened ambient sonic landscape of birds, crickets, and rivers and hypnotic visual texture of the Video8 format makes for a moving, meditative exploration of modern anxieties in the context of our natural world.\n\n**dir. Aidan Cronin, 2026**\n*United States, digital projection*\n123 min\n\n**SUNDAY, 1\/10 · 7:30 DOORS · 8:00 SCREENING**\n\nFollowed by an in-person Q&A led by writer Sarah Fensom.\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
+      "rawTitle" : "The Birds Tell Me All There Is To Know (2026) dir. Aidan Cronin in person!",
+      "start" : "2027-01-11T04:00:00.000Z",
+      "ticketURL" : "https:\/\/www.whammyanalog.com\/events\/the-birds-tell-me-all-there-is-to-know-2026-dir-aidan-cronin-in-person",
+      "venueID" : "whammy",
+      "videoFormats" : [
+        "digital projection"
+      ],
+      "works" : [
+        {
+          "director" : "Aidan Cronin",
+          "rawName" : "The Birds Tell Me All There Is To Know",
+          "runtimeMinutes" : 123,
+          "year" : "2026"
         }
       ]
     },
@@ -3086,6 +2664,18 @@
       ]
     },
     {
+      "rawTitle" : "High Anxiety\/Oh, God!",
+      "start" : "2027-01-12T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4539?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Julien Faraut",
       "feedRuntimeHint" : 95,
       "rawDescription" : "An immersive film essay on tennis legend John McEnroe at the height of his career as the world champion, documenting his strive for perfection, frustrations, and the hardest loss of his career at the 1984 Roland-Garros French Open.",
@@ -3121,6 +2711,40 @@
           "director" : "Ryūsuke Hamaguchi",
           "rawName" : "All of a Sudden",
           "runtimeMinutes" : 197,
+          "year" : "2026"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Teboho Edkins",
+      "feedRuntimeHint" : 38,
+      "rawDescription" : "### **ABOUT THE FILMS:**\n\n**“an open field,” 2026, Dir. Teboho Edkins, 38 Mins, Netflix, South Africa\/Germany\/France\/Ethiopia**\n\n*In Oromo, English and Amharic with English subtitles.*\n\nThrough collective grief and compassion, “an open field” follows director Teboho Edkins’ return to the Ethiopian field where his younger brother and 156 others were killed in a Boeing 737 MAX plane crash in 2019.\n\nFORMAT: DCP\n\n**“The Baddest Speechwriter of All,” 2026, Dir. Stephen Curry and Ben Proudfoot, 29 Mins, Netflix, USA**\n\nMartin Luther King Jr.’s lawyer and speechwriter, Dr. Clarence B. Jones, reveals the personal cost and surprising truths of making history, offering an insider’s view of the Civil Rights Movement.\n\nFORMAT: DCP\n\n**“One Last Order,” 2026, Dir. Lauren DeFilippo and Sam Soko, 21 Mins, USA, Netflix**\n\nAfter 37 years turning drive-thru orders into personal connections, Sighle Williams expects a quiet farewell from a Florida burger joint. But her town has other plans.\n\nFORMAT: DCP",
+      "rawTitle" : "Netflix Documentary Short Films Program",
+      "start" : "2027-01-13T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/netflix-documentary-short-films-program-01-12-2027\/",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "DCP",
+        "DCP",
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Teboho Edkins",
+          "rawName" : "“an open field,”",
+          "runtimeMinutes" : 38,
+          "year" : "2026"
+        },
+        {
+          "director" : "Stephen Curry and Ben Proudfoot",
+          "rawName" : "“The Baddest Speechwriter of All,”",
+          "runtimeMinutes" : 29,
+          "year" : "2026"
+        },
+        {
+          "director" : "Lauren DeFilippo and Sam Soko",
+          "rawName" : "“One Last Order,”",
+          "runtimeMinutes" : 21,
           "year" : "2026"
         }
       ]
@@ -3274,6 +2898,20 @@
       ]
     },
     {
+      "rawTitle" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person",
+      "start" : "2027-01-15T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/an-evening-with-a-wizard-animation-visionary-mike-jittlov-in-person-01a19e34-2b72-b7bd-0d6a-4e615d6acc86",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Tsai Ming-liang",
       "feedRuntimeHint" : 106,
       "rawDescription" : "Visually arresting and storywise compelling, Tsai Ming-liang&#8217;s debut is cool, tough, real and beautiful all at once. Important cinema people, let&#8217;s get it.",
@@ -3314,17 +2952,15 @@
       ]
     },
     {
-      "rawTitle" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person",
-      "start" : "2027-01-15T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/an-evening-with-a-wizard-animation-visionary-mike-jittlov-in-person-01a19e34-2b72-b7bd-0d6a-4e615d6acc86",
-      "venueID" : "academy",
+      "rawTitle" : "Death Dimension\/Samurai Cop",
+      "start" : "2027-01-15T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4543?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
 
       ],
       "works" : [
-        {
-          "rawName" : "An Evening with a Wizard: Animation Visionary Mike Jittlov in Person"
-        }
+
       ]
     },
     {
@@ -3452,6 +3088,18 @@
       ]
     },
     {
+      "rawTitle" : "Shock Treatment",
+      "start" : "2027-01-16T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4559?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Abel Ferrara",
       "feedRuntimeHint" : 81,
       "rawDescription" : "After being attacked and raped twice in one day, a timid, mute seamstress becomes a violent agent of revenge for wronged women.",
@@ -3559,26 +3207,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Wes Anderson",
-      "feedRuntimeHint" : 101,
-      "rawDescription" : "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
-      "rawTitle" : "Isle of Dogs",
-      "start" : "2027-01-16T21:00:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1515680",
-      "venueID" : "braindead",
-      "videoFormats" : [
-        "DCP"
-      ],
-      "works" : [
-        {
-          "director" : "Wes Anderson",
-          "rawName" : "Isle of Dogs",
-          "runtimeMinutes" : 101,
-          "year" : "2018"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Philippe de Broca",
       "feedRuntimeHint" : 116,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n*In French, English and Portuguese, with English subtitles.*\n\nA blow dart-wielding thug snatches a rare statuette from the Musée de l’Homme; anthropologist Jean Servais is kidnapped in broad Parisian daylight; serviceman Jean-Paul Belmondo begins his 8-day leave by changing to civvies in a Métro entrance and witnesses fiancée Françoise Dorléac getting kidnapped herself – and then the chase begins.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Cohen Film Collection\n\nCOUNTYR: France\/Italy",
@@ -3615,6 +3243,26 @@
           "rawName" : "Cats Don’t Dance on 35mm",
           "runtimeMinutes" : 75,
           "year" : "1997"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Wes Anderson",
+      "feedRuntimeHint" : 101,
+      "rawDescription" : "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
+      "rawTitle" : "Isle of Dogs",
+      "start" : "2027-01-16T21:00:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1515680",
+      "venueID" : "braindead",
+      "videoFormats" : [
+        "DCP"
+      ],
+      "works" : [
+        {
+          "director" : "Wes Anderson",
+          "rawName" : "Isle of Dogs",
+          "runtimeMinutes" : 101,
+          "year" : "2018"
         }
       ]
     },
@@ -3732,6 +3380,19 @@
       ]
     },
     {
+      "rawDescription" : "A rare theatrical screening of Neil Jordan and Angela Carter’s subversive and sumptuous dark fairy-tale—a werewolf film like no other!",
+      "rawTitle" : "Neil Jordan’s THE COMPANY OF WOLVES (1984)",
+      "start" : "2027-01-17T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.eventbrite.com\/e\/neil-jordans-the-company-of-wolves-1984-tickets-2008048204234",
+      "venueID" : "prs",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Woody Allen",
       "feedRuntimeHint" : 107,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nHannah is almost the perfect TV housewife, giving up a promising acting career to raise a family. Even after she begins to suspect her husband of philandering with one of her sisters, she continues to be the perfect wife and mother. When her hypochondriac ex-husband\/ TV producer shows up, things really begin to happen.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Park Circus\n\nCOUNTRY: USA",
@@ -3791,7 +3452,7 @@
       ]
     },
     {
-      "rawDescription" : "A queer found-footage show for lovers, dreamers, stoners, seekers, mingling singles, convivial couples and all allies under the sun. Join Museum of Home Video creator Bret Berg for a night’s worth of super-cute LGBT video treats to make you smile. It’s a party of trashy TV, vintage music clips and our favorite modern content creators.\n\nYou’ll see Thai pop idols shooting bullseyes, the masc folk pop of Joan Armatrading, the gayest parts of SNL UK, the Ricki Lake Show’s exalting of ‘90s lesbians and wild highlights from the Y2K-era documentary COLLEGE BOYS LIVE (think Christopher Guest meets “that blue site”.)\n\nOur evening’s guest: comedian \/ author Eliot Glazer, whose hilarious and unmissable new memoir “The Terrible, Horrible, No Good, Very Bad Gay” has deep emotional resonance with us. Eliot brings us an armful of his pop culture video obsessions!\n\n**SATURDAY, 1\/16 · 7:30 DOORS · 8:00 SCREENING**\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
+      "rawDescription" : "## This screening has SOLD OUT via pre-sale. We will accommodate a stand-by line once doors open at 7:30p to pull from in the event of no-shows, of which there are typically a few.\n\nA queer found-footage show for lovers, dreamers, stoners, seekers, mingling singles, convivial couples and all allies under the sun. Join Museum of Home Video creator Bret Berg for a night’s worth of super-cute LGBT video treats to make you smile. It’s a party of trashy TV, vintage music clips and our favorite modern content creators.\n\nYou’ll see Thai pop idols shooting bullseyes, the masc folk pop of Joan Armatrading, the gayest parts of SNL UK, the Ricki Lake Show’s exalting of ‘90s lesbians and wild highlights from the Y2K-era documentary COLLEGE BOYS LIVE (think Christopher Guest meets “that blue site”.)\n\nOur evening’s guest: comedian \/ author Eliot Glazer, whose hilarious and unmissable new memoir “The Terrible, Horrible, No Good, Very Bad Gay” has deep emotional resonance with us. Eliot brings us an armful of his pop culture video obsessions!\n\n**SATURDAY, 1\/16 · 7:30 DOORS · 8:00 SCREENING**\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
       "rawTitle" : "GAY TAPES, pres. by Museum of Home Video",
       "start" : "2027-01-17T04:00:00.000Z",
       "ticketURL" : "https:\/\/www.whammyanalog.com\/events\/gay-tapes-pres-by-museum-of-home-video",
@@ -3803,6 +3464,18 @@
         {
           "rawName" : "Gay Tapes"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Pulp Fiction (16mm)",
+      "start" : "2027-01-17T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4529?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4105,26 +3778,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Jack Bond",
-      "feedRuntimeHint" : 155,
-      "rawDescription" : "### PET SHOP BOYS DOUBLE FEATURE\n\n**IT COULDN&#8217;T HAPPEN HERE**\n\n*1988  |  87 mins  |  35mm*\n**BATTLESHIP POTEMKIN**\n\n*1925  |  68 mins  |  DCP*\n\nFans of the incredible Pet Shop Boys and surreal dreamlike filmmaking rejoice: the Boys&#8217; rarely-screened and impossibly cool lone feature narrative film *It Couldn&#8217;t Happen Here* (directed by Jack Bond and named for their epic collaboration with Ennio Morricone and Angelo Badalamenti) is screening on 35mm!\n\nYour ticket also includes admission to Sergei Eisenstein&#8217;s revolutionary classic *Battleship Potemkin*—in its stunning new restoration with an original score by the Pet Shop Boys!\n\nStarring Neil Tennant and Chris Lowe as multiple ethereal characters (including themselves) on a psychedelic, sunny seaside road trip through memory, reverie, and elegy- be sure to dance in your seat to unforgettable images of men on fire, bikers, a blind priest, a fighter pilot, a ventriloquist, nuns aplenty, a serial killer, skinheads, and so much more. It&#8217;s both a comedic lark and an aching evocation of the impending AIDS crisis, which the titular track was written to describe.\n\nOriginally commissioned in 2004, the Boys&#8217; Potemkin score comes to American theaters for the first time in a remastered presentation, about which the *Times* said, &#8220;The cleaned-up print and thumping score give Eisenstein an urgency and an emotional wallop that he hasn’t had in, well, 100 years.&#8221;\n\nIt&#8217;s a rare Opportunities to spend (not) Lots of Money. Many are saying It&#8217;s A Sin to miss it. There won&#8217;t be One More Chance to see and hear all of this Hit Music! You may ask What Have I Done to Deserve This (featuring Dusty Springfield)? Nothing! Hollywood Entertainment simply Heart(s) you. These films are not available to Rent so won&#8217;t you leave Suburbia to see it on beautiful Fairfax with your fellow West (Hollywood-adjacent) End Girls?\n\nThank you to Ned Hinkle, Alex Kittle, and the Brattle Theatre.",
-      "rawTitle" : "It Couldn’t Happen Here + Battleship Potemkin",
-      "start" : "2027-01-19T03:30:00.000Z",
-      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1500210",
-      "venueID" : "braindead",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Jack Bond",
-          "rawName" : "It Couldn’t Happen Here + Battleship Potemkin",
-          "runtimeMinutes" : 155,
-          "year" : "1988"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Seth Holt",
       "feedRuntimeHint" : 93,
       "rawTitle" : "The Nanny",
@@ -4164,6 +3817,26 @@
       ]
     },
     {
+      "feedDirectorHint" : "Jack Bond",
+      "feedRuntimeHint" : 155,
+      "rawDescription" : "### PET SHOP BOYS DOUBLE FEATURE\n\n**IT COULDN&#8217;T HAPPEN HERE**\n\n*1988  |  87 mins  |  35mm*\n**BATTLESHIP POTEMKIN**\n\n*1925  |  68 mins  |  DCP*\n\nFans of the incredible Pet Shop Boys and surreal dreamlike filmmaking rejoice: the Boys&#8217; rarely-screened and impossibly cool lone feature narrative film *It Couldn&#8217;t Happen Here* (directed by Jack Bond and named for their epic collaboration with Ennio Morricone and Angelo Badalamenti) is screening on 35mm!\n\nYour ticket also includes admission to Sergei Eisenstein&#8217;s revolutionary classic *Battleship Potemkin*—in its stunning new restoration with an original score by the Pet Shop Boys!\n\nStarring Neil Tennant and Chris Lowe as multiple ethereal characters (including themselves) on a psychedelic, sunny seaside road trip through memory, reverie, and elegy- be sure to dance in your seat to unforgettable images of men on fire, bikers, a blind priest, a fighter pilot, a ventriloquist, nuns aplenty, a serial killer, skinheads, and so much more. It&#8217;s both a comedic lark and an aching evocation of the impending AIDS crisis, which the titular track was written to describe.\n\nOriginally commissioned in 2004, the Boys&#8217; Potemkin score comes to American theaters for the first time in a remastered presentation, about which the *Times* said, &#8220;The cleaned-up print and thumping score give Eisenstein an urgency and an emotional wallop that he hasn’t had in, well, 100 years.&#8221;\n\nIt&#8217;s a rare Opportunities to spend (not) Lots of Money. Many are saying It&#8217;s A Sin to miss it. There won&#8217;t be One More Chance to see and hear all of this Hit Music! You may ask What Have I Done to Deserve This (featuring Dusty Springfield)? Nothing! Hollywood Entertainment simply Heart(s) you. These films are not available to Rent so won&#8217;t you leave Suburbia to see it on beautiful Fairfax with your fellow West (Hollywood-adjacent) End Girls?\n\nThank you to Ned Hinkle, Alex Kittle, and the Brattle Theatre.",
+      "rawTitle" : "It Couldn’t Happen Here + Battleship Potemkin",
+      "start" : "2027-01-19T03:30:00.000Z",
+      "ticketURL" : "https:\/\/studios.wearebraindead.com\/purchase\/1500210",
+      "venueID" : "braindead",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Jack Bond",
+          "rawName" : "It Couldn’t Happen Here + Battleship Potemkin",
+          "runtimeMinutes" : 155,
+          "year" : "1988"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "David F. Sandberg",
       "feedRuntimeHint" : 81,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nWhen Rebecca left home, she thought she left her childhood fears behind. Growing up, she was never really sure of what was and wasn’t real when the lights went out…and now her little brother, Martin, is experiencing the same unexplained and terrifying events that had once tested her sanity and threatened her safety. A frightening entity with a mysterious attachment to their mother, Sophie, has reemerged. But this time, as Rebecca gets closer to unlocking the truth, there is no denying that all their lives are in danger…once the lights go out.\n\nFORMAT: DCP\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -4181,6 +3854,18 @@
           "runtimeMinutes" : 81,
           "year" : "2016"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Rollercoaster\/Damnation Alley",
+      "start" : "2027-01-19T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4545?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4241,6 +3926,18 @@
           "runtimeMinutes" : 113,
           "year" : "1974"
         }
+      ]
+    },
+    {
+      "rawTitle" : "The Ladykillers\/Whisky Galore!",
+      "start" : "2027-01-20T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4547?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4343,7 +4040,7 @@
     },
     {
       "rawDescription" : "Hey Hey, They’re The Monkees…on TV! Hollywood Entertainment invites you to a special screening and conversation to celebrate the release of Grammy-nominated writer Andrew Sandoval’s new book *The Monkees On TV*!\n\nJoin us for a fun-filled evening of rare and unreleased clips, not-on-streaming episodes, and insights from the world’s most-renowned Monkees expert. Andrew Sandoval will sign books following the event.\n\n**WEDNESDAY, 1\/20 · 7:30 DOORS · 8:00 SCREENING**\n\n## $12 general admission.\n\n***Basic*** *&* ***Microcinephile*** members, please log-in to your account at checkout for your discounts to apply*.* Don't have a membership? Get one *[here](https:\/\/shop.whammyanalog.com\/pages\/get-a-membership)*.\n\n\"Andrew Sandoval manages the Monkees, but that’s just one of many roles he occupies in the group’s vast universe. He’s also the guy who oversees their album reissues, spearheads their new albums, produces their tours, and picks out the songs they play every night out on the road. If that’s not enough, he’s also the world’s foremost Monkee historian and author of the 2005 book *The Monkees: The Day-by-Day Story of the 60s TV Pop Sensation*.\"- *Rolling Stone*\n\nAndrew Sandoval is an author, Grammy-nominated record producer, and radio host\/DJ. Best known as a compiler, producer, and engineer of historical albums containing popular music from the rock era. He has published two books – *The Monkees: The Day-by-Day Storyof the ’60s TV Pop Sensation* and *The Bee Gees Day-By-Day Story: 1945-1972*. His writing has appeared on numerous albums and boxed-set liner notes, as well as stand-alone articles in *The Hollywood Reporter* and the UK’s *Record Collector* and *Shindig!* For the past 15 years, Sandoval has hosted Come To The Sunshine, a weekly specialty show broadcast by WFMU’s Rock’N Soul Radio. At the this year's Grammy Awards, he received a nomination for Best Album Notes on the 2025 super deluxe edition of the Monkees' *Pieces, Aquarius, Capricorn & Jones Ltd*.\n\nSince 2011, Andrew has produced several concert tours for The Monkees, Michael Nesmith & The First National Band, and Micky Dolenz. Sandoval also served as editor and publisher of Micky Dolenz's 2023 book *I’m Told I Had A Good Time: The Micky Dolenz Archives, Vol. 1* and Joe Russo's The Monkees - Smoke-Filled Dreams: The Unseen Archive of Joe Russo (2024)\n\nAs a reissue producer, Sandoval has worked with such artists as The Kinks, Van Morrison, The Everly Brothers, The Zombies, The Monkees, The Beach Boys, Bee Gees, The Band, Elvis Costello, Big Star, Chris Bell, Jan & Dean, The Cyrkle, The Left Banke, Love, Pretty Things, Elton John, Wayne Fontana & The Mindbenders, P.F. Sloan, Manfred Mann, Gene Clark, The Grass Roots, The Hollies, Blues Magoos, The Beau Brummels, The Turtles, Tommy James & The Shondells, Harry Nilsson, The Easybeats, Gary Lewis & The Playboys, Herman’s Hermits, Dion, and Them.\n\n*****Whammy!*** *is located at* **1***2***00 N Alvarado St***, near the intersection of Sunset & Alvarado and in between Tierra Mia Coffee and Manly & Sons Barbershop. Street parking only, please* ***do not park*** ***in the library parking lot****, as your vehicle will get locked in when the library closes. The corner of Sunset & Alvarado is served by 3 major bus lines*, the** 2, the ***4****, and the* ***93.***",
-      "rawTitle" : "The Monkees on TV! pres. by Hollywood Entertainment",
+      "rawTitle" : "The Monkees on TV! with Andrew Sandoval in person, pres. by Hollywood Entertainment",
       "start" : "2027-01-21T04:00:00.000Z",
       "ticketURL" : "https:\/\/www.whammyanalog.com\/events\/the-monkees-on-tv-pres-by-hollywood-entertainment",
       "venueID" : "whammy",
@@ -4352,7 +4049,7 @@
       ],
       "works" : [
         {
-          "rawName" : "The Monkees on TV"
+          "rawName" : "The Monkees on TV! with Andrew Sandoval in person"
         }
       ]
     },
@@ -4426,6 +4123,18 @@
           "runtimeMinutes" : 90,
           "year" : "1966"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Long Wekend\/Razorback",
+      "start" : "2027-01-22T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4549?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4508,25 +4217,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Roy Ward Baker",
-      "feedRuntimeHint" : 97,
-      "rawTitle" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
-      "start" : "2027-01-23T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/quatermass-and-the-pit-five-million-years-to-earth-01a19e1e-0c91-26be-5a26-99eda946eae7",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Roy Ward Baker",
-          "rawName" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
-          "runtimeMinutes" : 97,
-          "year" : "1967"
-        }
-      ]
-    },
-    {
       "feedRuntimeHint" : 75,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006017647785?aff=oddtdtcreator)**\n\nProduced in New York by National Telefilm Associates, the short-lived syndicated series *One Night Stand* (1959) offered home viewers a virtual front-row seat for nightclub-style entertainment starring the top talent of the day. Featuring guests ranging from comedian Lenny Bruce to jazz maestro Lionel Hampton, the program embraced the small-screen limitations of television, presenting gifted artists framed tightly in a smoky, intimate setting. In a 1959 review, the *Chicago Defender* aptly described the program’s claustrophobic-cool, beatnik-like mise-en-scène as “a basement club, the kind where you knock twice, where jazz sifts through the railings and comes up to the street.”\n\nThe Archive presents two complete episodes of *One Night Stand*, mostly unseen since their original broadcast, showcasing the immeasurable charisma and talents of icons Della Reese and Diahann Carroll, alongside the innovative sounds of the Modern Jazz Quartet. Preserved by the Archive from 2 inch videotapes, these two rare programs document the emerging stardom of Reese and Carroll and the evolution of a still-young television medium transmitting vibrant music and culture to the masses.\n\n*Programmed and notes written by John H. Mitchell Television Curator Mark Quigley.* \n\n*Made possible by the John H. Mitchell Television Programming Endowment.*\n\n*Preserved from an original 2 in. videotape*\n\nDiscovered singing in church at age 13 by legend Mahalia Jackson, Della Reese memorably reunites here with the Meditation Singers gospel group, which she had joined as a young adult. Alongside the crack backing of the Emmett Berry Five, future superstar Reese conquers pop standards and the blues, including an electric performance of “St. James Infirmary.” As a bonus, Reese’s curated genre selections are incisively punctuated by historical context from noted historian and *Village Voice* columnist Nat Hentoff. \n\nSyndicated. Production: NTA. Executive Producer: Louis Melamed. Director: Don Horan. With: Nat Hentoff, Della Reese, the Meditation Singers, the Emmett Berry Five. \n\n*Preserved by the UCLA Film & Television Archive. Engineering services by Research Video. *\n\n*Preserved from an original 2 in. videotape*\n\n*Variety* hailed future superstar and Tony Award winner Diahann Carroll’s performance in this broadcast, declaring the artist “a stunningly talented vocalite endowed with style and sensitivity.” Highlights include Carroll’s interpretations of tunes associated with Judy Garland (“The Trolley Song,” “Over the Rainbow”) and selections from *Porgy and Bess*. Also notable is a segment featuring the pioneering Modern Jazz Quartet accompanying acclaimed modern dancers Walter Nicks and Frances Taylor. The expert backing of the Nat Jones Trio further amplifies the program (Jones would later play the famous saxophone solo on the iconic recording “I Got You (I Feel Good)” by James Brown).\n\nSyndicated. Production: NTA. Executive Producer: Louis Melamed. Director: Don Luftig. With: Roger Price, Diahann Carroll, Modern Jazz Quartet, Walter Nicks, Frances Taylor, The Nat Jones Trio. \n\n*Preserved by the UCLA Film & Television Archive. Engineering services by CBS Media Exchange. *",
       "rawTitle" : "One Night Stand: Della Reese, Diahann Carroll and the Modern Jazz Quartet",
@@ -4548,6 +4238,37 @@
           "runtimeMinutes" : 77,
           "year" : "1959"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Roy Ward Baker",
+      "feedRuntimeHint" : 97,
+      "rawTitle" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
+      "start" : "2027-01-23T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/quatermass-and-the-pit-five-million-years-to-earth-01a19e1e-0c91-26be-5a26-99eda946eae7",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Roy Ward Baker",
+          "rawName" : "Quatermass and the Pit (Five Million Years to Earth) in 35mm",
+          "runtimeMinutes" : 97,
+          "year" : "1967"
+        }
+      ]
+    },
+    {
+      "rawTitle" : "Top Hat",
+      "start" : "2027-01-23T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4551?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -4817,6 +4538,25 @@
       ]
     },
     {
+      "feedDirectorHint" : "Eli Roth",
+      "feedRuntimeHint" : 93,
+      "rawTitle" : "Cabin Fever with Eli Roth",
+      "start" : "2027-01-24T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/cabin-fever-with-eli-roth-01a19e25-cc7e-84b3-63bc-4276bc8a6a52",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Eli Roth",
+          "rawName" : "Cabin Fever with Eli Roth",
+          "runtimeMinutes" : 93,
+          "year" : "2003"
+        }
+      ]
+    },
+    {
       "feedRuntimeHint" : 112,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014474293?aff=oddtdtcreator)**\n\nFilm and theater star Federico Luppi had been blacklisted for five years by the Argentine government until writer-director Adolfo Aristarain cast him in this politically charged thriller about a one-time union activist who hides his past to get a demolition job for a government-backed mining company. Quickly fed up with toeing the corporate line, he joins another worker in a plot to exploit its horrific safety record for a big cash payout, putting him in the crosshairs of the country’s most corrupt and powerful oligarch. \n\nDirector: Adolfo Aristarain. Screenwriter: Adolfo Aristarain. With: Federico Luppi, Julio De Grazia, Ulises Dumont. \n\n*Print from the UCLA Film & Television Archive.*",
       "rawTitle" : "Time for Revenge",
@@ -4835,22 +4575,15 @@
       ]
     },
     {
-      "feedDirectorHint" : "Eli Roth",
-      "feedRuntimeHint" : 93,
-      "rawTitle" : "Cabin Fever with Eli Roth",
-      "start" : "2027-01-24T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/cabin-fever-with-eli-roth-01a19e25-cc7e-84b3-63bc-4276bc8a6a52",
-      "venueID" : "academy",
+      "rawTitle" : "Pulp Fiction (16mm)",
+      "start" : "2027-01-24T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4530?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
 
       ],
       "works" : [
-        {
-          "director" : "Eli Roth",
-          "rawName" : "Cabin Fever with Eli Roth",
-          "runtimeMinutes" : 93,
-          "year" : "2003"
-        }
+
       ]
     },
     {
@@ -4962,26 +4695,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "John Stevenson & Mark Osborne",
-      "feedRuntimeHint" : 90,
-      "rawDescription" : "**Screenwriters**: Jonathan Aibel,  Glenn Berger,  Ethan Reiff,  Cyrus Voris\n\n**Producer**: Melissa Cobb\n\nChosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
-      "rawTitle" : "Kung Fu Panda",
-      "start" : "2027-01-24T21:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094340",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "John Stevenson & Mark Osborne",
-          "rawName" : "Kung Fu Panda",
-          "runtimeMinutes" : 90,
-          "year" : "2008"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Fritz Lang",
       "feedRuntimeHint" : 100,
       "rawDescription" : "### **ABOUT THE FILM:**\n\n“Ask mother” says the message scrawled in lipstick at a murder scene by an unknown serial killer who preys on women. It’s a sensational story—if it bleeds, it leads—and a news conglomerate offers a big promotion to the high-level company exec who solves the case.\n\nSo begins the wheeling, dealing and backstabbing of the competing media hotshots as they vie to unmask the so-called Lipstick Killer.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
@@ -4998,6 +4711,26 @@
           "rawName" : "Jim Branscome Presents WHILE THE CITY SLEEPS",
           "runtimeMinutes" : 100,
           "year" : "1956"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "John Stevenson & Mark Osborne",
+      "feedRuntimeHint" : 90,
+      "rawDescription" : "**Screenwriters**: Jonathan Aibel,  Glenn Berger,  Ethan Reiff,  Cyrus Voris\n\n**Producer**: Melissa Cobb\n\nChosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
+      "rawTitle" : "Kung Fu Panda",
+      "start" : "2027-01-24T21:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094340",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "John Stevenson & Mark Osborne",
+          "rawName" : "Kung Fu Panda",
+          "runtimeMinutes" : 90,
+          "year" : "2008"
         }
       ]
     },
@@ -5113,24 +4846,6 @@
       ]
     },
     {
-      "feedRuntimeHint" : 72,
-      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/archive-talks-record-of-a-tenement-gentleman-1947-tickets-2006013762163?aff=oddtdtcreator)**\n\n“In this highly original and richly illustrated work, Daisuke Miyao examines the work of master filmmaker Yasujiro Ozu from fresh perspectives.”—Tom Gunning, author of *The Attractions of the Moving Image: Essays on History, Theory, and the Avant-Garde*\n\nIn his latest book, *Ozu and the Ethics of Indeterminacy*, film scholar Daisuke Miyao reexamines the development of film studies as an academic discipline and formulates provocative paths for its future through insightful rereadings of key films by Japanese master filmmaker Yasujirō Ozu. In the post-WWII 20th century, European and American critics and scholars frequently mobilized Ozu’s work in the often contentious debates that surrounded the emergence of those theoretical frameworks that would form the foundations of the field: auteurism, structuralism, neoformalism. In his new analysis of Ozu films such as *Record of a Tenement Gentleman *(1947), *Floating Weeds* (1959) and the Noriko Trilogy (*Late Spring*, 1949; *Early Summer*, 1951; and *Tokyo Story*, 1953), Miyao describes the openness of Ozu’s style as an “ethics of indeterminacy” through an analysis, he argues, that offers a way beyond auteurism and culturalism toward a more interdisciplinary, “multi-directional dialogue on the study of cinema.” And, as one might expect from the author of *Cinema Is a Cat: A Cat Lover's Introduction to Film Studies*, on-screen felines play a significant role along the way.\n\n*Programmed and notes written by **Senior Public Programmer Paul Malcolm.*\n\nOn a small, ramshackle street in postwar Japan, a widow begrudgingly takes in a taciturn young boy seemingly abandoned by his family. Recurring shots of other young boys killing time around the city suggest a social problem film but co-writer and director Yasujirō Ozu eschews systemic analysis in favor of a slow accumulation of everyday details that well into a deeply affecting portrait of loss, care and personal transformation. \n\nDCP. Director: Yasujirō Ozu. Screenwriters: Tadao Ikeda, Yasujirō Ozu. With: Chōko Iida, Hōhi Aoki, Mitsuko Yoshikawa.",
-      "rawTitle" : "Record of a Tenement Gentleman",
-      "start" : "2027-01-25T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/record-of-a-tenement-gentleman-2027-01-24",
-      "venueID" : "hammer",
-      "videoFormats" : [
-        "Digital, B&W"
-      ],
-      "works" : [
-        {
-          "rawName" : "Record of a Tenement Gentleman",
-          "runtimeMinutes" : 72,
-          "year" : "1947"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Michael Apted",
       "feedRuntimeHint" : 125,
       "rawDescription" : "**Screenwriter**: Thomas Rickman from the autobiography by Loretta Lynn\n\n**Producers**: Bernard Schwartz,  Sean Daniel\n\nSaddle up for all the music, the melodrama, and the tortured romance of Michael Apted&#8217;s beloved biopic on Country Music Queen Loretta Lynn starring Sissy Spacek in her Oscar-winning role. Growing up in poverty near the Kentucky coal mines and married at the age of 13, Loretta Lynn (Sissy Spacek) breaks into the country music scene with the help of her husband played by Tommy Lee Jones, becoming a country music icon despite the toll stardom takes on her family and her marriage. With the bittersweet classic tunes of Loretta&#8217;s biggest hits and cameos from other country music royalty like Ernest Tubb, Roy Acuff, and Minnie Pearl appearing as themselves, this is honky-tonk heaven for classic Country Western lovers, or a great starting place if country&#8217;s never been your cup of tea &#8211; few can deny the magnetism of Sissy Spacek or the rousing power of Loretta Lynn&#8217;s music, especially played on our killer speakers!\n\n**Picks from the Video Store**\n\nSpend your weekend with Sissy Spacek and these stellar treasures!\n\n*3 Women, Badlands, Ginger in the Morning*",
@@ -5147,6 +4862,24 @@
           "rawName" : "Coal Miner’s Daughter",
           "runtimeMinutes" : 125,
           "year" : "1980"
+        }
+      ]
+    },
+    {
+      "feedRuntimeHint" : 72,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/archive-talks-record-of-a-tenement-gentleman-1947-tickets-2006013762163?aff=oddtdtcreator)**\n\n“In this highly original and richly illustrated work, Daisuke Miyao examines the work of master filmmaker Yasujiro Ozu from fresh perspectives.”—Tom Gunning, author of *The Attractions of the Moving Image: Essays on History, Theory, and the Avant-Garde*\n\nIn his latest book, *Ozu and the Ethics of Indeterminacy*, film scholar Daisuke Miyao reexamines the development of film studies as an academic discipline and formulates provocative paths for its future through insightful rereadings of key films by Japanese master filmmaker Yasujirō Ozu. In the post-WWII 20th century, European and American critics and scholars frequently mobilized Ozu’s work in the often contentious debates that surrounded the emergence of those theoretical frameworks that would form the foundations of the field: auteurism, structuralism, neoformalism. In his new analysis of Ozu films such as *Record of a Tenement Gentleman *(1947), *Floating Weeds* (1959) and the Noriko Trilogy (*Late Spring*, 1949; *Early Summer*, 1951; and *Tokyo Story*, 1953), Miyao describes the openness of Ozu’s style as an “ethics of indeterminacy” through an analysis, he argues, that offers a way beyond auteurism and culturalism toward a more interdisciplinary, “multi-directional dialogue on the study of cinema.” And, as one might expect from the author of *Cinema Is a Cat: A Cat Lover's Introduction to Film Studies*, on-screen felines play a significant role along the way.\n\n*Programmed and notes written by **Senior Public Programmer Paul Malcolm.*\n\nOn a small, ramshackle street in postwar Japan, a widow begrudgingly takes in a taciturn young boy seemingly abandoned by his family. Recurring shots of other young boys killing time around the city suggest a social problem film but co-writer and director Yasujirō Ozu eschews systemic analysis in favor of a slow accumulation of everyday details that well into a deeply affecting portrait of loss, care and personal transformation. \n\nDCP. Director: Yasujirō Ozu. Screenwriters: Tadao Ikeda, Yasujirō Ozu. With: Chōko Iida, Hōhi Aoki, Mitsuko Yoshikawa.",
+      "rawTitle" : "Record of a Tenement Gentleman",
+      "start" : "2027-01-25T03:00:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/record-of-a-tenement-gentleman-2027-01-24",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "Digital, B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Record of a Tenement Gentleman",
+          "runtimeMinutes" : 72,
+          "year" : "1947"
         }
       ]
     },
@@ -5259,6 +4992,18 @@
       ]
     },
     {
+      "rawTitle" : "Orca\/Day of the Animals",
+      "start" : "2027-01-26T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4552?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Sidney J. Furie",
       "feedRuntimeHint" : 109,
       "rawDescription" : "### **ABOUT THE FILM:**\n\nLondon’s top intelligence officials enlist dauntless agent Harry Palmer to solve the kidnapping and brainwashing of prominent scientists. Tensions mount as Palmer sidesteps and outwits double agents and rogue CIA agents to prevent the documentation of these “brain-drainings” from being sold to corrupt foreign powers.\n\nFORMAT: 35mm IB Technicolor\n\nDISTRIBUTOR: Universal\n\nCOUNTRY: UK",
@@ -5339,6 +5084,18 @@
       ]
     },
     {
+      "rawTitle" : "Winter Kills\/The Parallax View",
+      "start" : "2027-01-27T22:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4554?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Frank R. Strayer",
       "feedRuntimeHint" : 65,
       "rawTitle" : "The Vampire Bat",
@@ -5378,25 +5135,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Ridley Scott",
-      "feedRuntimeHint" : 128,
-      "rawTitle" : "Thelma & Louise in 4K",
-      "start" : "2027-01-28T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ridley Scott",
-          "rawName" : "Thelma & Louise in 4K",
-          "runtimeMinutes" : 128,
-          "year" : "1991"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Jim Fields & Michael Gramaglia",
       "feedRuntimeHint" : 110,
       "rawDescription" : "**Producers**: Jim Fields,  Michael Gramaglia,  George Seminara\n\nGet ready to rock with the brand new 4k restoration of this punk classic! In 1974, the New York City music scene was shocked into consciousness by the violently new and raw sound of a band of misfits from Queens called The Ramones. Playing in a seedy Bowery bar to a small group of fellow struggling musicians, the band struck a chord of disharmony that rocked the foundation of the mid-seventies music scene. This quartet of unlikely rock stars traveled across the country and around the world connecting with the disenfranchised everywhere, while sparking a movement that would resonate with two generations of outcasts across the globe. Although the band never reached the top of the Billboard charts, they managed to endure by maintaining a rigorous touring schedule for twenty-two years.",
@@ -5413,6 +5151,25 @@
           "rawName" : "End of the Century: The Story of the Ramones",
           "runtimeMinutes" : 110,
           "year" : "2003"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Ridley Scott",
+      "feedRuntimeHint" : 128,
+      "rawTitle" : "Thelma & Louise in 4K",
+      "start" : "2027-01-28T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/thelma-louise-01a1d20c-8d10-acf5-e809-aca63586c389",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Ridley Scott",
+          "rawName" : "Thelma & Louise in 4K",
+          "runtimeMinutes" : 128,
+          "year" : "1991"
         }
       ]
     },
@@ -5451,6 +5208,40 @@
       ]
     },
     {
+      "feedDirectorHint" : "Abbas Kiarostami",
+      "feedRuntimeHint" : 118,
+      "rawDescription" : "**Screenwriter**: Abbas Kiarostami\n\n**Producers**: Marin Karmitz,  Abbas Kiarostami\n\nOne of Abbas Kiarostami&#8217;s most cherished films, this painterly parable is a mesmerizing and contemplative pastoral masterpiece. A TV crew from Tehran arrives in a remote Kurdish village to film an unusual funeral ceremony but are stymied when the old woman they expect to die clings to life. A fablelike story about professional and personal frustration, this droll drama is the most tantalizingly opaque and allusive of Kiarostami’s films, containing numerous references to poetry and several key figures (including the old woman) who are never seen.",
+      "rawTitle" : "The Wind Will Carry Us",
+      "start" : "2027-01-29T03:30:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094839",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Abbas Kiarostami",
+          "rawName" : "The Wind Will Carry Us",
+          "runtimeMinutes" : 118,
+          "year" : "1999"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-01-29T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4464?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Oscar Hudson",
       "feedRuntimeHint" : 108,
       "rawDescription" : "A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into a state of profound disorientation after forgetting which side of the border is which. As they grapple with their identities, loyalties, and the absurdity of their situation, their isolation slowly gives way to an unfathomable nightmare that will blur the line between friend and foe.",
@@ -5468,20 +5259,6 @@
           "runtimeMinutes" : 108,
           "year" : "2026"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-01-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4464?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -5504,23 +5281,15 @@
       ]
     },
     {
-      "feedDirectorHint" : "Abbas Kiarostami",
-      "feedRuntimeHint" : 118,
-      "rawDescription" : "**Screenwriter**: Abbas Kiarostami\n\n**Producers**: Marin Karmitz,  Abbas Kiarostami\n\nOne of Abbas Kiarostami&#8217;s most cherished films, this painterly parable is a mesmerizing and contemplative pastoral masterpiece. A TV crew from Tehran arrives in a remote Kurdish village to film an unusual funeral ceremony but are stymied when the old woman they expect to die clings to life. A fablelike story about professional and personal frustration, this droll drama is the most tantalizingly opaque and allusive of Kiarostami’s films, containing numerous references to poetry and several key figures (including the old woman) who are never seen.",
-      "rawTitle" : "The Wind Will Carry Us",
-      "start" : "2027-01-29T03:30:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094839",
-      "venueID" : "vidiots",
+      "rawTitle" : "Valerie and Her Week of Wonders\/The Ninth Heart",
+      "start" : "2027-01-29T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4556?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "Digital"
+
       ],
       "works" : [
-        {
-          "director" : "Abbas Kiarostami",
-          "rawName" : "The Wind Will Carry Us",
-          "runtimeMinutes" : 118,
-          "year" : "1999"
-        }
+
       ]
     },
     {
@@ -5597,6 +5366,24 @@
       ]
     },
     {
+      "feedRuntimeHint" : 112,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014643800?aff=oddtdtcreator)**\n\nCelebrated Argentine screenwriter and playwright Aída Bortnik began work on the script that would become *The Official Story* in 1983 before the military regime was forced from power and she recalled in interviews at the time that she wrote while armed men outside surveilled her home. The devastating portrait of an upper-class woman (Norma Aleandro) forced to confront her complicity in the regime’s disappearance of thousands of people — including children, separated from their parents — in the Dirty War, *The Official Story* became the first Argentinian film to win an Oscar. \n\nDirector: Luis Puenzo. Screenwriters: Aída Bortnik, Luis Puenzo. With: Norma Aleandro, Héctor Alterio, Hugo Arana. \n\n*Print from the UCLA Film & Television Archive.*",
+      "rawTitle" : "The Official Story",
+      "start" : "2027-01-30T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/official-story-2027-01-29",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "35mm, Color"
+      ],
+      "works" : [
+        {
+          "rawName" : "The Official Story",
+          "runtimeMinutes" : 112,
+          "year" : "1985"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Roy Ward Baker",
       "feedRuntimeHint" : 89,
       "rawTitle" : "The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)",
@@ -5630,21 +5417,15 @@
       ]
     },
     {
-      "feedRuntimeHint" : 112,
-      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014643800?aff=oddtdtcreator)**\n\nCelebrated Argentine screenwriter and playwright Aída Bortnik began work on the script that would become *The Official Story* in 1983 before the military regime was forced from power and she recalled in interviews at the time that she wrote while armed men outside surveilled her home. The devastating portrait of an upper-class woman (Norma Aleandro) forced to confront her complicity in the regime’s disappearance of thousands of people — including children, separated from their parents — in the Dirty War, *The Official Story* became the first Argentinian film to win an Oscar. \n\nDirector: Luis Puenzo. Screenwriters: Aída Bortnik, Luis Puenzo. With: Norma Aleandro, Héctor Alterio, Hugo Arana. \n\n*Print from the UCLA Film & Television Archive.*",
-      "rawTitle" : "The Official Story",
-      "start" : "2027-01-30T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/official-story-2027-01-29",
-      "venueID" : "hammer",
+      "rawTitle" : "On the Town",
+      "start" : "2027-01-30T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4558?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "35mm, Color"
+
       ],
       "works" : [
-        {
-          "rawName" : "The Official Story",
-          "runtimeMinutes" : 112,
-          "year" : "1985"
-        }
+
       ]
     },
     {
@@ -5735,26 +5516,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Clyde Geronimi & Hamilton Luske",
-      "feedRuntimeHint" : 79,
-      "rawDescription" : "**Screenwriter**: Bill Peet from the book by Dodie Smith\n\n**Producer**: Walt Disney\n\nWhat&#8217;s better than one puppy? Over one hundred puppies of course! And who would ever want to hurt dozens of puppies? An evil fashionista named Cruella De Vil that&#8217;s who. But the four-legged parents of these adorable spotted babies aren&#8217;t going to let the villainess or her criminal henchmen make off with their precious furballs. Bring your own adorable litter of little ones and relish this furry fable all over again!\n\n**Picks from the Video Store**\n\nNeed more furry films for your family? Try out these lovable critters!\n\n*Hammy the Hamster, Beethoven, Fox and the Hound*\n\n**Accessibility Options**: Open Captions, Amplified Audio, please see the box office for devices.",
-      "rawTitle" : "One Hundred and One Dalmatians",
-      "start" : "2027-01-30T21:00:00.000Z",
-      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094826",
-      "venueID" : "vidiots",
-      "videoFormats" : [
-        "Digital"
-      ],
-      "works" : [
-        {
-          "director" : "Clyde Geronimi & Hamilton Luske",
-          "rawName" : "One Hundred and One Dalmatians",
-          "runtimeMinutes" : 79,
-          "year" : "1961"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Travis Knight",
       "feedRuntimeHint" : 102,
       "rawDescription" : "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers.",
@@ -5771,6 +5532,26 @@
           "rawName" : "Kubo and the Two Strings",
           "runtimeMinutes" : 102,
           "year" : "2016"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Clyde Geronimi & Hamilton Luske",
+      "feedRuntimeHint" : 79,
+      "rawDescription" : "**Screenwriter**: Bill Peet from the book by Dodie Smith\n\n**Producer**: Walt Disney\n\nWhat&#8217;s better than one puppy? Over one hundred puppies of course! And who would ever want to hurt dozens of puppies? An evil fashionista named Cruella De Vil that&#8217;s who. But the four-legged parents of these adorable spotted babies aren&#8217;t going to let the villainess or her criminal henchmen make off with their precious furballs. Bring your own adorable litter of little ones and relish this furry fable all over again!\n\n**Picks from the Video Store**\n\nNeed more furry films for your family? Try out these lovable critters!\n\n*Hammy the Hamster, Beethoven, Fox and the Hound*\n\n**Accessibility Options**: Open Captions, Amplified Audio, please see the box office for devices.",
+      "rawTitle" : "One Hundred and One Dalmatians",
+      "start" : "2027-01-30T21:00:00.000Z",
+      "ticketURL" : "https:\/\/vidiotsfoundation.org\/purchase\/5094826",
+      "venueID" : "vidiots",
+      "videoFormats" : [
+        "Digital"
+      ],
+      "works" : [
+        {
+          "director" : "Clyde Geronimi & Hamilton Luske",
+          "rawName" : "One Hundred and One Dalmatians",
+          "runtimeMinutes" : 79,
+          "year" : "1961"
         }
       ]
     },
@@ -5829,26 +5610,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Russell Mulcahy",
-      "feedRuntimeHint" : 102,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nAn attorney (Denzel Washington) is terrorized by the criminal (John Lithgow) he put away years ago when he was a cop.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "RICOCHET",
-      "start" : "2027-01-31T00:00:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/ricochet-01-30-2027",
-      "venueID" : "losfeliz",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Russell Mulcahy",
-          "rawName" : "RICOCHET",
-          "runtimeMinutes" : 102,
-          "year" : "1991"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Ishirō Honda",
       "feedRuntimeHint" : 101,
       "rawDescription" : "**Screenwriters**: Takehiko Fukunaga,  Yoshie Hotta,  Shin&#8217;ichirô Nakamura,  Shin&#8217;ichi Sekizawa\n\n**Producer**: Tomoyuki Tanaka\n\nShipwreck survivors found on the presumably uninhabited Infant Island leads to a scientific expedition that discovers a surviving native population along with the Shobijin, tiny twin fairy priestesses of the island&#8217;s mythical deity called Mothra. After the fairies are kidnapped by an exploitative businessman named Clark Nelson, Mothra sets out to rescue them.",
@@ -5865,6 +5626,26 @@
           "rawName" : "Mothra",
           "runtimeMinutes" : 101,
           "year" : "1961"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Russell Mulcahy",
+      "feedRuntimeHint" : 102,
+      "rawDescription" : "### **ABOUT THE FILM:**\n\nAn attorney (Denzel Washington) is terrorized by the criminal (John Lithgow) he put away years ago when he was a cop.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
+      "rawTitle" : "RICOCHET",
+      "start" : "2027-01-31T00:00:00.000Z",
+      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/ricochet-01-30-2027",
+      "venueID" : "losfeliz",
+      "videoFormats" : [
+        "35mm"
+      ],
+      "works" : [
+        {
+          "director" : "Russell Mulcahy",
+          "rawName" : "RICOCHET",
+          "runtimeMinutes" : 102,
+          "year" : "1991"
         }
       ]
     },
@@ -5889,20 +5670,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-01-31T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4477?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Spike Jonze",
       "feedRuntimeHint" : 115,
       "rawDescription" : "**Screenwriter**: Charlie Kaufman with passages from the novel *The Orchid Thief* Susan Orlean\n\n**Producers**: Edward Saxon,  Vincent Landay,  Jonathan Demme\n\nGet twice the Nicolas Cage and twice the brain twisting meta-madness of Spike Jonze and Charlie Kaufman with this inimitable interpretation of the creative process. Charlie Kaufman is a confused L.A. screenwriter overwhelmed by feelings of inadequacy, sexual frustration, self-loathing, and by the screenwriting ambitions of his freeloading twin brother Donald. While struggling to adapt &#8220;The Orchid Thief,&#8221; by Susan Orlean, Kaufman&#8217;s life spins from pathetic to bizarre. The lives of Kaufman and Orlean&#8217;s book become strangely intertwined as each one&#8217;s search for passion collides with the other&#8217;s.",
@@ -5920,6 +5687,20 @@
           "runtimeMinutes" : 115,
           "year" : "2002"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-01-31T03:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4477?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -5983,6 +5764,18 @@
           "runtimeMinutes" : 138,
           "year" : "2001"
         }
+      ]
+    },
+    {
+      "rawTitle" : "Pulp Fiction (16mm)",
+      "start" : "2027-01-31T04:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4531?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -6186,21 +5979,17 @@
       ]
     },
     {
-      "feedRuntimeHint" : 125,
-      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014708995?aff=oddtdtcreator)**\n\nA producer on *The Official Story*, Marcelo Piñeyro made his directorial debut in 1993 with a script by Aída Bortnik. His third feature, *Burnt Money*, co-written with Marcelo Figueras, exemplifies the independent turn that marked the New Argentine Cinema with its embrace of characters at the edges of Argentinian society. Set in 1965 and based on a true story, this queer crime thriller plunges headlong into *amour fou *with “The Twins” (Leonardo Sbaraglia, Eduardo Noriega), a pair of criminal lovers on the run after an armored car robbery. \n\nDirector: Marcelo Piñeyro. Screenwriters: Marcelo Figueras, Marcelo Piñeyro. With: Leonardo Sbaraglia, Eduardo Noriega, Pablo Echarri. \n\n*Print from the UCLA Film & Television Archive. *",
-      "rawTitle" : "Burnt Money",
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
       "start" : "2027-02-01T03:00:00.000Z",
-      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/burnt-money-2027-01-31",
-      "venueID" : "hammer",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4478?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
       "videoFormats" : [
-        "35mm, Color"
+
       ],
       "works" : [
-        {
-          "rawName" : "Burnt Money",
-          "runtimeMinutes" : 125,
-          "year" : "2000"
-        }
+
       ]
     },
     {
@@ -6224,17 +6013,21 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
+      "feedRuntimeHint" : 125,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014708995?aff=oddtdtcreator)**\n\nA producer on *The Official Story*, Marcelo Piñeyro made his directorial debut in 1993 with a script by Aída Bortnik. His third feature, *Burnt Money*, co-written with Marcelo Figueras, exemplifies the independent turn that marked the New Argentine Cinema with its embrace of characters at the edges of Argentinian society. Set in 1965 and based on a true story, this queer crime thriller plunges headlong into *amour fou *with “The Twins” (Leonardo Sbaraglia, Eduardo Noriega), a pair of criminal lovers on the run after an armored car robbery. \n\nDirector: Marcelo Piñeyro. Screenwriters: Marcelo Figueras, Marcelo Piñeyro. With: Leonardo Sbaraglia, Eduardo Noriega, Pablo Echarri. \n\n*Print from the UCLA Film & Television Archive. *",
+      "rawTitle" : "Burnt Money",
       "start" : "2027-02-01T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4478?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/burnt-money-2027-01-31",
+      "venueID" : "hammer",
       "videoFormats" : [
-
+        "35mm, Color"
       ],
       "works" : [
-
+        {
+          "rawName" : "Burnt Money",
+          "runtimeMinutes" : 125,
+          "year" : "2000"
+        }
       ]
     },
     {
@@ -6413,6 +6206,20 @@
       ]
     },
     {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-02-05T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4474?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
+      ]
+    },
+    {
       "feedDirectorHint" : "Dee Rees",
       "feedRuntimeHint" : 115,
       "rawTitle" : "Bessie",
@@ -6429,20 +6236,6 @@
           "runtimeMinutes" : 115,
           "year" : "2015"
         }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-02-05T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4474?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
       ]
     },
     {
@@ -6499,6 +6292,36 @@
       ]
     },
     {
+      "feedRuntimeHint" : 13,
+      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006017032946?aff=oddtdtcreator)**\n\nAs the 80th anniversary of the 1947 House Un-American Activities Committee (HUAC) hearings, which inaugurated the Hollywood Blacklist, approaches, this program reconsiders Blacklist history through the friendship and political solidarities of Lena Horne and Paul Robeson. Two of their generation’s most prominent Black performers, Horne and Robeson understood stardom as more than a vehicle for individual success: their artistic practices and political commitments connected struggles for racial justice to broader movements for working-class solidarity, anti-colonial liberation and internationalism.\n\nBringing together Horne’s performance in a short musical film and a rarely screened feature from Robeson’s British film career in the 1930s, this program examines activist stardom as a form of political intervention. The friendship of these two performers offers an entry point into the multiracial political networks and cultural worlds often missing from conventional accounts of the Hollywood Blacklist.\n\nThe Blacklist was not simply a campaign of professional exclusion, but an apparatus of surveillance and repression directed at the internationalist affiliations and political solidarities sustaining multiracial organizing. Robeson’s passport revocation and Horne’s 1950 blacklisting reveal how Cold War repression operated across state and entertainment institutions to constrain Black performers’ political affiliations, mobility and professional lives.\n\n80 years after HUAC and against contemporary efforts to police dissent and restrict civil liberties, Lena Horne and Paul Robeson’s legacies invite us to reconsider the Blacklist as an assault on internationalist solidarity and to recognize cinema as a site of political contestation and collective struggle.\n\n*Programmed and notes written by UCLA Cinema and Media Studies Ph.D. student Noura Alaboudi.*\n\nLena Horne stars in this short musical film about a group of nightclub kitchen staff who dream of their big break in showbiz. Horne is accompanied by rare on-screen performances by famed pianists Albert Ammons and Pete Johnson, and Teddy Wilson’s Orchestra. Songs performed include “Boogie Woogie Dreams,” “My New Gown” and “Unlucky Woman.”\n\nDirector: Hans Burger. Scenario: Karl Farkas. With: Lena Horne, Albert Ammons, Pete Johnson, Teddy Wilson’s Orchestra.\n\nA year before Robeson’s passport was revoked for his political activity, this 1949 Hearst Metrotone News story covered Robeson’s soaring voice and international career. In performing his signature song “Ol’ Man River” in English and Russian to an audience in Moscow, Robeson mobilized music and language to cultivate political ties and cultural affinities.\n\nDCP. *Courtesy of The Packard Humanities Institute and the UCLA Film & Television Archive.*\n\nIn *Song of Freedom*, Paul Robeson plays John Zinga, a London dockworker who discovers his royal African ancestry and returns to lead his ancestral community. Made during Robeson’s formative years in Britain, the film reflects his growing engagement with Pan-Africanist politics and the anti-colonial networks of African, Caribbean and Asian intellectuals and activists in interwar London. Working within the constraints of the British studio system, Robeson increasingly sought to subvert his films’ colonial premises, infusing them with a more politically conscious engagement with Black identity and diasporic connection.\n\nDirector: J. Elder Wills. Screenwriters: Ingram D’Abbes, Fenn Hill Sherie. With: Paul Robeson, Elisabeth Welch, Esmé Percy, Robert Adams.",
+      "rawTitle" : "Stories From the Blacklist: Lena Horne and Paul Robeson",
+      "start" : "2027-02-06T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/stories-from-the-blacklist-lena-horne-and-paul-robeson-2027-02-05",
+      "venueID" : "hammer",
+      "videoFormats" : [
+        "16mm",
+        "Digital, B&W",
+        "B&W"
+      ],
+      "works" : [
+        {
+          "rawName" : "Boogie Woogie Dream",
+          "runtimeMinutes" : 13,
+          "year" : "1941"
+        },
+        {
+          "rawName" : "Hearst Metrotone News: “Paul Robeson Sings Moscow”",
+          "runtimeMinutes" : 4,
+          "year" : "1949"
+        },
+        {
+          "rawName" : "Song of Freedom",
+          "runtimeMinutes" : 80,
+          "year" : "1936"
+        }
+      ]
+    },
+    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -6532,36 +6355,6 @@
       ]
     },
     {
-      "feedRuntimeHint" : 13,
-      "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006017032946?aff=oddtdtcreator)**\n\nAs the 80th anniversary of the 1947 House Un-American Activities Committee (HUAC) hearings, which inaugurated the Hollywood Blacklist, approaches, this program reconsiders Blacklist history through the friendship and political solidarities of Lena Horne and Paul Robeson. Two of their generation’s most prominent Black performers, Horne and Robeson understood stardom as more than a vehicle for individual success: their artistic practices and political commitments connected struggles for racial justice to broader movements for working-class solidarity, anti-colonial liberation and internationalism.\n\nBringing together Horne’s performance in a short musical film and a rarely screened feature from Robeson’s British film career in the 1930s, this program examines activist stardom as a form of political intervention. The friendship of these two performers offers an entry point into the multiracial political networks and cultural worlds often missing from conventional accounts of the Hollywood Blacklist.\n\nThe Blacklist was not simply a campaign of professional exclusion, but an apparatus of surveillance and repression directed at the internationalist affiliations and political solidarities sustaining multiracial organizing. Robeson’s passport revocation and Horne’s 1950 blacklisting reveal how Cold War repression operated across state and entertainment institutions to constrain Black performers’ political affiliations, mobility and professional lives.\n\n80 years after HUAC and against contemporary efforts to police dissent and restrict civil liberties, Lena Horne and Paul Robeson’s legacies invite us to reconsider the Blacklist as an assault on internationalist solidarity and to recognize cinema as a site of political contestation and collective struggle.\n\n*Programmed and notes written by UCLA Cinema and Media Studies Ph.D. student Noura Alaboudi.*\n\nLena Horne stars in this short musical film about a group of nightclub kitchen staff who dream of their big break in showbiz. Horne is accompanied by rare on-screen performances by famed pianists Albert Ammons and Pete Johnson, and Teddy Wilson’s Orchestra. Songs performed include “Boogie Woogie Dreams,” “My New Gown” and “Unlucky Woman.”\n\nDirector: Hans Burger. Scenario: Karl Farkas. With: Lena Horne, Albert Ammons, Pete Johnson, Teddy Wilson’s Orchestra.\n\nA year before Robeson’s passport was revoked for his political activity, this 1949 Hearst Metrotone News story covered Robeson’s soaring voice and international career. In performing his signature song “Ol’ Man River” in English and Russian to an audience in Moscow, Robeson mobilized music and language to cultivate political ties and cultural affinities.\n\nDCP. *Courtesy of The Packard Humanities Institute and the UCLA Film & Television Archive.*\n\nIn *Song of Freedom*, Paul Robeson plays John Zinga, a London dockworker who discovers his royal African ancestry and returns to lead his ancestral community. Made during Robeson’s formative years in Britain, the film reflects his growing engagement with Pan-Africanist politics and the anti-colonial networks of African, Caribbean and Asian intellectuals and activists in interwar London. Working within the constraints of the British studio system, Robeson increasingly sought to subvert his films’ colonial premises, infusing them with a more politically conscious engagement with Black identity and diasporic connection.\n\nDirector: J. Elder Wills. Screenwriters: Ingram D’Abbes, Fenn Hill Sherie. With: Paul Robeson, Elisabeth Welch, Esmé Percy, Robert Adams.",
-      "rawTitle" : "Stories From the Blacklist: Lena Horne and Paul Robeson",
-      "start" : "2027-02-06T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.cinema.ucla.edu\/events\/stories-from-the-blacklist-lena-horne-and-paul-robeson-2027-02-05",
-      "venueID" : "hammer",
-      "videoFormats" : [
-        "16mm",
-        "Digital, B&W",
-        "B&W"
-      ],
-      "works" : [
-        {
-          "rawName" : "Boogie Woogie Dream",
-          "runtimeMinutes" : 13,
-          "year" : "1941"
-        },
-        {
-          "rawName" : "Hearst Metrotone News: “Paul Robeson Sings Moscow”",
-          "runtimeMinutes" : 4,
-          "year" : "1949"
-        },
-        {
-          "rawName" : "Song of Freedom",
-          "runtimeMinutes" : 80,
-          "year" : "1936"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Anthony Stacchi, Graham Annable",
       "feedRuntimeHint" : 96,
       "rawTitle" : "The Boxtrolls in Dolby Vision",
@@ -6581,20 +6374,6 @@
       ]
     },
     {
-      "rawTitle" : "Veteran + Veteran 2: I, The Executioner with Ryoo Seung-wan and Jung Hae In",
-      "start" : "2027-02-06T22:00:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/veteran-veteran-2-i-the-executioner-with-ryoo-seung-wan-and-jung-hae-in-01a1ada0-a2f7-9f07-8944-e65159397a4a",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "rawName" : "Die Bad"
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Christopher Nolan",
       "feedRuntimeHint" : 130,
       "rawTitle" : "The Prestige: 20th Anniversary",
@@ -6606,6 +6385,20 @@
       ],
       "works" : [
 
+      ]
+    },
+    {
+      "rawTitle" : "Veteran + Veteran 2: I, The Executioner with Ryoo Seung-wan and Jung Hae In",
+      "start" : "2027-02-06T22:00:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/veteran-veteran-2-i-the-executioner-with-ryoo-seung-wan-and-jung-hae-in-01a1ada0-a2f7-9f07-8944-e65159397a4a",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "rawName" : "Die Bad"
+        }
       ]
     },
     {
@@ -6688,20 +6481,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-02-08T03:00:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4492?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedRuntimeHint" : 87,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006014936676?aff=oddtdtcreator)**\n\nWriter-director Lucrecia Martel became a central figure of the New Argentine Cinema with films (*La Cienega*, *The Holy Girl)* that submerge narrative in favor of fragmented physical and emotional geographies that illuminate the political realities beneath contemporary Argentinian society. In her third feature, the well-ordered, affluent life of Verónica (María Onetto in a hypnotic performance) is quietly upended in the aftermath of a car accident that renders her privilege bare for the first time. \n\nDCP. Director\/Screenwriter: Lucrecia Martel. With: María Onetto, Claudia Cantero, César Bordón. \n\n*Restoration produced by Rei Pictures, with the support of The Museum of Modern Art (MoMA) and the UCLA Film & Television Archive. Additional support and organization by Strand Releasing USA. Carried out at Cubic Restoration in Buenos Aires. Color grading was led by Gustavo Biazzi, under the consultation of cinematographer Bárbara Álvarez; digital image restoration by Margarita Moscoso; sound work by Federico Esquerro; and mastering by Julián Giulianelli. The project was coordinated by Fernando Madedo, and the entire process was supervised by director Lucrecia Martel.*",
       "rawTitle" : "The Headless Woman",
@@ -6717,6 +6496,20 @@
           "runtimeMinutes" : 87,
           "year" : "2008"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-02-08T03:00:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4492?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -6753,20 +6546,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Christopher Nolan",
-      "feedRuntimeHint" : 130,
-      "rawTitle" : "The Prestige: 20th Anniversary",
-      "start" : "2027-02-09T03:30:00.000Z",
-      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4487?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-      "venueID" : "vista",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-
-      ]
-    },
-    {
       "feedDirectorHint" : "Shatara Michelle Ford",
       "feedRuntimeHint" : 128,
       "rawTitle" : "Dreams in Nightmares",
@@ -6783,6 +6562,20 @@
           "runtimeMinutes" : 128,
           "year" : "2024"
         }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Christopher Nolan",
+      "feedRuntimeHint" : 130,
+      "rawTitle" : "The Prestige: 20th Anniversary",
+      "start" : "2027-02-09T03:30:00.000Z",
+      "ticketURL" : "https:\/\/ticketing.uswest.veezi.com\/purchase\/4487?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+      "venueID" : "vista",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+
       ]
     },
     {
@@ -7202,25 +6995,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Shohei Imamura",
-      "feedRuntimeHint" : 150,
-      "rawTitle" : "Intentions of Murder in 4K",
-      "start" : "2027-02-20T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/intentions-of-murder-unholy-desire-01a19f05-826e-f22f-79f8-25344fe87256",
-      "venueID" : "academy",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Shohei Imamura",
-          "rawName" : "Intentions of Murder in 4K",
-          "runtimeMinutes" : 150,
-          "year" : "1964"
-        }
-      ]
-    },
-    {
       "feedRuntimeHint" : 107,
       "rawDescription" : "**[REGISTER FOR THIS EVENT](https:\/\/www.eventbrite.com\/e\/2006015486320?aff=oddtdtcreator)**\n\n*New print! *\n\nIn case you think our local obsession with seeing our city portrayed accurately on-screen was a recent development, the *Los Angeles Times* noted in 1944 that hometown viewers of *Double Indemnity* “will take particular delight in identifying, or thinking they identify, spots around town, for the locale is Los Angeles: Los Angeles, for once, without bunk.” See? We’ve always been a noir town. \n\nDirector: Billy Wilder. Screenwriters: Raymond Chandler, Billy Wilder. With: Fred MacMurray, Barbara Stanwyck, Edward G. Robinson. \n\n*Preservation funding provided by the David and Lucile Packard Foundation. Preserved by the UCLA Film & Television Archive from a nitrate fine grain master positive, with the cooperation of Universal Pictures. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*New print!*\n\n* **True Confession* has everything *Double Indemnity* has: infidelity, murder, Fred MacMurray (and Porter Hall, while we’re counting), but swap out Barbara Stanwyck for Carole Lombard and all bets are off. In this dizzying comedy, Lombard plays an aspiring writer whose most successful stories are the wild tales she tells about her husband, MacMurray, who is in actuality a lawyer so buttoned-down he’ll only take innocent clients — until she confesses to murder. \n\nDirector: Wesley Ruggles. Screenwriter: Claude Binyon. With: Carole Lombard, Fred MacMurray, John Barrymore. \n\n*Preservation funding provided by the David and Lucile Packard Foundation. Preserved by the UCLA Film & Television Archive. Preserved in cooperation with Universal Studios and the Library of Congress from a 35mm nitrate composite master positive. Laboratory services by YCM Laboratories. Sound services by Todd-AO, YCM Laboratories. Special thanks to David W. Packard. New 35mm print courtesy of The Packard Humanities Institute.*\n\n*Notes written by **Senior Public Programmer Paul Malcolm.*",
       "rawTitle" : "Double Indemnity \/ True Confession",
@@ -7241,6 +7015,25 @@
           "rawName" : "True Confession",
           "runtimeMinutes" : 85,
           "year" : "1937"
+        }
+      ]
+    },
+    {
+      "feedDirectorHint" : "Shohei Imamura",
+      "feedRuntimeHint" : 150,
+      "rawTitle" : "Intentions of Murder in 4K",
+      "start" : "2027-02-20T03:30:00.000Z",
+      "ticketURL" : "https:\/\/www.academymuseum.org\/programs\/detail\/intentions-of-murder-unholy-desire-01a19f05-826e-f22f-79f8-25344fe87256",
+      "venueID" : "academy",
+      "videoFormats" : [
+
+      ],
+      "works" : [
+        {
+          "director" : "Shohei Imamura",
+          "rawName" : "Intentions of Murder in 4K",
+          "runtimeMinutes" : 150,
+          "year" : "1964"
         }
       ]
     },
@@ -7757,78 +7550,6 @@
       ]
     },
     {
-      "feedDirectorHint" : "Javier Ambrossi, Javier Calvo",
-      "feedRuntimeHint" : 160,
-      "rawTitle" : "La Bola Negra",
-      "start" : "2026-12-29T19:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2834\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Javier Ambrossi, Javier Calvo",
-          "rawName" : "La Bola Negra",
-          "runtimeMinutes" : 160
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Brad Bird",
-      "feedRuntimeHint" : 119,
-      "rawTitle" : "Ray Gunn",
-      "start" : "2026-12-29T23:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2835\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Brad Bird",
-          "rawName" : "Ray Gunn",
-          "runtimeMinutes" : 119
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Fritz Lang",
-      "feedRuntimeHint" : 148,
-      "rawTitle" : "Metropolis",
-      "start" : "2026-12-30T02:00:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2749\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Fritz Lang",
-          "rawName" : "Metropolis",
-          "runtimeMinutes" : 148
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Ridley Scott",
-      "feedRuntimeHint" : 117,
-      "rawTitle" : "Blade Runner: The Final Cut",
-      "start" : "2026-12-30T05:30:00.000Z",
-      "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2746\/seats",
-      "venueID" : "egyptian",
-      "videoFormats" : [
-
-      ],
-      "works" : [
-        {
-          "director" : "Ridley Scott",
-          "rawName" : "Blade Runner: The Final Cut",
-          "runtimeMinutes" : 117
-        }
-      ]
-    },
-    {
       "feedDirectorHint" : "Lee Chang-dong",
       "feedRuntimeHint" : 164,
       "rawTitle" : "Possible Love",
@@ -7939,7 +7660,6 @@
     {
       "feedRuntimeHint" : 158,
       "rawTitle" : "Frankenstein: The Reborn Cut",
-      "soldOut" : true,
       "start" : "2027-01-01T02:30:00.000Z",
       "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2817\/seats",
       "venueID" : "egyptian",
@@ -8898,26 +8618,6 @@
       "works" : [
         {
           "rawName" : "HORSE FEATHERS \/ A NIGHT IN CASABLANCA"
-        }
-      ]
-    },
-    {
-      "feedDirectorHint" : "Andrew Davis",
-      "feedRuntimeHint" : 130,
-      "rawDescription" : "### **ABOUT THE FILM:**\n\nNominated for seven Academy Awards, including Best Picture, this 1993 box-office blockbuster is as compelling today as when it first stormed into theaters. Harrison Ford and Tommy Lee Jones race through a breathless manhunt of a movie based on the classic television series of the ’60s. Ford is prison escapee Dr. Richard Kimble, a Chicago surgeon falsely convicted of killing his wife and determined to prove his innocence by leading his pursuers to the one-armed man who actually committed the crime. Jones is Sam Gerard, an unrelenting bloodhound of a U.S. Marshal. They are hunted and hunter, locked in a nonstop chase with one exhilarating speed: all-out.\n\nFORMAT: 35mm\n\nDISTRIBUTOR: Warner Bros.\n\nCOUNTRY: USA",
-      "rawTitle" : "THE FUGITIVE",
-      "start" : "2026-12-28T03:30:00.000Z",
-      "ticketURL" : "https:\/\/www.americancinematheque.com\/now-showing\/the-fugitive-12-27-2026",
-      "venueID" : "aero",
-      "videoFormats" : [
-        "35mm"
-      ],
-      "works" : [
-        {
-          "director" : "Andrew Davis",
-          "rawName" : "THE FUGITIVE",
-          "runtimeMinutes" : 130,
-          "year" : "1993"
         }
       ]
     }
