@@ -68,8 +68,25 @@ enum AmericanCinemathequeScraper {
         var out: [FeedScreening] = []
         for page in 1...maxPages {
             let urlString = "https://www.americancinematheque.com/wp-json/wp/v2/event?event_location=\(locationID)&per_page=100&page=\(page)&orderby=date&order=desc&_fields=id,link,title,acf"
-            guard let url = URL(string: urlString),
-                  let (data, response) = try? await Net.data(from: url, userAgent: userAgent) else { return nil }
+            guard let url = URL(string: urlString) else { return nil }
+            // A single dropped connection should not trip the nightly alarm:
+            // try up to 3 times, a few seconds apart, and say why if it still fails.
+            var fetched: (Data, SimpleResponse)?
+            var lastProblem = "no response"
+            for attempt in 1...3 {
+                do {
+                    let result = try await Net.data(from: url, userAgent: userAgent)
+                    if 200..<300 ~= result.1.statusCode || result.1.statusCode == 400 { fetched = result; break }
+                    lastProblem = "HTTP \(result.1.statusCode)"
+                } catch {
+                    lastProblem = "network error \(error)"
+                }
+                if attempt < 3 { try? await Task.sleep(nanoseconds: UInt64(attempt) * 4_000_000_000) }
+            }
+            guard let (data, response) = fetched else {
+                print("American Cinematheque location \(locationID) page \(page): gave up after 3 tries (\(lastProblem))")
+                return nil
+            }
             // Past the last page WordPress answers 400 (rest_post_invalid_page_number): not a failure.
             if response.statusCode == 400, page > 1 { break }
             guard 200..<300 ~= response.statusCode,
