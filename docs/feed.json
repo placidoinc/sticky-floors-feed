@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-31T17:03:16.378Z",
+  "generatedAt" : "2026-12-31T17:46:37.220Z",
   "organizers" : [
     {
       "id" : "americancinematheque",
@@ -7917,7 +7917,7 @@
       "feedRuntimeHint" : 247,
       "rawTitle" : "LEVIATHAN \/ THE RETURN",
       "soldOut" : true,
-      "start" : "2027-01-03T02:05:00.000Z",
+      "start" : "2027-01-03T02:00:00.000Z",
       "ticketURL" : "https:\/\/tickets.egyptiantheatre.com\/order\/showtimes\/1001-2850\/seats",
       "venueID" : "egyptian",
       "videoFormats" : [
@@ -8917,7 +8917,7 @@
       "name" : "Los Feliz Theatre",
       "neighborhood" : "1822 N Vermont Ave",
       "organizerID" : "americancinematheque",
-      "ticketingURL" : "https:\/\/vintagecinemas.com\/losfeliz3"
+      "ticketingURL" : "https:\/\/www.americancinematheque.com\/about\/theatres\/los-feliz-theatre\/"
     },
     {
       "address" : "7165 Beverly Blvd, Los Angeles",
@@ -8976,7 +8976,7 @@
       "longitude" : -118.2869511,
       "name" : "Vista Theatre",
       "neighborhood" : "Los Feliz",
-      "ticketingURL" : "https:\/\/vintagecinemas.com\/vista"
+      "ticketingURL" : "https:\/\/www.vistatheaterhollywood.com"
     },
     {
       "address" : "2514 Sunset Blvd (rear), Los Angeles",
